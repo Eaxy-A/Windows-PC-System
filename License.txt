@@ -1,0 +1,49 @@
+# RESTRICTED PUBLIC DISCLOSURE LICENSE
+
+**Copyright © 2026 [Copyright Owner]. All Rights Reserved.**
+
+## 1. Limited Permission
+
+This material is made publicly accessible solely for informational, observational, and documentary purposes. Permission is limited to viewing the material in its original published location.
+
+Public accessibility does not constitute dedication to the public domain, abandonment of intellectual property rights, or authorization for unrestricted use.
+
+## 2. Prohibited Uses
+
+Except where expressly permitted by applicable law or separately authorized in writing by the copyright owner, no person, organization, corporation, government entity, or automated system is authorized to:
+
+- Copy, reproduce, redistribute, republish, or mirror the protected material.
+- Modify, adapt, translate, or create derivative works.
+- Scrape, harvest, extract, aggregate, or systematically collect protected content.
+- Use the protected material for artificial intelligence training, machine learning, model evaluation, benchmarking, or dataset construction.
+- Incorporate the protected material into software, databases, products, services, research, or commercial activities.
+- Sell, sublicense, transfer, or otherwise exploit the protected material.
+- Remove, alter, conceal, or misrepresent copyright notices, attribution, provenance, or ownership information.
+
+## 3. Reservation of Intellectual Property Rights
+
+All applicable copyrights, patent rights, trademark rights, and other intellectual property rights are expressly reserved.
+
+No license, assignment, transfer, waiver, or other grant of intellectual property rights is implied by publication, disclosure, accessibility, or possession of this material.
+
+## 4. Third-Party Materials
+
+References to third-party files, software, systems, organizations, or intellectual property do not constitute a claim of ownership over those materials. Such materials remain subject to their respective ownership rights and licensing conditions.
+
+## 5. No Warranty
+
+This material is provided “AS IS,” without warranties of any kind, express or implied. The copyright owner disclaims liability arising from reliance upon or use of the material to the maximum extent permitted by applicable law.
+
+## 6. Enforcement
+
+The copyright owner expressly reserves the right to pursue all available legal and equitable remedies for unauthorized use, reproduction, distribution, or infringement.
+
+Failure to enforce any provision does not constitute a waiver of any rights.
+
+## 7. Governing Law
+
+To the extent applicable, this notice shall be governed by the laws of the United States and the State of Texas.
+
+**PUBLICLY VIEWABLE. NOT OPEN SOURCE. NOT PUBLIC DOMAIN.**
+
+**ALL RIGHTS EXPRESSLY RESERVED.**
