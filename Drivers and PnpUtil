@@ -1,0 +1,4047 @@
+Get-ItemProperty "HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_145F&PID_02F9\5&2cdbcaf7&0&2"
+
+
+DeviceDesc          : @usb.inf,%usb\composite.devicedesc%;USB Composite Device
+LocationInformation : Port_#0002.Hub_#0002
+Capabilities        : 132
+Address             : 2
+ContainerID         : {b598c838-d274-11f1-90a4-c4cb76a9ca3e}
+HardwareID          : {USB\VID_145F&PID_02F9&REV_0002, USB\VID_145F&PID_02F9}
+CompatibleIDs       : {USB\COMPAT_VID_145F&DevClass_00&SubClass_00&Prot00, USB\COMPAT_VID_145F&DevClass_00&SubClass_00, 
+                      USB\COMPAT_VID_145F&DevClass_00, USB\DevClass_00&SubClass_00&Prot_00...}
+ClassGUID           : {36fc9e60-c465-11cf-8056-444553540000}
+Service             : usbccgp
+Driver              : {36fc9e60-c465-11cf-8056-444553540000}\0007
+Mfg                 : @usb.inf,%generic.mfg%;(Standard USB Host Controller)
+ConfigFlags         : 0
+ParentIdPrefix      : 6&31723b6d&0
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\USB\VID_145F&PID_02F9\5&2cdbcaf7&0&2
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\USB\VID_145F&PID_02F9
+PSChildName         : 5&2cdbcaf7&0&2
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+
+
+Get-Item "HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_145F&PID_02F9\5&2cdbcaf7&0&2"
+
+
+    Hive: HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\USB\VID_145F&PID_02F9
+
+
+Name                           Property                                                                                                              
+----                           --------                                                                                                              
+5&2cdbcaf7&0&2                 DeviceDesc          : @usb.inf,%usb\composite.devicedesc%;USB Composite Device                                        
+                               LocationInformation : Port_#0002.Hub_#0002                                                                            
+                               Capabilities        : 132                                                                                             
+                               Address             : 2                                                                                               
+                               ContainerID         : {b598c838-d274-11f1-90a4-c4cb76a9ca3e}                                                          
+                               HardwareID          : {USB\VID_145F&PID_02F9&REV_0002, USB\VID_145F&PID_02F9}                                         
+                               CompatibleIDs       : {USB\COMPAT_VID_145F&DevClass_00&SubClass_00&Prot00,                                            
+                               USB\COMPAT_VID_145F&DevClass_00&SubClass_00,                                                                          
+                                                     USB\COMPAT_VID_145F&DevClass_00, USB\DevClass_00&SubClass_00&Prot_00...}                        
+                               ClassGUID           : {36fc9e60-c465-11cf-8056-444553540000}                                                          
+                               Service             : usbccgp                                                                                         
+                               Driver              : {36fc9e60-c465-11cf-8056-444553540000}\0007                                                     
+                               Mfg                 : @usb.inf,%generic.mfg%;(Standard USB Host Controller)                                           
+                               ConfigFlags         : 0                                                                                               
+                               ParentIdPrefix      : 6&31723b6d&0                                                                                    
+
+
+pnputil /remove-device "HID#VID_145F&PID_02F9&MI_01&COL01#7&309FE65&0&0000"
+Microsoft PnP Utility
+
+pnputil /remove-device "HID#VID_145F&PID_02F9&MI_01&COL02#7&309FE65&0&0001"
+Microsoft PnP Utility
+
+pnputil /remove-device "HID#VID_145F&PID_02F9&MI_01&COL03#7&309FE65&0&0002"
+Microsoft PnP Utility
+
+pnputil /remove-device "HID#VID_145F&PID_02F9&MI_01&COL04#7&309FE65&0&0003"
+Microsoft PnP Utility
+
+pnputil /remove-device "HID#VID_145F&PID_02F9&MI_00#7&1ACD8AAA&0&0000"
+Microsoft PnP Utility
+
+pnputil /remove-device "USB#VID_145F&PID_02F9&MI_00#6&31723B6D&0&0000"
+Microsoft PnP Utility
+
+pnputil /remove-device "USB#VID_145F&PID_02F9&MI_01#6&31723B6D&0&0001"
+Microsoft PnP Utility
+
+pnputil /remove-device "USB#VID_145F&PID_02F9#5&2CDBCAF7&0&2"
+Microsoft PnP Utility
+
+pnputil /enum-devices /connected
+Microsoft PnP Utility
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col01\4&3b000e53&0&0000
+Device Description:         Surface Touch Communications
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col06\4&3b000e53&0&0005
+Device Description:         Surface Touch G6 Firmware Update
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem56.inf
+Extension Driver Names:     oem113.inf
+
+Instance ID:                ACPI\PNP0C02\1
+Device Description:         Motherboard resources
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Stopped
+Driver Name:                machine.inf
+
+Instance ID:                ACPI\PNP0C02\5
+Device Description:         Motherboard resources
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Stopped
+Driver Name:                machine.inf
+
+Instance ID:                SW\{96E080C7-143C-11D1-B40F-00A0C9223196}\{3C0D501A-140B-11D1-B40F-00A0C9223196}
+Device Description:         Microsoft Streaming Service Proxy
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                ksfilter.inf
+
+Instance ID:                UEFI\RES_{3f977e1a-03f8-479e-b84a-ddbdc70290df}\0
+Device Description:         Surface TCON
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem109.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col02\4&392f651b&0&0001
+Device Description:         Surface TouchPad Processor
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                heat.inf
+Extension Driver Names:     oem116.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51B0&SUBSYS_72708086&REV_01\3&11583659&0&E8
+Device Description:         Intel(R) PCI Express Root Port #9 - 51B0
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          INTEL
+Status:                     Started
+Driver Name:                oem6.inf
+
+Instance ID:                HID\VID_046D&PID_C542&Col02\6&df41596&0&0001
+Device Description:         HID-compliant device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col07\4&392f651b&0&0006
+Device Description:         Surface Touchpad Configuration
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                mtconfig.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col01\5&1b88edcf&0&0000
+Device Description:         Surface HID Keyboard
+Class Name:                 Keyboard
+Class GUID:                 {4d36e96b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard keyboards)
+Status:                     Started
+Driver Name:                keyboard.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                ACPI\ACPI000C\2&daba3ff&0
+Device Description:         ACPI Processor Aggregator
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                acpipagr.inf
+
+Instance ID:                HID\VID_046D&PID_C542&Col01\6&df41596&0&0000
+Device Description:         HID-compliant mouse
+Class Name:                 Mouse
+Class GUID:                 {4d36e96f-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                msmouse.inf
+
+Instance ID:                {2683FA3B-3E0B-4EA5-9F3F-A8CEA5A069DA}\SurfaceSmfVpuClient\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SMF Vpu Client Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem93.inf
+
+Instance ID:                HID\HID_DEVICE_SYSTEM_VHF&Col02\4&2fe1f27&0&0001
+Device Description:         Surface HID Consumer Control Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hidserv.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_6240&SUBSYS_00691414&REV_00\4&f3d101f&0&00E8
+Device Description:         Intel(R) NPU
+Class Name:                 ComputeAccelerator
+Class GUID:                 {f01a9d53-3ff6-48d2-9f97-c8a7004be10c}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem40.inf
+
+Instance ID:                ACPI\MSHW0125\4&6fc18e5&0
+Device Description:         Surface Display Hardware Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem58.inf
+
+Instance ID:                ROOT\volmgr\0000
+Device Description:         Volume Manager
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volmgr.inf
+
+Instance ID:                {624C9537-FDD7-4EFF-8FB6-80962156E911}\SMLS_DEVICE\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface Machine Learning Service Device
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Stopped
+Driver Name:                oem68.inf
+
+Instance ID:                HID\HID_DEVICE_SYSTEM_VHF&Col01\4&2fe1f27&0&0000
+Device Description:         Surface HID Keyboard
+Class Name:                 Keyboard
+Class GUID:                 {4d36e96b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard keyboards)
+Status:                     Started
+Driver Name:                keyboard.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                SWD\DRIVERENUM\{f61923a0-76b3-4773-94ee-8102f9b2c1ac}#DolbyAPO_DAX3HSA_DolbyAccessOEM&6&29a2eb0d&0
+Device Description:         DolbyAPO Software Device (HSA)
+Class Name:                 SoftwareComponent
+Class GUID:                 {5c4c3332-344d-483c-8739-259e934c9cc8}
+Manufacturer Name:          Dolby
+Status:                     Started
+Driver Name:                oem20.inf
+
+Instance ID:                {C65C8174-D19C-444B-95D4-40257DB51D7C}\SurfaceSmfFanClient\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SMF Client Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                SWD\SensorSwDeviceEnumerator\SDO#{00000000-0000-0000-FFFF-FFFFFFFFFFFF}#0000#5
+Device Description:         Simple Device Orientation Sensor
+Class Name:                 Sensor
+Class GUID:                 {5175d334-c371-4806-b3ba-71fd53c9258d}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                SWD\DRIVERENUM\{9b47ad29-0998-405d-9c76-d2442cb363df}#RealtekAPO&6&29a2eb0d&0
+Device Description:         Realtek Audio Effects Component
+Class Name:                 AudioProcessingObject
+Class GUID:                 {5989fce8-9cd0-467d-8a6a-5419e31529d4}
+Manufacturer Name:          Realtek
+Status:                     Started
+Driver Name:                oem46.inf
+
+Instance ID:                ACPI\INTC1055\2&daba3ff&0
+Device Description:         Intel(R) Serial IO GPIO Host Controller - INTC1055
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem2.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\10
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\11
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\12
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\13
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                USB\VID_25A4&PID_9311\000000000001
+Device Description:         USB C Video Adaptor      
+Class Name:                 USBDevice
+Class GUID:                 {88bae032-5a81-49f0-bc3d-a4ff138216d6}
+Manufacturer Name:          WinUsb Device
+Status:                     Started
+Driver Name:                winusb.inf
+
+Instance ID:                ROOT\VMBus\0000
+Device Description:         Microsoft Hyper-V Virtual Machine Bus Provider
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                wvmbusr.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51EF&SUBSYS_72708086&REV_01\3&11583659&0&A2
+Device Description:         Intel(R) Shared SRAM - 51EF
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          INTEL
+Status:                     Stopped
+Driver Name:                oem6.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col03\5&2e429e74&0&0002
+Device Description:         Surface Pen BLE LC Adaptation Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem78.inf
+
+Instance ID:                ROOT\BasicDisplay\0000
+Device Description:         Microsoft Basic Display Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard display types)
+Status:                     Started
+Driver Name:                basicdisplay.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51A4&SUBSYS_72708086&REV_01\3&11583659&0&FD
+Device Description:         Intel(R) SPI (flash) Controller - 51A4
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          INTEL
+Status:                     Stopped
+Driver Name:                oem6.inf
+
+Instance ID:                SWD\DRIVERENUM\{96bedf2c-18cb-4a15-b821-5e95ed0fea61}#VocaEffectPack&1&2dd014b3&0
+Device Description:         Voice Clarity
+Class Name:                 AudioProcessingObject
+Class GUID:                 {5989fce8-9cd0-467d-8a6a-5419e31529d4}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem146.inf
+
+Instance ID:                ROOT\hvservice\0000
+Device Description:         Microsoft Hypervisor Service
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hvservice.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51CA&SUBSYS_72708086&REV_01\3&11583659&0&FB
+Device Description:         Intel® Smart Sound Technology BUS
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel(R) Corporation
+Status:                     Started
+Driver Name:                oem7.inf
+Extension Driver Names:     oem143.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A73F&SUBSYS_72708086&REV_00\3&11583659&0&39
+Device Description:         PCI Express Root Port
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                pci.inf
+
+Instance ID:                STORAGE\Volume\{ba5833d2-d241-11f1-909e-806e6f6e6963}#000001DCADE00000
+Device Description:         Volume
+Class Name:                 Volume
+Class GUID:                 {71a27cdd-812a-11d0-bec7-08002be2092f}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volume.inf
+
+Instance ID:                HID\Target_SAM&Category_HID\5&1f3ccfa&0&0000
+Device Description:         HID Sensor Collection V2
+Class Name:                 Sensor
+Class GUID:                 {5175d334-c371-4806-b3ba-71fd53c9258d}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                sensorshidclassdriver.inf
+
+Instance ID:                USB\ROOT_HUB30\4&338de6a&0&0
+Device Description:         USB Root Hub (USB 3.0)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Standard USB HUBs)
+Status:                     Started
+Driver Name:                usbhub3.inf
+
+Instance ID:                ROOT\VMS_VSMP\0000
+Device Description:         Hyper-V Virtual Switch Extension Adapter
+Class Name:                 Net
+Class GUID:                 {4d36e972-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                wvms_mp_windows.inf
+
+Instance ID:                SWD\MSRRAS\{5e259276-bc7e-40e3-b93b-8f89b5f3abc0}
+Device Description:         Microsoft RRAS Root Enumerator
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col02\4&3b000e53&0&0001
+Device Description:         Surface Touch Pen Processor
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                heat.inf
+Extension Driver Names:     oem114.inf
+
+Instance ID:                INTELAUDIO\SGPC_FUNC_01&VEN_8086&DEV_281F&SUBSYS_80860101&REV_1000\5&c7ca192&0&0201DIF_000A&UIF_0000
+Device Description:         HD Audio Driver for Display Audio
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem141.inf
+
+Instance ID:                HID\Target_SAM&Category_HID\5&3882244c&0&0000
+Device Description:         Surface UCM UCSI HID Client
+Class Name:                 UCM
+Class GUID:                 {e6f1aa1c-7f3b-4473-b2e8-c97d8ac71d53}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem117.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col07\4&3b000e53&0&0006
+Device Description:         Surface Touch Pen Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                USB\ROOT_HUB30\4&2c12e962&0&0
+Device Description:         USB Root Hub (USB 3.0)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Standard USB HUBs)
+Status:                     Started
+Driver Name:                usbhub3.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51C6&SUBSYS_72708086&REV_01\3&11583659&0&C9
+Device Description:         Intel(R) Serial IO I2C Host Controller - 51C6
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem3.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col0A\4&3b000e53&0&0009
+Device Description:         Surface Pen Utility
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col03\4&392f651b&0&0002
+Device Description:         Surface Touchpad G7 Firmware Update
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem56.inf
+Extension Driver Names:     oem115.inf
+
+Instance ID:                ROOT\VID\0000
+Device Description:         Microsoft Hyper-V Virtualization Infrastructure Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                wvid.inf
+
+Instance ID:                INTELAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10EC1282&REV_1000\5&c7ca192&0&0001DIF_000A&UIF_0000
+Device Description:         Surface High Definition Audio
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Realtek
+Status:                     Started
+Driver Name:                oem48.inf
+Extension Driver Names:     oem18.inf
+                            oem47.inf
+                            oem85.inf
+                            oem120.inf
+
+Instance ID:                ACPI\PNP0C02\ISCLK
+Device Description:         Motherboard resources
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Stopped
+Driver Name:                machine.inf
+
+Instance ID:                ROOT\CompositeBus\0000
+Device Description:         Composite Bus Enumerator
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                compositebus.inf
+
+Instance ID:                ROOT\vdrvroot\0000
+Device Description:         Microsoft Virtual Drive Enumerator
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                vdrvroot.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col02\5&1b88edcf&0&0001
+Device Description:         Surface HID System Controller
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                UEFI\RES_{43968f14-894c-44ae-902e-dc710110482e}\0
+Device Description:         Surface GPU
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Nvidia
+Status:                     Started
+Driver Name:                oem24.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51E0&SUBSYS_72708086&REV_01\3&11583659&0&B0
+Device Description:         Intel(R) Management Engine Interface #1
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                oem135.inf
+
+Instance ID:                UEFI\RES_{a6fd6b6f-604f-4586-b62f-00713d73996f}\0
+Device Description:         Surface Retimer
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                oem86.inf
+
+Instance ID:                ROOT\spaceport\0000
+Device Description:         Microsoft Storage Spaces Controller
+Class Name:                 SCSIAdapter
+Class GUID:                 {4d36e97b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                spaceport.inf
+
+Instance ID:                {1392777D-8FD5-4F17-B1BD-A03F96DBFF19}\INTEL_ICPS\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Intel Connectivity Performance Suite
+Class Name:                 SoftwareComponent
+Class GUID:                 {5c4c3332-344d-483c-8739-259e934c9cc8}
+Manufacturer Name:          Intel Corporation
+Status:                     Stopped
+Driver Name:                oem33.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51B2&SUBSYS_72708086&REV_01\3&11583659&0&EA
+Device Description:         Intel(R) PCI Express Root Port #11 - 51B2
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          INTEL
+Status:                     Started
+Driver Name:                oem6.inf
+
+Instance ID:                ROOT\KDNIC\0000
+Device Description:         Microsoft Kernel Debug Network Adapter
+Class Name:                 Net
+Class GUID:                 {4d36e972-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                kdnic.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51E8&SUBSYS_72708086&REV_01\3&11583659&0&A8
+Device Description:         Intel(R) Serial IO I2C Host Controller - 51E8
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem3.inf
+
+Instance ID:                {A1B1D6F0-64EE-4B00-B2B4-F8EA484AAA50}\SurfaceSmfDisplayClient\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SMF Display Client Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem92.inf
+
+Instance ID:                USB\VID_045E&PID_0C53\200901010001
+Device Description:         USB Composite Device
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Standard USB Host Controller)
+Status:                     Started
+Driver Name:                usb.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A74D&SUBSYS_72708086&REV_00\3&11583659&0&30
+Device Description:         PCI Express Root Port
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                pci.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot1
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot2
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot3
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot4
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot5
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot6
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot7
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                USB4\VIRTUAL_POWER_PDO\4&34a9f288&0&0
+Device Description:         USB4 Virtual power coordination device
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Started
+
+Instance ID:                SWD\DRIVERENUM\{f61923a0-76b3-4773-94ee-8102f9b2c1ac}#DolbyAPO_DAX3APOSVC&6&29a2eb0d&0
+Device Description:         DolbyAPO SWC Device
+Class Name:                 AudioProcessingObject
+Class GUID:                 {5989fce8-9cd0-467d-8a6a-5419e31529d4}
+Manufacturer Name:          Dolby
+Status:                     Started
+Driver Name:                oem19.inf
+
+Instance ID:                ACPI\PNP0C0D\2&daba3ff&0
+Device Description:         ACPI Lid
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                machine.inf
+
+Instance ID:                UEFI\RES_{68242fea-649f-4722-9894-3e4a5aa9b82b}\0
+Device Description:         Surface PD Controller
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem72.inf
+
+Instance ID:                SWD\MMDEVAPI\{0.0.1.00000000}.{1d624ee2-9f75-48a8-931c-2c403eeeec85}
+Device Description:         Surface Stereo Microphones (Surface High Definition Audio)
+Class Name:                 AudioEndpoint
+Class GUID:                 {c166523c-fe0c-4a94-a586-f1a80cfbbf3e}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                audioendpoint.inf
+
+Instance ID:                {d69c83f8-149b-4fd3-9275-19762bd88160}\SurfacePowerTrackerCore\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SPT Core
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem83.inf
+
+Instance ID:                SCSI\Disk&Ven_NVMe&Prod_KXG80ZNV2T04-KIO\5&28035728&0&000000
+Device Description:         KXG80ZNV2T04-KIOXIA
+Class Name:                 DiskDrive
+Class GUID:                 {4d36e967-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard disk drives)
+Status:                     Started
+Driver Name:                disk.inf
+Extension Driver Names:     oem95.inf
+
+Instance ID:                BTH\MS_BTHLE\6&18c354d2&0&3
+Device Description:         Microsoft Bluetooth LE Enumerator
+Class Name:                 Bluetooth
+Class GUID:                 {e0cbf06c-cd8b-4647-bb8a-263b43f0f974}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                bthleenum.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col03\4&3b000e53&0&0002
+Device Description:         Surface Digitizer Utility
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                SWD\DRIVERENUM\IGS&4&12949b5&0
+Device Description:         Intel(R) Graphics Software
+Class Name:                 SoftwareComponent
+Class GUID:                 {5c4c3332-344d-483c-8739-259e934c9cc8}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem142.inf
+
+Instance ID:                ROOT\WINDOWSHELLOFACESOFTWAREDRIVER\0000
+Device Description:         Facial Recognition (Windows Hello) Software Device
+Class Name:                 Biometric
+Class GUID:                 {53d29ef7-377c-4d14-864b-eb3a85769359}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                helloface.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col08\4&3b000e53&0&0007
+Device Description:         Surface Pen Cfu Over Ble LC Connection
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem79.inf
+Extension Driver Names:     oem73.inf
+                            oem129.inf
+
+Instance ID:                INTELAUDIO\CTLR_DEV_51CA&LINKTYPE_06&DEVTYPE_06&VEN_8086&DEV_AE50&SUBSYS_72708086&REV_0001\0601DIF_000A&UIF_0000
+Device Description:         Intel® Smart Sound Technology for USB Audio
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel(R) Corporation
+Status:                     Started
+Driver Name:                oem9.inf
+
+Instance ID:                ROOT\UMBUS\0000
+Device Description:         UMBus Root Bus Enumerator
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                umbus.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col04\4&392f651b&0&0003
+Device Description:         Surface Digitizer Utility
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                {4047F442-B3B0-4517-8C6F-9EEA770022B1}\SurfacePowerStateDriver\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface Power State Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem82.inf
+
+Instance ID:                ROOT\CAD\0000
+Device Description:         Charge Arbitration Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                ChargeArbitration.inf
+
+Instance ID:                SWD\SGDEVAPI\9B7E954C0C7249B6CCFC5D6EB58A9E9D8326193CDDE53C369A00ABDDB61A6438
+Device Description:         Surface Camera Sensor Group
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                ACPI\INTC6001\2&daba3ff&0
+Device Description:         Trusted Platform Module 2.0
+Class Name:                 SecurityDevices
+Class GUID:                 {d94ee5d8-d189-4994-83d2-f68d7d41b0e6}
+Manufacturer Name:          (Standard)
+Status:                     Started
+Driver Name:                tpm.inf
+
+Instance ID:                SWD\RADIO\{3DB5895D-CC28-44B3-AD3D-6F01A782B8D2}
+Device Description:         Microsoft Radio Device Enumeration Bus
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col03\5&1b88edcf&0&0002
+Device Description:         Surface HID Consumer Control Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hidserv.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_2725&SUBSYS_00208086&REV_1A\4&37dd59f1&0&00E0
+Device Description:         Intel(R) Wi-Fi 6E AX210 160MHz
+Class Name:                 Net
+Class GUID:                 {4d36e972-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem130.inf
+
+Instance ID:                SWD\MSDAS\{ce958e9a-424f-4c88-86f4-11314821e75a}
+Device Description:         Microsoft Device Association Root Enumerator
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                VHF\HID_DEVICE_SYSTEM_VHF\3&12f55104&0&{b5a92f8d-fc23-590d-a967-03b8f061939d}
+Device Description:         Surface Button VHF HID Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hidvhf.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                SWD\RADIO\{57CA5C9B-5956-4E68-B994-C3E07710C662}
+Device Description:         Wi-Fi
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                ROOT\ACPI_HAL\0000
+Device Description:         ACPI x64-based PC
+Class Name:                 Computer
+Class GUID:                 {4d36e966-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard computers)
+Status:                     Started
+Driver Name:                hal.inf
+
+Instance ID:                SWD\DRIVERENUM\VEN_8086_DEV_6240_component&5&326d6e13&0
+Device Description:         Windows Studio Effects Driver
+Class Name:                 SoftwareComponent
+Class GUID:                 {5c4c3332-344d-483c-8739-259e934c9cc8}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem38.inf
+
+Instance ID:                {5d624f94-8850-40c3-a3fa-a4fd2080baf3}\vwifimp_wfd\5&5a3ab36&0&11
+Device Description:         Microsoft Wi-Fi Direct Virtual Adapter
+Class Name:                 Net
+Class GUID:                 {4d36e972-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                netvwifimp.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01\3&11583659&0&87
+Device Description:         Intel(R) Quick SPI Host Controller - 51D1
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                oem35.inf
+
+Instance ID:                UEFI\RES_{e1016dfa-61ea-44b1-8f6b-8679678131c9}\0
+Device Description:         Surface ME
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                oem137.inf
+
+Instance ID:                {9086E8DA-C79D-4B1D-9B5A-9A7001F136CC}\Target_SAM&Category_HostRegister\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface Hot Plug - SAM
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem64.inf
+
+Instance ID:                SWD\MMDEVAPI\{0.0.0.00000000}.{1521d0c0-a6c7-4ca2-8f70-03e5817a9363}
+Device Description:         Surface Omnisonic Speakers (Surface High Definition Audio)
+Class Name:                 AudioEndpoint
+Class GUID:                 {c166523c-fe0c-4a94-a586-f1a80cfbbf3e}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                audioendpoint.inf
+
+Instance ID:                ACPI\PNP0A08\0
+Device Description:         PCI Express Root Complex
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                pci.inf
+
+Instance ID:                {46D68EA0-8B35-45CE-8238-B84DBDF4E77A}\SurfaceSystemTelemetryDriver\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface System Telemetry Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem108.inf
+
+Instance ID:                ACPI\MSHW0360\2&daba3ff&0
+Device Description:         Surface Integration
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem134.inf
+
+Instance ID:                DISPLAY\SAM723F\4&12949b5&0&UID24645
+Device Description:         Generic Monitor (SAMSUNG)
+Class Name:                 Monitor
+Class GUID:                 {4d36e96e-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard monitor types)
+Status:                     Started
+Driver Name:                monitor.inf
+
+Instance ID:                ROOT\VPCIVSP\0000
+Device Description:         Microsoft Hyper-V PCI Server
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                wvpcivsp.inf
+
+Instance ID:                {80499AFE-C9B5-4EF5-A3C9-B2D6304832D3}\SurfaceSmfRaptorlakeClient\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SMF CPU Client Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem133.inf
+
+Instance ID:                ACPI_HAL\PNP0C08\0
+Device Description:         Microsoft ACPI-Compliant System
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                acpi.inf
+
+Instance ID:                HTREE\ROOT\0
+Device Description:         Unknown
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Started
+
+Instance ID:                ROOT\BasicRender\0000
+Device Description:         Microsoft Basic Render Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                basicrender.inf
+
+Instance ID:                SWD\MSRRAS\MS_SSTPMINIPORT
+Device Description:         WAN Miniport (SSTP)
+Class Name:                 Net
+Class GUID:                 {4d36e972-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                netsstpa.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A74F&SUBSYS_72708086&REV_00\3&11583659&0&40
+Device Description:         Intel(R) GNA Scoring Accelerator module
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem22.inf
+
+Instance ID:                DISPLAY\SHP1587\4&12949b5&0&UID8388688
+Device Description:         Surface Calibrated Panel V2
+Class Name:                 Monitor
+Class GUID:                 {4d36e96e-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem71.inf
+Extension Driver Names:     oem70.inf
+
+Instance ID:                ACPI_HAL\UEFI\0
+Device Description:         Microsoft UEFI-Compliant System
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                uefi.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51C5&SUBSYS_72708086&REV_01\3&11583659&0&C8
+Device Description:         Intel(R) Serial IO I2C Host Controller - 51C5
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem3.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col04\4&3b000e53&0&0003
+Device Description:         Surface Touch Screen Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                {2DEDC554-A829-42AB-90E9-E4E4B4772981}\Target_SAM&Category_HID\4&191da002&0&SHP_DEVICE_01
+Device Description:         Surface Hid Mini Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem63.inf
+
+Instance ID:                {2DEDC554-A829-42AB-90E9-E4E4B4772981}\Target_SAM&Category_HID\4&191da002&0&SHP_DEVICE_02
+Device Description:         Surface Hid Mini Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem63.inf
+
+Instance ID:                {2DEDC554-A829-42AB-90E9-E4E4B4772981}\Target_SAM&Category_HID\4&191da002&0&SHP_DEVICE_06
+Device Description:         Surface Hid Mini Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem63.inf
+
+Instance ID:                {2DEDC554-A829-42AB-90E9-E4E4B4772981}\Target_SAM&Category_HID\4&191da002&0&SHP_DEVICE_07
+Device Description:         Surface Hid Mini Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem63.inf
+
+Instance ID:                UEFI\RES_{1e3a00d7-773d-4576-8bee-d8427696c796}\0
+Device Description:         Surface SMF
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                oem50.inf
+
+Instance ID:                {98DE32A9-5D44-419E-B67D-66072BCEF58B}\SISD_DEVICE\3&14bb640e&0&SID_DEVICE_02
+Device Description:         Surface Integration Service
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Stopped
+Driver Name:                oem90.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col09\4&3b000e53&0&0008
+Device Description:         Surface Digitizer Utility
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                USB\VID_045E&PID_0C53&MI_04\6&4618b80&0&0004
+Device Description:         Camera DFU Device
+Class Name:                 USBDevice
+Class GUID:                 {88bae032-5a81-49f0-bc3d-a4ff138216d6}
+Manufacturer Name:          WinUsb Device
+Status:                     Started
+Driver Name:                winusb.inf
+
+Instance ID:                ButtonConverter\ConvertedDevice\5&344c377e&0&0
+Device Description:         Surface Button Converted Portable Button Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                buttonconverter.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A7A0&SUBSYS_00751414&REV_04\3&11583659&0&10
+Device Description:         Intel(R) Iris(R) Xe Graphics
+Class Name:                 Display
+Class GUID:                 {4d36e968-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem139.inf
+Extension Driver Names:     oem138.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col05\4&392f651b&0&0004
+Device Description:         Surface HID Mouse
+Class Name:                 Mouse
+Class GUID:                 {4d36e96f-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                msmouse.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                ACPI\MSHW0084\2&daba3ff&0
+Device Description:         Surface Serial Hub Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem89.inf
+
+Instance ID:                ACPI\ACPI000E\2&daba3ff&0
+Device Description:         Surface ACPI Wake Alarm
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                acpitime.inf
+Extension Driver Names:     oem112.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51A8&SUBSYS_72708086&REV_01\3&11583659&0&F0
+Device Description:         Intel(R) Serial IO UART Host Controller - 51A8
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem5.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col04\5&1b88edcf&0&0003
+Device Description:         Surface Navigation Accessory
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                SWD\DRIVERENUM\{d165bce1-ba1c-4994-a890-fd4bb0ea9b1b}#Vision_SoftwareComponent&5&d1ce17f&0
+Device Description:         Generic software component
+Class Name:                 SoftwareComponent
+Class GUID:                 {5c4c3332-344d-483c-8739-259e934c9cc8}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swcomponent.inf
+
+Instance ID:                SWD\DRIVERENUM\{5d4001b1-5b74-4af5-aa04-65885aa40426}#SurfaceCaptureApo&6&29a2eb0d&0
+Device Description:         Surface Capture APO
+Class Name:                 AudioProcessingObject
+Class GUID:                 {5989fce8-9cd0-467d-8a6a-5419e31529d4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem119.inf
+
+Instance ID:                ACPI\MSHW0040\2&daba3ff&0
+Device Description:         Surface Button
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem54.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A70D&SUBSYS_72708086&REV_00\3&11583659&0&08
+Device Description:         PCI Express Root Port
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                pci.inf
+
+Instance ID:                USB\VID_045E&PID_0C53&MI_02\6&4618b80&0&0002
+Device Description:         Surface IR Camera Front
+Class Name:                 Camera
+Class GUID:                 {ca3e7ab9-b4c3-4ae6-8251-579ef933890f}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem57.inf
+
+Instance ID:                HDAUDIO\SUBFUNC_01&VEN_8086&DEV_281F&NID_0001&SUBSYS_00000000&REV_1000\6&338a2104&0&0002&0000001D
+Device Description:         HD Audio Driver for Display Audio
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem141.inf
+
+Instance ID:                {16C280BF-D438-43C1-BBF3-688CA0D43E2F}\SurfaceSystemManagementFramework\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SMF Core Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem107.inf
+
+Instance ID:                ACPI\INT33A1\1
+Device Description:         Intel(R) Power Engine Plug-in
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                intelpep.inf
+
+Instance ID:                VHF\HID_DEVICE_SYSTEM_VHF\3&12f55104&0&{bc7bd890-7c95-5e96-932c-bd667aa1d375}
+Device Description:         Surface Button VHF HID Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hidvhf.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A71E&SUBSYS_72708086&REV_00\3&11583659&0&68
+Device Description:         Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          Generic USB xHCI Host Controller
+Status:                     Started
+Driver Name:                usbxhci.inf
+
+Instance ID:                USB\VID_045E&PID_0C53&MI_00\6&4618b80&0&0000
+Device Description:         Surface Camera Front
+Class Name:                 Camera
+Class GUID:                 {ca3e7ab9-b4c3-4ae6-8251-579ef933890f}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem57.inf
+
+Instance ID:                PCI\VEN_10DE&DEV_28A0&SUBSYS_00831414&REV_A1\4&2a5a141b&0&0008
+Device Description:         NVIDIA GeForce RTX 4060 Laptop GPU
+Class Name:                 Display
+Class GUID:                 {4d36e968-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          NVIDIA
+Status:                     Started
+Driver Name:                oem27.inf
+
+Instance ID:                BTH\MS_BTHBRB\6&18c354d2&0&1
+Device Description:         Microsoft Bluetooth Enumerator
+Class Name:                 Bluetooth
+Class GUID:                 {e0cbf06c-cd8b-4647-bb8a-263b43f0f974}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                bth.inf
+
+Instance ID:                ROOT\storvsp\0000
+Device Description:         Microsoft Hyper-V Virtual Disk Server
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                wstorvsp.inf
+
+Instance ID:                ACPI\PNP0C02\IoTraps
+Device Description:         Motherboard resources
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Stopped
+Driver Name:                machine.inf
+
+Instance ID:                SWD\DRIVERENUM\{926368f9-7527-4514-99c9-6e7363e7aeac}#KXG80ZNV2T04_KIO__component&6&39c0be9&0
+Device Description:         Kioxia NVMe KXG80ZNV2T04_KIO XG8 Storage Firmware Update
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem100.inf
+
+Instance ID:                ACPI\MSHW0299\2&daba3ff&0
+Device Description:         Surface ACPI Platform Extension Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem52.inf
+
+Instance ID:                PCI\VEN_1E0F&DEV_0010&SUBSYS_00011E0F&REV_01\4&5e35892&0&0030
+Device Description:         Standard NVM Express Controller
+Class Name:                 SCSIAdapter
+Class GUID:                 {4d36e97b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Standard NVM Express Controller
+Status:                     Started
+Driver Name:                stornvme.inf
+
+Instance ID:                UEFI\RES_{2752e6a7-7f4f-42d6-9ac7-6dc534b5bbba}\0
+Device Description:         Surface Camera
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Realtek
+Status:                     Started
+Driver Name:                oem55.inf
+
+Instance ID:                ROOT\UNNAMED_DEVICE\0000
+Device Description:         NVIDIA Virtual Audio Device (Wave Extensible) (WDM)
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          NVIDIA
+Status:                     Started
+Driver Name:                oem30.inf
+
+Instance ID:                UEFI\RES_{fe8944fa-53e7-46b0-ae19-15bbae2705d7}\0
+Device Description:         Surface System Aggregator
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem132.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col01\5&2e429e74&0&0000
+Device Description:         Surface HID Keyboard
+Class Name:                 Keyboard
+Class GUID:                 {4d36e96b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard keyboards)
+Status:                     Started
+Driver Name:                keyboard.inf
+Extension Driver Names:     oem80.inf
+                            oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A73E&SUBSYS_72708086&REV_00&USB4_MS_CM\3&11583659&0&6A
+Device Description:         USB4(TM) Host Router (Microsoft)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          Generic USB4 Host Router
+Status:                     Started
+Driver Name:                usb4hostrouter.inf
+
+Instance ID:                SWD\MMDEVAPI\MicrosoftGSWavetableSynth
+Device Description:         Microsoft GS Wavetable Synth
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                c_swdevice.inf
+
+Instance ID:                STORAGE\Volume\{ba5833d2-d241-11f1-909e-806e6f6e6963}#0000000013D00000
+Device Description:         Volume
+Class Name:                 Volume
+Class GUID:                 {71a27cdd-812a-11d0-bec7-08002be2092f}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volume.inf
+
+Instance ID:                ACPI\MSHW0216\2&daba3ff&0
+Device Description:         Surface IHV GPU Power Controller Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem66.inf
+
+Instance ID:                ACPI\PNP0C0B\2&daba3ff&0
+Device Description:         ACPI Fan
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                machine.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A76E&SUBSYS_72708086&REV_00\3&11583659&0&38
+Device Description:         PCI Express Root Port
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                pci.inf
+
+Instance ID:                UEFI\RES_{8f73d954-cd0e-4785-b147-77c2b0316858}\0
+Device Description:         Surface Wireless Charger
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem122.inf
+
+Instance ID:                HID\HID_DEVICE_SYSTEM_VHF&Col02\4&da574a1&0&0001
+Device Description:         Surface HID Consumer Control Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hidserv.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                {C65C8174-D19C-444B-95D4-40257DB51D7C}\SurfaceSmfThermalClient\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SMF Client Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ROOT\NdisVirtualBus\0000
+Device Description:         NDIS Virtual Network Adapter Enumerator
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                ndisvirtualbus.inf
+
+Instance ID:                BTH\MS_RFCOMM\6&18c354d2&0&0
+Device Description:         Bluetooth Device (RFCOMM Protocol TDI)
+Class Name:                 Bluetooth
+Class GUID:                 {e0cbf06c-cd8b-4647-bb8a-263b43f0f974}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                tdibth.inf
+
+Instance ID:                BTH\MS_BTHPAN\6&18c354d2&0&2
+Device Description:         Bluetooth Device (Personal Area Network)
+Class Name:                 Net
+Class GUID:                 {4d36e972-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                bthpan.inf
+
+Instance ID:                ACPI\NVDA0820\NPCF
+Device Description:         NVIDIA Platform Controllers and Framework
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          NVIDIA
+Status:                     Started
+Driver Name:                oem34.inf
+
+Instance ID:                USB4\ROOT_DEVICE_ROUTER&VID_8086&PID_A73E\4&34a9f288&0&0
+Device Description:         USB4 Root Router (1.0)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          Generic USB4 Device Router
+Status:                     Started
+Driver Name:                usb4devicerouter.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col05\4&3b000e53&0&0004
+Device Description:         Surface Pen BLE LC Adaptation Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem78.inf
+
+Instance ID:                HID\HID_DEVICE_SYSTEM_VHF&Col01\4&da574a1&0&0000
+Device Description:         Portable Device Control device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                buttonconverter.inf
+
+Instance ID:                SWD\RADIO\Bluetooth_c4cb76a9ca3e
+Device Description:         Bluetooth
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                SWD\MMDEVAPI\{0.0.0.00000000}.{37689af1-a9ba-428e-9ed1-5e623ccd7ac4}
+Device Description:         SAMSUNG (HD Audio Driver for Display Audio)
+Class Name:                 AudioEndpoint
+Class GUID:                 {c166523c-fe0c-4a94-a586-f1a80cfbbf3e}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                audioendpoint.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col01\4&392f651b&0&0000
+Device Description:         Surface Touchpad Communications
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                {8e7bd593-6e6c-4c52-86a6-77175494dd8e}\MsVhdHba\1&3030e83&0&01
+Device Description:         Microsoft VHD Loopback Controller
+Class Name:                 SCSIAdapter
+Class GUID:                 {4d36e97b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                vhdmp.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col06\4&392f651b&0&0005
+Device Description:         Surface HID Touchpad
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A706&SUBSYS_72708086&REV_00\3&11583659&0&00
+Device Description:         PCI standard host CPU bridge
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                machine.inf
+
+Instance ID:                {C65C8174-D19C-444B-95D4-40257DB51D7C}\SurfaceSmfSystemClient\3&14bb640e&0&SID_DEVICE_02
+Device Description:         Surface SMF Client Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A77D&SUBSYS_72708086&REV_01\3&11583659&0&50
+Device Description:         Intel(R) Platform Monitoring Technology Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel(R) Platform Monitoring Technology Device
+Status:                     Started
+Driver Name:                intelpmt.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col05\5&1b88edcf&0&0004
+Device Description:         HID-compliant device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+
+Instance ID:                ACPI\MSHW0187\1
+Device Description:         Surface Thermal Policy Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem110.inf
+
+Instance ID:                USB\VID_8087&PID_0032\5&2cdbcaf7&0&10
+Device Description:         Intel(R) Wireless Bluetooth(R)
+Class Name:                 Bluetooth
+Class GUID:                 {e0cbf06c-cd8b-4647-bb8a-263b43f0f974}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem131.inf
+
+Instance ID:                ACPI\MSHW0005\2&daba3ff&0
+Device Description:         GPIO Laptop or Slate Indicator Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                msgpiowin32.inf
+
+Instance ID:                ACPI\MSHW0188\3
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\4
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\5
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\6
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\7
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\9
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\a
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\b
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\c
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51ED&SUBSYS_72708086&REV_01\3&11583659&0&A0
+Device Description:         Intel(R) USB 3.10 eXtensible Host Controller - 1.20 (Microsoft)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          Generic USB xHCI Host Controller
+Status:                     Started
+Driver Name:                usbxhci.inf
+
+Instance ID:                {BFD21D0B-D701-435B-AF19-4A20677898D3}\SurfaceBattery\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface Battery
+Class Name:                 Battery
+Class GUID:                 {72631e54-78a4-11d0-bcf7-00aa00b7b32a}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem53.inf
+
+Instance ID:                SWD\DRIVERENUM\{06ff0735-e049-447f-b701-879a3de533c4}#SurfaceRenderAPO&6&29a2eb0d&0
+Device Description:         Microsoft Surface APO
+Class Name:                 AudioProcessingObject
+Class GUID:                 {5989fce8-9cd0-467d-8a6a-5419e31529d4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem84.inf
+
+Instance ID:                HID\ConvertedDevice&Col03\6&de0b186&0&0002
+Device Description:         Surface HID System Controller
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                USB\VID_1A40&PID_0101\5&2cdbcaf7&0&5
+Device Description:         Generic USB Hub
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Standard USB HUBs)
+Status:                     Started
+Driver Name:                usbhub3.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51BF&SUBSYS_72708086&REV_01\3&11583659&0&E0
+Device Description:         Intel(R) PCI Express Root Port #8 - 51BF
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          INTEL
+Status:                     Started
+Driver Name:                oem6.inf
+
+Instance ID:                {98DE32A9-5D44-419E-B67D-66072BCEF58B}\SurfaceSarManager\3&14bb640e&0&SID_DEVICE_04
+Device Description:         Surface Radio Monitor
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem88.inf
+
+Instance ID:                ROOT\mssmbios\0000
+Device Description:         Microsoft System Management BIOS Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                mssmbios.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51D8&SUBSYS_72708086&REV_01\3&11583659&0&80
+Device Description:         Intel(R) Serial IO I2C Host Controller - 51D8
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem3.inf
+
+Instance ID:                SWD\BthLC\{E2CB947B-DD44-40E9-8605-09D4D4368D66}
+Device Description:         Microsoft Loosely-Coupled Bluetooth Device Enumerator
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                STORAGE\Volume\{ba5833d2-d241-11f1-909e-806e6f6e6963}#0000000012D00000
+Device Description:         Volume
+Class Name:                 Volume
+Class GUID:                 {71a27cdd-812a-11d0-bec7-08002be2092f}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volume.inf
+
+Instance ID:                HID\ConvertedDevice&Col02\6&de0b186&0&0001
+Device Description:         Surface HID Consumer Control Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hidserv.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_519D&SUBSYS_72708086&REV_01\3&11583659&0&F8
+Device Description:         Intel(R) LPC Controller - 519D
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          INTEL
+Status:                     Started
+Driver Name:                oem6.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01\3&11583659&0&86
+Device Description:         Intel(R) Quick SPI Host Controller - 51D0
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                oem35.inf
+Extension Driver Names:     oem121.inf
+                            oem126.inf
+
+Instance ID:                SWD\COMPUTER\MFG_Microsoft_Corporation&FAM_Surface&PROD_Surface_Laptop_Studio_2&SKU_Surface_Laptop_Studio_2_2029
+Device Description:         Microsoft Corporation Surface Laptop Studio 2
+Class Name:                 Computer
+Class GUID:                 {4d36e966-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                compdev.inf
+Extension Driver Names:     VocaEffectPack-Extension.inf
+
+Instance ID:                INTELAUDIO\DSP_CTLR_DEV_51CA&VEN_8086&DEV_0222&SUBSYS_72708086&REV_0001\4&19f46b9b&0&0800DIF_000A&UIF_0000
+Device Description:         Intel® Smart Sound Technology OED
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel(R) Corporation
+Status:                     Started
+Driver Name:                oem8.inf
+
+Instance ID:                HID\ConvertedDevice&Col01\6&de0b186&0&0000
+Device Description:         Surface HID Keyboard
+Class Name:                 Keyboard
+Class GUID:                 {4d36e96b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard keyboards)
+Status:                     Started
+Driver Name:                keyboard.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col02\5&2e429e74&0&0001
+Device Description:         Surface HID Pen Bluetooth OOB Coupling
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                ROOT\SYSTEM\0000
+Device Description:         Plug and Play Software Device Enumerator
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                swenum.inf
+
+Instance ID:                USB\VID_046D&PID_C542\5&2cdbcaf7&0&2
+Device Description:         USB Input Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+
+Instance ID:                SWD\DRIVERENUM\mep_camera_component&6&28623910&0
+Device Description:         Windows Studio Effects Camera
+Class Name:                 SoftwareComponent
+Class GUID:                 {5c4c3332-344d-483c-8739-259e934c9cc8}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem37.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\0
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\1
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\2
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\3
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\4
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\5
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\6
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\7
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\8
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\9
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\a
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\b
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\c
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\d
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\e
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\f
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                PCI\VEN_10EC&DEV_525A&SUBSYS_00811414&REV_01\00000001004CE00000
+Device Description:         Realtek PCIE CardReader
+Class Name:                 MTD
+Class GUID:                 {4d36e970-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Realtek Semiconductor Corp.
+Status:                     Started
+Driver Name:                oem17.inf
+
+Instance ID:                STORAGE\Volume\{ba5833d2-d241-11f1-909e-806e6f6e6963}#0000000000100000
+Device Description:         Volume
+Class Name:                 Volume
+Class GUID:                 {71a27cdd-812a-11d0-bec7-08002be2092f}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volume.inf
+
+Instance ID:                UEFI\RES_{1df62903-7c76-48d5-94d2-0bfa94145fd2}\0
+Device Description:         Surface UEFI
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                oem136.inf
+
+Instance ID:                ROOT\RDPBUS\0000
+Device Description:         Remote Desktop Device Redirector Bus
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                rdpbus.inf
+
+Get-ItemProperty "HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_145F&PID_02F9\5&2cdbcaf7&0&2"
+
+
+DeviceDesc          : @usb.inf,%usb\composite.devicedesc%;USB Composite Device
+LocationInformation : Port_#0002.Hub_#0002
+Capabilities        : 132
+Address             : 2
+ContainerID         : {b598c838-d274-11f1-90a4-c4cb76a9ca3e}
+HardwareID          : {USB\VID_145F&PID_02F9&REV_0002, USB\VID_145F&PID_02F9}
+CompatibleIDs       : {USB\COMPAT_VID_145F&DevClass_00&SubClass_00&Prot00, USB\COMPAT_VID_145F&DevClass_00&SubClass_00, 
+                      USB\COMPAT_VID_145F&DevClass_00, USB\DevClass_00&SubClass_00&Prot_00...}
+ClassGUID           : {36fc9e60-c465-11cf-8056-444553540000}
+Service             : usbccgp
+Driver              : {36fc9e60-c465-11cf-8056-444553540000}\0007
+Mfg                 : @usb.inf,%generic.mfg%;(Standard USB Host Controller)
+ConfigFlags         : 0
+ParentIdPrefix      : 6&31723b6d&0
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\USB\VID_145F&PID_02F9\5&2cdbcaf7&0&2
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\USB\VID_145F&PID_02F9
+PSChildName         : 5&2cdbcaf7&0&2
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+
+
+Get-Item "HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_145F&PID_02F9\5&2cdbcaf7&0&2"
+
+
+    Hive: HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\USB\VID_145F&PID_02F9
+
+
+Name                           Property                                                                                                              
+----                           --------                                                                                                              
+5&2cdbcaf7&0&2                 DeviceDesc          : @usb.inf,%usb\composite.devicedesc%;USB Composite Device                                        
+                               LocationInformation : Port_#0002.Hub_#0002                                                                            
+                               Capabilities        : 132                                                                                             
+                               Address             : 2                                                                                               
+                               ContainerID         : {b598c838-d274-11f1-90a4-c4cb76a9ca3e}                                                          
+                               HardwareID          : {USB\VID_145F&PID_02F9&REV_0002, USB\VID_145F&PID_02F9}                                         
+                               CompatibleIDs       : {USB\COMPAT_VID_145F&DevClass_00&SubClass_00&Prot00,                                            
+                               USB\COMPAT_VID_145F&DevClass_00&SubClass_00,                                                                          
+                                                     USB\COMPAT_VID_145F&DevClass_00, USB\DevClass_00&SubClass_00&Prot_00...}                        
+                               ClassGUID           : {36fc9e60-c465-11cf-8056-444553540000}                                                          
+                               Service             : usbccgp                                                                                         
+                               Driver              : {36fc9e60-c465-11cf-8056-444553540000}\0007                                                     
+                               Mfg                 : @usb.inf,%generic.mfg%;(Standard USB Host Controller)                                           
+                               ConfigFlags         : 0                                                                                               
+                               ParentIdPrefix      : 6&31723b6d&0                                                                                    
+
+
+pnputil /remove-device "HID#VID_145F&PID_02F9&MI_01&COL01#7&309FE65&0&0000"
+Microsoft PnP Utility
+
+pnputil /remove-device "HID#VID_145F&PID_02F9&MI_01&COL02#7&309FE65&0&0001"
+Microsoft PnP Utility
+
+pnputil /remove-device "HID#VID_145F&PID_02F9&MI_01&COL03#7&309FE65&0&0002"
+Microsoft PnP Utility
+
+pnputil /remove-device "HID#VID_145F&PID_02F9&MI_01&COL04#7&309FE65&0&0003"
+Microsoft PnP Utility
+
+pnputil /remove-device "HID#VID_145F&PID_02F9&MI_00#7&1ACD8AAA&0&0000"
+Microsoft PnP Utility
+
+pnputil /remove-device "USB#VID_145F&PID_02F9&MI_00#6&31723B6D&0&0000"
+Microsoft PnP Utility
+
+pnputil /remove-device "USB#VID_145F&PID_02F9&MI_01#6&31723B6D&0&0001"
+Microsoft PnP Utility
+
+pnputil /remove-device "USB#VID_145F&PID_02F9#5&2CDBCAF7&0&2"
+Microsoft PnP Utility
+
+pnputil /enum-devices /connected
+Microsoft PnP Utility
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col01\4&3b000e53&0&0000
+Device Description:         Surface Touch Communications
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col06\4&3b000e53&0&0005
+Device Description:         Surface Touch G6 Firmware Update
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem56.inf
+Extension Driver Names:     oem113.inf
+
+Instance ID:                ACPI\PNP0C02\1
+Device Description:         Motherboard resources
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Stopped
+Driver Name:                machine.inf
+
+Instance ID:                ACPI\PNP0C02\5
+Device Description:         Motherboard resources
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Stopped
+Driver Name:                machine.inf
+
+Instance ID:                SW\{96E080C7-143C-11D1-B40F-00A0C9223196}\{3C0D501A-140B-11D1-B40F-00A0C9223196}
+Device Description:         Microsoft Streaming Service Proxy
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                ksfilter.inf
+
+Instance ID:                UEFI\RES_{3f977e1a-03f8-479e-b84a-ddbdc70290df}\0
+Device Description:         Surface TCON
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem109.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col02\4&392f651b&0&0001
+Device Description:         Surface TouchPad Processor
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                heat.inf
+Extension Driver Names:     oem116.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51B0&SUBSYS_72708086&REV_01\3&11583659&0&E8
+Device Description:         Intel(R) PCI Express Root Port #9 - 51B0
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          INTEL
+Status:                     Started
+Driver Name:                oem6.inf
+
+Instance ID:                HID\VID_046D&PID_C542&Col02\6&df41596&0&0001
+Device Description:         HID-compliant device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col07\4&392f651b&0&0006
+Device Description:         Surface Touchpad Configuration
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                mtconfig.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col01\5&1b88edcf&0&0000
+Device Description:         Surface HID Keyboard
+Class Name:                 Keyboard
+Class GUID:                 {4d36e96b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard keyboards)
+Status:                     Started
+Driver Name:                keyboard.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                ACPI\ACPI000C\2&daba3ff&0
+Device Description:         ACPI Processor Aggregator
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                acpipagr.inf
+
+Instance ID:                HID\VID_046D&PID_C542&Col01\6&df41596&0&0000
+Device Description:         HID-compliant mouse
+Class Name:                 Mouse
+Class GUID:                 {4d36e96f-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                msmouse.inf
+
+Instance ID:                {2683FA3B-3E0B-4EA5-9F3F-A8CEA5A069DA}\SurfaceSmfVpuClient\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SMF Vpu Client Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem93.inf
+
+Instance ID:                HID\HID_DEVICE_SYSTEM_VHF&Col02\4&2fe1f27&0&0001
+Device Description:         Surface HID Consumer Control Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hidserv.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_6240&SUBSYS_00691414&REV_00\4&f3d101f&0&00E8
+Device Description:         Intel(R) NPU
+Class Name:                 ComputeAccelerator
+Class GUID:                 {f01a9d53-3ff6-48d2-9f97-c8a7004be10c}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem40.inf
+
+Instance ID:                ACPI\MSHW0125\4&6fc18e5&0
+Device Description:         Surface Display Hardware Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem58.inf
+
+Instance ID:                ROOT\volmgr\0000
+Device Description:         Volume Manager
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volmgr.inf
+
+Instance ID:                {624C9537-FDD7-4EFF-8FB6-80962156E911}\SMLS_DEVICE\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface Machine Learning Service Device
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Stopped
+Driver Name:                oem68.inf
+
+Instance ID:                HID\HID_DEVICE_SYSTEM_VHF&Col01\4&2fe1f27&0&0000
+Device Description:         Surface HID Keyboard
+Class Name:                 Keyboard
+Class GUID:                 {4d36e96b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard keyboards)
+Status:                     Started
+Driver Name:                keyboard.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                SWD\DRIVERENUM\{f61923a0-76b3-4773-94ee-8102f9b2c1ac}#DolbyAPO_DAX3HSA_DolbyAccessOEM&6&29a2eb0d&0
+Device Description:         DolbyAPO Software Device (HSA)
+Class Name:                 SoftwareComponent
+Class GUID:                 {5c4c3332-344d-483c-8739-259e934c9cc8}
+Manufacturer Name:          Dolby
+Status:                     Started
+Driver Name:                oem20.inf
+
+Instance ID:                {C65C8174-D19C-444B-95D4-40257DB51D7C}\SurfaceSmfFanClient\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SMF Client Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                SWD\SensorSwDeviceEnumerator\SDO#{00000000-0000-0000-FFFF-FFFFFFFFFFFF}#0000#5
+Device Description:         Simple Device Orientation Sensor
+Class Name:                 Sensor
+Class GUID:                 {5175d334-c371-4806-b3ba-71fd53c9258d}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                SWD\DRIVERENUM\{9b47ad29-0998-405d-9c76-d2442cb363df}#RealtekAPO&6&29a2eb0d&0
+Device Description:         Realtek Audio Effects Component
+Class Name:                 AudioProcessingObject
+Class GUID:                 {5989fce8-9cd0-467d-8a6a-5419e31529d4}
+Manufacturer Name:          Realtek
+Status:                     Started
+Driver Name:                oem46.inf
+
+Instance ID:                ACPI\INTC1055\2&daba3ff&0
+Device Description:         Intel(R) Serial IO GPIO Host Controller - INTC1055
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem2.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\10
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\11
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\12
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\13
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                USB\VID_25A4&PID_9311\000000000001
+Device Description:         USB C Video Adaptor      
+Class Name:                 USBDevice
+Class GUID:                 {88bae032-5a81-49f0-bc3d-a4ff138216d6}
+Manufacturer Name:          WinUsb Device
+Status:                     Started
+Driver Name:                winusb.inf
+
+Instance ID:                ROOT\VMBus\0000
+Device Description:         Microsoft Hyper-V Virtual Machine Bus Provider
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                wvmbusr.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51EF&SUBSYS_72708086&REV_01\3&11583659&0&A2
+Device Description:         Intel(R) Shared SRAM - 51EF
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          INTEL
+Status:                     Stopped
+Driver Name:                oem6.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col03\5&2e429e74&0&0002
+Device Description:         Surface Pen BLE LC Adaptation Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem78.inf
+
+Instance ID:                ROOT\BasicDisplay\0000
+Device Description:         Microsoft Basic Display Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard display types)
+Status:                     Started
+Driver Name:                basicdisplay.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51A4&SUBSYS_72708086&REV_01\3&11583659&0&FD
+Device Description:         Intel(R) SPI (flash) Controller - 51A4
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          INTEL
+Status:                     Stopped
+Driver Name:                oem6.inf
+
+Instance ID:                SWD\DRIVERENUM\{96bedf2c-18cb-4a15-b821-5e95ed0fea61}#VocaEffectPack&1&2dd014b3&0
+Device Description:         Voice Clarity
+Class Name:                 AudioProcessingObject
+Class GUID:                 {5989fce8-9cd0-467d-8a6a-5419e31529d4}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem146.inf
+
+Instance ID:                ROOT\hvservice\0000
+Device Description:         Microsoft Hypervisor Service
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hvservice.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51CA&SUBSYS_72708086&REV_01\3&11583659&0&FB
+Device Description:         Intel® Smart Sound Technology BUS
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel(R) Corporation
+Status:                     Started
+Driver Name:                oem7.inf
+Extension Driver Names:     oem143.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A73F&SUBSYS_72708086&REV_00\3&11583659&0&39
+Device Description:         PCI Express Root Port
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                pci.inf
+
+Instance ID:                STORAGE\Volume\{ba5833d2-d241-11f1-909e-806e6f6e6963}#000001DCADE00000
+Device Description:         Volume
+Class Name:                 Volume
+Class GUID:                 {71a27cdd-812a-11d0-bec7-08002be2092f}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volume.inf
+
+Instance ID:                HID\Target_SAM&Category_HID\5&1f3ccfa&0&0000
+Device Description:         HID Sensor Collection V2
+Class Name:                 Sensor
+Class GUID:                 {5175d334-c371-4806-b3ba-71fd53c9258d}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                sensorshidclassdriver.inf
+
+Instance ID:                USB\ROOT_HUB30\4&338de6a&0&0
+Device Description:         USB Root Hub (USB 3.0)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Standard USB HUBs)
+Status:                     Started
+Driver Name:                usbhub3.inf
+
+Instance ID:                ROOT\VMS_VSMP\0000
+Device Description:         Hyper-V Virtual Switch Extension Adapter
+Class Name:                 Net
+Class GUID:                 {4d36e972-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                wvms_mp_windows.inf
+
+Instance ID:                SWD\MSRRAS\{5e259276-bc7e-40e3-b93b-8f89b5f3abc0}
+Device Description:         Microsoft RRAS Root Enumerator
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col02\4&3b000e53&0&0001
+Device Description:         Surface Touch Pen Processor
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                heat.inf
+Extension Driver Names:     oem114.inf
+
+Instance ID:                INTELAUDIO\SGPC_FUNC_01&VEN_8086&DEV_281F&SUBSYS_80860101&REV_1000\5&c7ca192&0&0201DIF_000A&UIF_0000
+Device Description:         HD Audio Driver for Display Audio
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem141.inf
+
+Instance ID:                HID\Target_SAM&Category_HID\5&3882244c&0&0000
+Device Description:         Surface UCM UCSI HID Client
+Class Name:                 UCM
+Class GUID:                 {e6f1aa1c-7f3b-4473-b2e8-c97d8ac71d53}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem117.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col07\4&3b000e53&0&0006
+Device Description:         Surface Touch Pen Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                USB\ROOT_HUB30\4&2c12e962&0&0
+Device Description:         USB Root Hub (USB 3.0)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Standard USB HUBs)
+Status:                     Started
+Driver Name:                usbhub3.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51C6&SUBSYS_72708086&REV_01\3&11583659&0&C9
+Device Description:         Intel(R) Serial IO I2C Host Controller - 51C6
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem3.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col0A\4&3b000e53&0&0009
+Device Description:         Surface Pen Utility
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col03\4&392f651b&0&0002
+Device Description:         Surface Touchpad G7 Firmware Update
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem56.inf
+Extension Driver Names:     oem115.inf
+
+Instance ID:                ROOT\VID\0000
+Device Description:         Microsoft Hyper-V Virtualization Infrastructure Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                wvid.inf
+
+Instance ID:                INTELAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10EC1282&REV_1000\5&c7ca192&0&0001DIF_000A&UIF_0000
+Device Description:         Surface High Definition Audio
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Realtek
+Status:                     Started
+Driver Name:                oem48.inf
+Extension Driver Names:     oem18.inf
+                            oem47.inf
+                            oem85.inf
+                            oem120.inf
+
+Instance ID:                ACPI\PNP0C02\ISCLK
+Device Description:         Motherboard resources
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Stopped
+Driver Name:                machine.inf
+
+Instance ID:                ROOT\CompositeBus\0000
+Device Description:         Composite Bus Enumerator
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                compositebus.inf
+
+Instance ID:                ROOT\vdrvroot\0000
+Device Description:         Microsoft Virtual Drive Enumerator
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                vdrvroot.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col02\5&1b88edcf&0&0001
+Device Description:         Surface HID System Controller
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                UEFI\RES_{43968f14-894c-44ae-902e-dc710110482e}\0
+Device Description:         Surface GPU
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Nvidia
+Status:                     Started
+Driver Name:                oem24.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51E0&SUBSYS_72708086&REV_01\3&11583659&0&B0
+Device Description:         Intel(R) Management Engine Interface #1
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                oem135.inf
+
+Instance ID:                UEFI\RES_{a6fd6b6f-604f-4586-b62f-00713d73996f}\0
+Device Description:         Surface Retimer
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                oem86.inf
+
+Instance ID:                ROOT\spaceport\0000
+Device Description:         Microsoft Storage Spaces Controller
+Class Name:                 SCSIAdapter
+Class GUID:                 {4d36e97b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                spaceport.inf
+
+Instance ID:                {1392777D-8FD5-4F17-B1BD-A03F96DBFF19}\INTEL_ICPS\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Intel Connectivity Performance Suite
+Class Name:                 SoftwareComponent
+Class GUID:                 {5c4c3332-344d-483c-8739-259e934c9cc8}
+Manufacturer Name:          Intel Corporation
+Status:                     Stopped
+Driver Name:                oem33.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51B2&SUBSYS_72708086&REV_01\3&11583659&0&EA
+Device Description:         Intel(R) PCI Express Root Port #11 - 51B2
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          INTEL
+Status:                     Started
+Driver Name:                oem6.inf
+
+Instance ID:                ROOT\KDNIC\0000
+Device Description:         Microsoft Kernel Debug Network Adapter
+Class Name:                 Net
+Class GUID:                 {4d36e972-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                kdnic.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51E8&SUBSYS_72708086&REV_01\3&11583659&0&A8
+Device Description:         Intel(R) Serial IO I2C Host Controller - 51E8
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem3.inf
+
+Instance ID:                {A1B1D6F0-64EE-4B00-B2B4-F8EA484AAA50}\SurfaceSmfDisplayClient\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SMF Display Client Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem92.inf
+
+Instance ID:                USB\VID_045E&PID_0C53\200901010001
+Device Description:         USB Composite Device
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Standard USB Host Controller)
+Status:                     Started
+Driver Name:                usb.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A74D&SUBSYS_72708086&REV_00\3&11583659&0&30
+Device Description:         PCI Express Root Port
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                pci.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot1
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot2
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot3
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot4
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot5
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot6
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                STORAGE\VolumeSnapshot\HarddiskVolumeSnapshot7
+Device Description:         Generic volume shadow copy
+Class Name:                 VolumeSnapshot
+Class GUID:                 {533c5b84-ec70-11d2-9505-00c04f79deaf}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volsnap.inf
+
+Instance ID:                USB4\VIRTUAL_POWER_PDO\4&34a9f288&0&0
+Device Description:         USB4 Virtual power coordination device
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Started
+
+Instance ID:                SWD\DRIVERENUM\{f61923a0-76b3-4773-94ee-8102f9b2c1ac}#DolbyAPO_DAX3APOSVC&6&29a2eb0d&0
+Device Description:         DolbyAPO SWC Device
+Class Name:                 AudioProcessingObject
+Class GUID:                 {5989fce8-9cd0-467d-8a6a-5419e31529d4}
+Manufacturer Name:          Dolby
+Status:                     Started
+Driver Name:                oem19.inf
+
+Instance ID:                ACPI\PNP0C0D\2&daba3ff&0
+Device Description:         ACPI Lid
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                machine.inf
+
+Instance ID:                UEFI\RES_{68242fea-649f-4722-9894-3e4a5aa9b82b}\0
+Device Description:         Surface PD Controller
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem72.inf
+
+Instance ID:                SWD\MMDEVAPI\{0.0.1.00000000}.{1d624ee2-9f75-48a8-931c-2c403eeeec85}
+Device Description:         Surface Stereo Microphones (Surface High Definition Audio)
+Class Name:                 AudioEndpoint
+Class GUID:                 {c166523c-fe0c-4a94-a586-f1a80cfbbf3e}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                audioendpoint.inf
+
+Instance ID:                {d69c83f8-149b-4fd3-9275-19762bd88160}\SurfacePowerTrackerCore\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SPT Core
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem83.inf
+
+Instance ID:                SCSI\Disk&Ven_NVMe&Prod_KXG80ZNV2T04-KIO\5&28035728&0&000000
+Device Description:         KXG80ZNV2T04-KIOXIA
+Class Name:                 DiskDrive
+Class GUID:                 {4d36e967-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard disk drives)
+Status:                     Started
+Driver Name:                disk.inf
+Extension Driver Names:     oem95.inf
+
+Instance ID:                BTH\MS_BTHLE\6&18c354d2&0&3
+Device Description:         Microsoft Bluetooth LE Enumerator
+Class Name:                 Bluetooth
+Class GUID:                 {e0cbf06c-cd8b-4647-bb8a-263b43f0f974}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                bthleenum.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col03\4&3b000e53&0&0002
+Device Description:         Surface Digitizer Utility
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                SWD\DRIVERENUM\IGS&4&12949b5&0
+Device Description:         Intel(R) Graphics Software
+Class Name:                 SoftwareComponent
+Class GUID:                 {5c4c3332-344d-483c-8739-259e934c9cc8}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem142.inf
+
+Instance ID:                ROOT\WINDOWSHELLOFACESOFTWAREDRIVER\0000
+Device Description:         Facial Recognition (Windows Hello) Software Device
+Class Name:                 Biometric
+Class GUID:                 {53d29ef7-377c-4d14-864b-eb3a85769359}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                helloface.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col08\4&3b000e53&0&0007
+Device Description:         Surface Pen Cfu Over Ble LC Connection
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem79.inf
+Extension Driver Names:     oem73.inf
+                            oem129.inf
+
+Instance ID:                INTELAUDIO\CTLR_DEV_51CA&LINKTYPE_06&DEVTYPE_06&VEN_8086&DEV_AE50&SUBSYS_72708086&REV_0001\0601DIF_000A&UIF_0000
+Device Description:         Intel® Smart Sound Technology for USB Audio
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel(R) Corporation
+Status:                     Started
+Driver Name:                oem9.inf
+
+Instance ID:                ROOT\UMBUS\0000
+Device Description:         UMBus Root Bus Enumerator
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                umbus.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col04\4&392f651b&0&0003
+Device Description:         Surface Digitizer Utility
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                {4047F442-B3B0-4517-8C6F-9EEA770022B1}\SurfacePowerStateDriver\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface Power State Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem82.inf
+
+Instance ID:                ROOT\CAD\0000
+Device Description:         Charge Arbitration Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                ChargeArbitration.inf
+
+Instance ID:                SWD\SGDEVAPI\9B7E954C0C7249B6CCFC5D6EB58A9E9D8326193CDDE53C369A00ABDDB61A6438
+Device Description:         Surface Camera Sensor Group
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                ACPI\INTC6001\2&daba3ff&0
+Device Description:         Trusted Platform Module 2.0
+Class Name:                 SecurityDevices
+Class GUID:                 {d94ee5d8-d189-4994-83d2-f68d7d41b0e6}
+Manufacturer Name:          (Standard)
+Status:                     Started
+Driver Name:                tpm.inf
+
+Instance ID:                SWD\RADIO\{3DB5895D-CC28-44B3-AD3D-6F01A782B8D2}
+Device Description:         Microsoft Radio Device Enumeration Bus
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col03\5&1b88edcf&0&0002
+Device Description:         Surface HID Consumer Control Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hidserv.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_2725&SUBSYS_00208086&REV_1A\4&37dd59f1&0&00E0
+Device Description:         Intel(R) Wi-Fi 6E AX210 160MHz
+Class Name:                 Net
+Class GUID:                 {4d36e972-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem130.inf
+
+Instance ID:                SWD\MSDAS\{ce958e9a-424f-4c88-86f4-11314821e75a}
+Device Description:         Microsoft Device Association Root Enumerator
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                VHF\HID_DEVICE_SYSTEM_VHF\3&12f55104&0&{b5a92f8d-fc23-590d-a967-03b8f061939d}
+Device Description:         Surface Button VHF HID Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hidvhf.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                SWD\RADIO\{57CA5C9B-5956-4E68-B994-C3E07710C662}
+Device Description:         Wi-Fi
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                ROOT\ACPI_HAL\0000
+Device Description:         ACPI x64-based PC
+Class Name:                 Computer
+Class GUID:                 {4d36e966-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard computers)
+Status:                     Started
+Driver Name:                hal.inf
+
+Instance ID:                SWD\DRIVERENUM\VEN_8086_DEV_6240_component&5&326d6e13&0
+Device Description:         Windows Studio Effects Driver
+Class Name:                 SoftwareComponent
+Class GUID:                 {5c4c3332-344d-483c-8739-259e934c9cc8}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem38.inf
+
+Instance ID:                {5d624f94-8850-40c3-a3fa-a4fd2080baf3}\vwifimp_wfd\5&5a3ab36&0&11
+Device Description:         Microsoft Wi-Fi Direct Virtual Adapter
+Class Name:                 Net
+Class GUID:                 {4d36e972-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                netvwifimp.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01\3&11583659&0&87
+Device Description:         Intel(R) Quick SPI Host Controller - 51D1
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                oem35.inf
+
+Instance ID:                UEFI\RES_{e1016dfa-61ea-44b1-8f6b-8679678131c9}\0
+Device Description:         Surface ME
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                oem137.inf
+
+Instance ID:                {9086E8DA-C79D-4B1D-9B5A-9A7001F136CC}\Target_SAM&Category_HostRegister\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface Hot Plug - SAM
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem64.inf
+
+Instance ID:                SWD\MMDEVAPI\{0.0.0.00000000}.{1521d0c0-a6c7-4ca2-8f70-03e5817a9363}
+Device Description:         Surface Omnisonic Speakers (Surface High Definition Audio)
+Class Name:                 AudioEndpoint
+Class GUID:                 {c166523c-fe0c-4a94-a586-f1a80cfbbf3e}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                audioendpoint.inf
+
+Instance ID:                ACPI\PNP0A08\0
+Device Description:         PCI Express Root Complex
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                pci.inf
+
+Instance ID:                {46D68EA0-8B35-45CE-8238-B84DBDF4E77A}\SurfaceSystemTelemetryDriver\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface System Telemetry Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem108.inf
+
+Instance ID:                ACPI\MSHW0360\2&daba3ff&0
+Device Description:         Surface Integration
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem134.inf
+
+Instance ID:                DISPLAY\SAM723F\4&12949b5&0&UID24645
+Device Description:         Generic Monitor (SAMSUNG)
+Class Name:                 Monitor
+Class GUID:                 {4d36e96e-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard monitor types)
+Status:                     Started
+Driver Name:                monitor.inf
+
+Instance ID:                ROOT\VPCIVSP\0000
+Device Description:         Microsoft Hyper-V PCI Server
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                wvpcivsp.inf
+
+Instance ID:                {80499AFE-C9B5-4EF5-A3C9-B2D6304832D3}\SurfaceSmfRaptorlakeClient\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SMF CPU Client Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem133.inf
+
+Instance ID:                ACPI_HAL\PNP0C08\0
+Device Description:         Microsoft ACPI-Compliant System
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                acpi.inf
+
+Instance ID:                HTREE\ROOT\0
+Device Description:         Unknown
+Class Name:                 Unknown
+Class GUID:                 Unknown
+Manufacturer Name:          Unknown
+Status:                     Started
+
+Instance ID:                ROOT\BasicRender\0000
+Device Description:         Microsoft Basic Render Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                basicrender.inf
+
+Instance ID:                SWD\MSRRAS\MS_SSTPMINIPORT
+Device Description:         WAN Miniport (SSTP)
+Class Name:                 Net
+Class GUID:                 {4d36e972-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                netsstpa.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A74F&SUBSYS_72708086&REV_00\3&11583659&0&40
+Device Description:         Intel(R) GNA Scoring Accelerator module
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem22.inf
+
+Instance ID:                DISPLAY\SHP1587\4&12949b5&0&UID8388688
+Device Description:         Surface Calibrated Panel V2
+Class Name:                 Monitor
+Class GUID:                 {4d36e96e-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem71.inf
+Extension Driver Names:     oem70.inf
+
+Instance ID:                ACPI_HAL\UEFI\0
+Device Description:         Microsoft UEFI-Compliant System
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                uefi.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51C5&SUBSYS_72708086&REV_01\3&11583659&0&C8
+Device Description:         Intel(R) Serial IO I2C Host Controller - 51C5
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem3.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col04\4&3b000e53&0&0003
+Device Description:         Surface Touch Screen Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                {2DEDC554-A829-42AB-90E9-E4E4B4772981}\Target_SAM&Category_HID\4&191da002&0&SHP_DEVICE_01
+Device Description:         Surface Hid Mini Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem63.inf
+
+Instance ID:                {2DEDC554-A829-42AB-90E9-E4E4B4772981}\Target_SAM&Category_HID\4&191da002&0&SHP_DEVICE_02
+Device Description:         Surface Hid Mini Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem63.inf
+
+Instance ID:                {2DEDC554-A829-42AB-90E9-E4E4B4772981}\Target_SAM&Category_HID\4&191da002&0&SHP_DEVICE_06
+Device Description:         Surface Hid Mini Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem63.inf
+
+Instance ID:                {2DEDC554-A829-42AB-90E9-E4E4B4772981}\Target_SAM&Category_HID\4&191da002&0&SHP_DEVICE_07
+Device Description:         Surface Hid Mini Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem63.inf
+
+Instance ID:                UEFI\RES_{1e3a00d7-773d-4576-8bee-d8427696c796}\0
+Device Description:         Surface SMF
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                oem50.inf
+
+Instance ID:                {98DE32A9-5D44-419E-B67D-66072BCEF58B}\SISD_DEVICE\3&14bb640e&0&SID_DEVICE_02
+Device Description:         Surface Integration Service
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Stopped
+Driver Name:                oem90.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col09\4&3b000e53&0&0008
+Device Description:         Surface Digitizer Utility
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                USB\VID_045E&PID_0C53&MI_04\6&4618b80&0&0004
+Device Description:         Camera DFU Device
+Class Name:                 USBDevice
+Class GUID:                 {88bae032-5a81-49f0-bc3d-a4ff138216d6}
+Manufacturer Name:          WinUsb Device
+Status:                     Started
+Driver Name:                winusb.inf
+
+Instance ID:                ButtonConverter\ConvertedDevice\5&344c377e&0&0
+Device Description:         Surface Button Converted Portable Button Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                buttonconverter.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A7A0&SUBSYS_00751414&REV_04\3&11583659&0&10
+Device Description:         Intel(R) Iris(R) Xe Graphics
+Class Name:                 Display
+Class GUID:                 {4d36e968-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem139.inf
+Extension Driver Names:     oem138.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col05\4&392f651b&0&0004
+Device Description:         Surface HID Mouse
+Class Name:                 Mouse
+Class GUID:                 {4d36e96f-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                msmouse.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                ACPI\MSHW0084\2&daba3ff&0
+Device Description:         Surface Serial Hub Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem89.inf
+
+Instance ID:                ACPI\ACPI000E\2&daba3ff&0
+Device Description:         Surface ACPI Wake Alarm
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                acpitime.inf
+Extension Driver Names:     oem112.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51A8&SUBSYS_72708086&REV_01\3&11583659&0&F0
+Device Description:         Intel(R) Serial IO UART Host Controller - 51A8
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem5.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col04\5&1b88edcf&0&0003
+Device Description:         Surface Navigation Accessory
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                SWD\DRIVERENUM\{d165bce1-ba1c-4994-a890-fd4bb0ea9b1b}#Vision_SoftwareComponent&5&d1ce17f&0
+Device Description:         Generic software component
+Class Name:                 SoftwareComponent
+Class GUID:                 {5c4c3332-344d-483c-8739-259e934c9cc8}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swcomponent.inf
+
+Instance ID:                SWD\DRIVERENUM\{5d4001b1-5b74-4af5-aa04-65885aa40426}#SurfaceCaptureApo&6&29a2eb0d&0
+Device Description:         Surface Capture APO
+Class Name:                 AudioProcessingObject
+Class GUID:                 {5989fce8-9cd0-467d-8a6a-5419e31529d4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem119.inf
+
+Instance ID:                ACPI\MSHW0040\2&daba3ff&0
+Device Description:         Surface Button
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem54.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A70D&SUBSYS_72708086&REV_00\3&11583659&0&08
+Device Description:         PCI Express Root Port
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                pci.inf
+
+Instance ID:                USB\VID_045E&PID_0C53&MI_02\6&4618b80&0&0002
+Device Description:         Surface IR Camera Front
+Class Name:                 Camera
+Class GUID:                 {ca3e7ab9-b4c3-4ae6-8251-579ef933890f}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem57.inf
+
+Instance ID:                HDAUDIO\SUBFUNC_01&VEN_8086&DEV_281F&NID_0001&SUBSYS_00000000&REV_1000\6&338a2104&0&0002&0000001D
+Device Description:         HD Audio Driver for Display Audio
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem141.inf
+
+Instance ID:                {16C280BF-D438-43C1-BBF3-688CA0D43E2F}\SurfaceSystemManagementFramework\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SMF Core Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem107.inf
+
+Instance ID:                ACPI\INT33A1\1
+Device Description:         Intel(R) Power Engine Plug-in
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                intelpep.inf
+
+Instance ID:                VHF\HID_DEVICE_SYSTEM_VHF\3&12f55104&0&{bc7bd890-7c95-5e96-932c-bd667aa1d375}
+Device Description:         Surface Button VHF HID Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hidvhf.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A71E&SUBSYS_72708086&REV_00\3&11583659&0&68
+Device Description:         Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          Generic USB xHCI Host Controller
+Status:                     Started
+Driver Name:                usbxhci.inf
+
+Instance ID:                USB\VID_045E&PID_0C53&MI_00\6&4618b80&0&0000
+Device Description:         Surface Camera Front
+Class Name:                 Camera
+Class GUID:                 {ca3e7ab9-b4c3-4ae6-8251-579ef933890f}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem57.inf
+
+Instance ID:                PCI\VEN_10DE&DEV_28A0&SUBSYS_00831414&REV_A1\4&2a5a141b&0&0008
+Device Description:         NVIDIA GeForce RTX 4060 Laptop GPU
+Class Name:                 Display
+Class GUID:                 {4d36e968-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          NVIDIA
+Status:                     Started
+Driver Name:                oem27.inf
+
+Instance ID:                BTH\MS_BTHBRB\6&18c354d2&0&1
+Device Description:         Microsoft Bluetooth Enumerator
+Class Name:                 Bluetooth
+Class GUID:                 {e0cbf06c-cd8b-4647-bb8a-263b43f0f974}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                bth.inf
+
+Instance ID:                ROOT\storvsp\0000
+Device Description:         Microsoft Hyper-V Virtual Disk Server
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                wstorvsp.inf
+
+Instance ID:                ACPI\PNP0C02\IoTraps
+Device Description:         Motherboard resources
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Stopped
+Driver Name:                machine.inf
+
+Instance ID:                SWD\DRIVERENUM\{926368f9-7527-4514-99c9-6e7363e7aeac}#KXG80ZNV2T04_KIO__component&6&39c0be9&0
+Device Description:         Kioxia NVMe KXG80ZNV2T04_KIO XG8 Storage Firmware Update
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem100.inf
+
+Instance ID:                ACPI\MSHW0299\2&daba3ff&0
+Device Description:         Surface ACPI Platform Extension Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem52.inf
+
+Instance ID:                PCI\VEN_1E0F&DEV_0010&SUBSYS_00011E0F&REV_01\4&5e35892&0&0030
+Device Description:         Standard NVM Express Controller
+Class Name:                 SCSIAdapter
+Class GUID:                 {4d36e97b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Standard NVM Express Controller
+Status:                     Started
+Driver Name:                stornvme.inf
+
+Instance ID:                UEFI\RES_{2752e6a7-7f4f-42d6-9ac7-6dc534b5bbba}\0
+Device Description:         Surface Camera
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Realtek
+Status:                     Started
+Driver Name:                oem55.inf
+
+Instance ID:                ROOT\UNNAMED_DEVICE\0000
+Device Description:         NVIDIA Virtual Audio Device (Wave Extensible) (WDM)
+Class Name:                 MEDIA
+Class GUID:                 {4d36e96c-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          NVIDIA
+Status:                     Started
+Driver Name:                oem30.inf
+
+Instance ID:                UEFI\RES_{fe8944fa-53e7-46b0-ae19-15bbae2705d7}\0
+Device Description:         Surface System Aggregator
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem132.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col01\5&2e429e74&0&0000
+Device Description:         Surface HID Keyboard
+Class Name:                 Keyboard
+Class GUID:                 {4d36e96b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard keyboards)
+Status:                     Started
+Driver Name:                keyboard.inf
+Extension Driver Names:     oem80.inf
+                            oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A73E&SUBSYS_72708086&REV_00&USB4_MS_CM\3&11583659&0&6A
+Device Description:         USB4(TM) Host Router (Microsoft)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          Generic USB4 Host Router
+Status:                     Started
+Driver Name:                usb4hostrouter.inf
+
+Instance ID:                SWD\MMDEVAPI\MicrosoftGSWavetableSynth
+Device Description:         Microsoft GS Wavetable Synth
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Disabled
+Driver Name:                c_swdevice.inf
+
+Instance ID:                STORAGE\Volume\{ba5833d2-d241-11f1-909e-806e6f6e6963}#0000000013D00000
+Device Description:         Volume
+Class Name:                 Volume
+Class GUID:                 {71a27cdd-812a-11d0-bec7-08002be2092f}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volume.inf
+
+Instance ID:                ACPI\MSHW0216\2&daba3ff&0
+Device Description:         Surface IHV GPU Power Controller Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem66.inf
+
+Instance ID:                ACPI\PNP0C0B\2&daba3ff&0
+Device Description:         ACPI Fan
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                machine.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A76E&SUBSYS_72708086&REV_00\3&11583659&0&38
+Device Description:         PCI Express Root Port
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                pci.inf
+
+Instance ID:                UEFI\RES_{8f73d954-cd0e-4785-b147-77c2b0316858}\0
+Device Description:         Surface Wireless Charger
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem122.inf
+
+Instance ID:                HID\HID_DEVICE_SYSTEM_VHF&Col02\4&da574a1&0&0001
+Device Description:         Surface HID Consumer Control Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hidserv.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                {C65C8174-D19C-444B-95D4-40257DB51D7C}\SurfaceSmfThermalClient\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface SMF Client Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ROOT\NdisVirtualBus\0000
+Device Description:         NDIS Virtual Network Adapter Enumerator
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                ndisvirtualbus.inf
+
+Instance ID:                BTH\MS_RFCOMM\6&18c354d2&0&0
+Device Description:         Bluetooth Device (RFCOMM Protocol TDI)
+Class Name:                 Bluetooth
+Class GUID:                 {e0cbf06c-cd8b-4647-bb8a-263b43f0f974}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                tdibth.inf
+
+Instance ID:                BTH\MS_BTHPAN\6&18c354d2&0&2
+Device Description:         Bluetooth Device (Personal Area Network)
+Class Name:                 Net
+Class GUID:                 {4d36e972-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                bthpan.inf
+
+Instance ID:                ACPI\NVDA0820\NPCF
+Device Description:         NVIDIA Platform Controllers and Framework
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          NVIDIA
+Status:                     Started
+Driver Name:                oem34.inf
+
+Instance ID:                USB4\ROOT_DEVICE_ROUTER&VID_8086&PID_A73E\4&34a9f288&0&0
+Device Description:         USB4 Root Router (1.0)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          Generic USB4 Device Router
+Status:                     Started
+Driver Name:                usb4devicerouter.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01&Col05\4&3b000e53&0&0004
+Device Description:         Surface Pen BLE LC Adaptation Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem78.inf
+
+Instance ID:                HID\HID_DEVICE_SYSTEM_VHF&Col01\4&da574a1&0&0000
+Device Description:         Portable Device Control device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                buttonconverter.inf
+
+Instance ID:                SWD\RADIO\Bluetooth_c4cb76a9ca3e
+Device Description:         Bluetooth
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                SWD\MMDEVAPI\{0.0.0.00000000}.{37689af1-a9ba-428e-9ed1-5e623ccd7ac4}
+Device Description:         SAMSUNG (HD Audio Driver for Display Audio)
+Class Name:                 AudioEndpoint
+Class GUID:                 {c166523c-fe0c-4a94-a586-f1a80cfbbf3e}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                audioendpoint.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col01\4&392f651b&0&0000
+Device Description:         Surface Touchpad Communications
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                {8e7bd593-6e6c-4c52-86a6-77175494dd8e}\MsVhdHba\1&3030e83&0&01
+Device Description:         Microsoft VHD Loopback Controller
+Class Name:                 SCSIAdapter
+Class GUID:                 {4d36e97b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                vhdmp.inf
+
+Instance ID:                HID\VEN_8086&DEV_51D1&SUBSYS_72708086&REV_01&Col06\4&392f651b&0&0005
+Device Description:         Surface HID Touchpad
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A706&SUBSYS_72708086&REV_00\3&11583659&0&00
+Device Description:         PCI standard host CPU bridge
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                machine.inf
+
+Instance ID:                {C65C8174-D19C-444B-95D4-40257DB51D7C}\SurfaceSmfSystemClient\3&14bb640e&0&SID_DEVICE_02
+Device Description:         Surface SMF Client Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                PCI\VEN_8086&DEV_A77D&SUBSYS_72708086&REV_01\3&11583659&0&50
+Device Description:         Intel(R) Platform Monitoring Technology Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel(R) Platform Monitoring Technology Device
+Status:                     Started
+Driver Name:                intelpmt.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col05\5&1b88edcf&0&0004
+Device Description:         HID-compliant device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+
+Instance ID:                ACPI\MSHW0187\1
+Device Description:         Surface Thermal Policy Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem110.inf
+
+Instance ID:                USB\VID_8087&PID_0032\5&2cdbcaf7&0&10
+Device Description:         Intel(R) Wireless Bluetooth(R)
+Class Name:                 Bluetooth
+Class GUID:                 {e0cbf06c-cd8b-4647-bb8a-263b43f0f974}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem131.inf
+
+Instance ID:                ACPI\MSHW0005\2&daba3ff&0
+Device Description:         GPIO Laptop or Slate Indicator Driver
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                msgpiowin32.inf
+
+Instance ID:                ACPI\MSHW0188\3
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\4
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\5
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\6
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\7
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\9
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\a
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\b
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                ACPI\MSHW0188\c
+Device Description:         Surface Thermal Zone Sensor Driver
+Class Name:                 SurfaceSystemManagement
+Class GUID:                 {db07c471-c4ad-46d0-afff-06b56a65ccf4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem91.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51ED&SUBSYS_72708086&REV_01\3&11583659&0&A0
+Device Description:         Intel(R) USB 3.10 eXtensible Host Controller - 1.20 (Microsoft)
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          Generic USB xHCI Host Controller
+Status:                     Started
+Driver Name:                usbxhci.inf
+
+Instance ID:                {BFD21D0B-D701-435B-AF19-4A20677898D3}\SurfaceBattery\3&14bb640e&0&SID_DEVICE_01
+Device Description:         Surface Battery
+Class Name:                 Battery
+Class GUID:                 {72631e54-78a4-11d0-bcf7-00aa00b7b32a}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem53.inf
+
+Instance ID:                SWD\DRIVERENUM\{06ff0735-e049-447f-b701-879a3de533c4}#SurfaceRenderAPO&6&29a2eb0d&0
+Device Description:         Microsoft Surface APO
+Class Name:                 AudioProcessingObject
+Class GUID:                 {5989fce8-9cd0-467d-8a6a-5419e31529d4}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem84.inf
+
+Instance ID:                HID\ConvertedDevice&Col03\6&de0b186&0&0002
+Device Description:         Surface HID System Controller
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                USB\VID_1A40&PID_0101\5&2cdbcaf7&0&5
+Device Description:         Generic USB Hub
+Class Name:                 USB
+Class GUID:                 {36fc9e60-c465-11cf-8056-444553540000}
+Manufacturer Name:          (Standard USB HUBs)
+Status:                     Started
+Driver Name:                usbhub3.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51BF&SUBSYS_72708086&REV_01\3&11583659&0&E0
+Device Description:         Intel(R) PCI Express Root Port #8 - 51BF
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          INTEL
+Status:                     Started
+Driver Name:                oem6.inf
+
+Instance ID:                {98DE32A9-5D44-419E-B67D-66072BCEF58B}\SurfaceSarManager\3&14bb640e&0&SID_DEVICE_04
+Device Description:         Surface Radio Monitor
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Surface
+Status:                     Started
+Driver Name:                oem88.inf
+
+Instance ID:                ROOT\mssmbios\0000
+Device Description:         Microsoft System Management BIOS Driver
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                mssmbios.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51D8&SUBSYS_72708086&REV_01\3&11583659&0&80
+Device Description:         Intel(R) Serial IO I2C Host Controller - 51D8
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel Corporation
+Status:                     Started
+Driver Name:                oem3.inf
+
+Instance ID:                SWD\BthLC\{E2CB947B-DD44-40E9-8605-09D4D4368D66}
+Device Description:         Microsoft Loosely-Coupled Bluetooth Device Enumerator
+Class Name:                 SoftwareDevice
+Class GUID:                 {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                c_swdevice.inf
+
+Instance ID:                STORAGE\Volume\{ba5833d2-d241-11f1-909e-806e6f6e6963}#0000000012D00000
+Device Description:         Volume
+Class Name:                 Volume
+Class GUID:                 {71a27cdd-812a-11d0-bec7-08002be2092f}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volume.inf
+
+Instance ID:                HID\ConvertedDevice&Col02\6&de0b186&0&0001
+Device Description:         Surface HID Consumer Control Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                hidserv.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                PCI\VEN_8086&DEV_519D&SUBSYS_72708086&REV_01\3&11583659&0&F8
+Device Description:         Intel(R) LPC Controller - 519D
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          INTEL
+Status:                     Started
+Driver Name:                oem6.inf
+
+Instance ID:                PCI\VEN_8086&DEV_51D0&SUBSYS_00771414&REV_01\3&11583659&0&86
+Device Description:         Intel(R) Quick SPI Host Controller - 51D0
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                oem35.inf
+Extension Driver Names:     oem121.inf
+                            oem126.inf
+
+Instance ID:                SWD\COMPUTER\MFG_Microsoft_Corporation&FAM_Surface&PROD_Surface_Laptop_Studio_2&SKU_Surface_Laptop_Studio_2_2029
+Device Description:         Microsoft Corporation Surface Laptop Studio 2
+Class Name:                 Computer
+Class GUID:                 {4d36e966-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                compdev.inf
+Extension Driver Names:     VocaEffectPack-Extension.inf
+
+Instance ID:                INTELAUDIO\DSP_CTLR_DEV_51CA&VEN_8086&DEV_0222&SUBSYS_72708086&REV_0001\4&19f46b9b&0&0800DIF_000A&UIF_0000
+Device Description:         Intel® Smart Sound Technology OED
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Intel(R) Corporation
+Status:                     Started
+Driver Name:                oem8.inf
+
+Instance ID:                HID\ConvertedDevice&Col01\6&de0b186&0&0000
+Device Description:         Surface HID Keyboard
+Class Name:                 Keyboard
+Class GUID:                 {4d36e96b-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard keyboards)
+Status:                     Started
+Driver Name:                keyboard.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                HID\Target_SAM&Category_HID&Col02\5&2e429e74&0&0001
+Device Description:         Surface HID Pen Bluetooth OOB Coupling
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+Extension Driver Names:     oem62.inf
+
+Instance ID:                ROOT\SYSTEM\0000
+Device Description:         Plug and Play Software Device Enumerator
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                swenum.inf
+
+Instance ID:                USB\VID_046D&PID_C542\5&2cdbcaf7&0&2
+Device Description:         USB Input Device
+Class Name:                 HIDClass
+Class GUID:                 {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Manufacturer Name:          (Standard system devices)
+Status:                     Started
+Driver Name:                input.inf
+
+Instance ID:                SWD\DRIVERENUM\mep_camera_component&6&28623910&0
+Device Description:         Windows Studio Effects Camera
+Class Name:                 SoftwareComponent
+Class GUID:                 {5c4c3332-344d-483c-8739-259e934c9cc8}
+Manufacturer Name:          Microsoft Corporation
+Status:                     Started
+Driver Name:                oem37.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\0
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\1
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\2
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\3
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\4
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\5
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\6
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\7
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\8
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\9
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\a
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\b
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\c
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\d
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\e
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                ACPI\GenuineIntel_-_Intel64_Family_6_Model_186_-_13th_Gen_Intel(R)_Core(TM)_i7-13700H\f
+Device Description:         13th Gen Intel(R) Core(TM) i7-13700H
+Class Name:                 Processor
+Class GUID:                 {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+Manufacturer Name:          Intel
+Status:                     Started
+Driver Name:                cpu.inf
+
+Instance ID:                PCI\VEN_10EC&DEV_525A&SUBSYS_00811414&REV_01\00000001004CE00000
+Device Description:         Realtek PCIE CardReader
+Class Name:                 MTD
+Class GUID:                 {4d36e970-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Realtek Semiconductor Corp.
+Status:                     Started
+Driver Name:                oem17.inf
+
+Instance ID:                STORAGE\Volume\{ba5833d2-d241-11f1-909e-806e6f6e6963}#0000000000100000
+Device Description:         Volume
+Class Name:                 Volume
+Class GUID:                 {71a27cdd-812a-11d0-bec7-08002be2092f}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                volume.inf
+
+Instance ID:                UEFI\RES_{1df62903-7c76-48d5-94d2-0bfa94145fd2}\0
+Device Description:         Surface UEFI
+Class Name:                 Firmware
+Class GUID:                 {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                oem136.inf
+
+Instance ID:                ROOT\RDPBUS\0000
+Device Description:         Remote Desktop Device Redirector Bus
+Class Name:                 System
+Class GUID:                 {4d36e97d-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Microsoft
+Status:                     Started
+Driver Name:                rdpbus.inf
