@@ -1,0 +1,1304 @@
+DLL load frequency — summary
+878 distinct DLL filenames, with 6,611 total load events across your running processes.
+
+Stat	Value
+Distinct DLL filenames	878
+Total load events	6,611
+Loaded by only 1 process	475
+Loaded by 100+ processes	6
+
+=== Collecting loaded module paths from all processes ===
+Unique DLL paths in use: 1187
+Total loaded (incl. per-process repeats): 6588
+
+
+  default-workspace
+Write-Output "=== Collecting loaded module paths from all processes ==="
+$
+$modules = Get-Process | ForEach-Object {
+$
+  try { $_.Modules | Where-Object { $_.FileName -like '*.dll' } | Select-Object -ExpandProperty FileName } catch {}
+$
+}
+$
+$count = ($modules | Measure-Object).Count
+$
+Write-Output ("Unique DLL paths in use: " + ($modules | Select-Object -Unique | Measure-Object).Count)
+$
+Write-Output ("Total loaded (incl. per-process repeats): " + $count)
+Copy
+=== Collecting loaded module paths from all processes ===
+Unique DLL paths in use: 1187
+Total loaded (incl. per-process repeats): 6588
+
+  ----
+LLs currently in use — the real picture
+1,187 unique DLLs are loaded right now (6,588 total load-events across your running processes). They break down into four categories:
+
+Category	Examples	Count / share
+Windows core OS DLLs (C:\Windows\System32\...)	ntdll, kernel32, user32, shell32, combase, advapi32, bcrypt, ole32, winhttp, etc.	~700+ — the OS itself
+.NET / runtime frameworks (WindowsAppRuntime, VCLibs, .NET Native, UI.Xaml)	Microsoft.UI.Xaml.dll, VCRUNTIME140.dll, System.*	~150 — app frameworks
+App-private DLLs (Surface app, ChatGPT/Codex, Notepad, Store, DeepSeek Harness, NVIDIA, OneDrive, Defender)	SurfaceApp.*.dll, chrome_elf.dll, NotepadXamlUI.dll, ffmpeg.dll (DeepSeek)	~200 — what each app ships
+WinSxS side-by-side & GAC	comctl32.dll, gdiplus.dll, System.Data.dll	~50 — shared components
+
+
+  DLLs currently loaded by running processes
+Generated: 12/11/2026 17:31:08
+Unique DLL count: 1187
+
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.61\D3DCompiler_47.dll
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.61\EBWebView\x64\EmbeddedBrowserWebView.dll
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.61\ffmpeg.dll
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.61\msedge.dll
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.61\msedge_elf.dll
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.61\oneauth.dll
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.61\oneds.dll
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.61\telclient.dll
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.61\VCRUNTIME140.dll
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.61\VCRUNTIME140_1.dll
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.61\webview2_integration.dll
+C:\Program Files\Common Files\Microsoft Shared\ClickToRun\MSVCP140.dll
+C:\Program Files\Common Files\Microsoft Shared\ClickToRun\VCRUNTIME140.dll
+C:\Program Files\Common Files\Microsoft Shared\ClickToRun\VCRUNTIME140_1.dll
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll
+C:\Program Files\Google\Chrome\Application\159.0.8154.58\chrome.dll
+C:\Program Files\Google\Chrome\Application\159.0.8154.58\chrome_elf.dll
+C:\Program Files\Google\Chrome\Application\159.0.8154.58\chromecompaneros.dll
+C:\Program Files\Google\Chrome\Application\159.0.8154.58\D3DCompiler_47.dll
+C:\Program Files\Google\Chrome\Application\159.0.8154.58\dxcompiler.dll
+C:\Program Files\Google\Chrome\Application\159.0.8154.58\optimization_guide_internal.dll
+C:\Program Files\Google\Chrome\Application\jidecimafobogahglicpmeajcaaaibib\2026.11.30.0\chrome_platform_runtime.dll
+C:\Program Files\Microsoft Office\root\VFS\ProgramFilesCommonX64\Microsoft Shared\Office16\MSOXMLMF.DLL
+C:\Program Files\Microsoft Office\root\VFS\ProgramFilesCommonX64\Microsoft Shared\Office16\VCRUNTIME140.dll
+C:\Program Files\Microsoft Office\root\VFS\ProgramFilesCommonX64\Microsoft Shared\Office16\VCRUNTIME140_1.dll
+C:\Program Files\NVIDIA Corporation\FrameViewSDK\FvContainer\NvMessageBus.dll
+C:\Program Files\NVIDIA Corporation\FrameViewSDK\FvContainer\plugins\SystemDataCollectorsContainerPlugin_x64.dll
+C:\Program Files\NVIDIA Corporation\NvContainer\plugins\AIUser\NVIDIA App\McpServerPlugin.dll
+C:\Program Files\NVIDIA Corporation\NvContainer\plugins\SPUser\nvspcaps\_nvspcaps64.dll
+C:\Program Files\NVIDIA Corporation\NvContainer\plugins\User\NvBackend\NvBackend64.dll
+C:\Program Files\NVIDIA Corporation\NvContainer\plugins\User\NVIDIA App\NvAccount.dll
+C:\Program Files\NVIDIA Corporation\NvContainer\plugins\User\NVIDIA App\NvApp\DesktopNotification.dll
+C:\Program Files\NVIDIA Corporation\NvContainer\plugins\User\NVIDIA App\NvApp\Diagnostics.dll
+C:\Program Files\NVIDIA Corporation\NvContainer\plugins\User\NVIDIA App\NvApp\Downloader.dll
+C:\Program Files\NVIDIA Corporation\NvContainer\plugins\User\NVIDIA App\NvApp\DriverUpdateRecommendation.dll
+C:\Program Files\NVIDIA Corporation\NvContainer\plugins\User\NVIDIA App\NvApp\NvAppIgoIpcProxy.dll
+C:\Program Files\NVIDIA Corporation\NvContainer\plugins\User\NVIDIA App\NvApp\NvKVStorage.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\chrome_elf.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\D3DCOMPILER_47.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\dependencies\CrimsonUtil.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\dependencies\libcrypto-3-x64.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\dxcompiler.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\dxil.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\libcef.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\libEGL.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\libGLESv2.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\plugins\Base\LocalGames.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\plugins\Base\NvCplDisplayPlugin.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\plugins\Base\NvCplPlugin.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\plugins\Base\NvPerfMon.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\plugins\Base\NvWorkstation.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\plugins\Base\SystemInfo.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\plugins\NVIDIA Overlay\Gallery.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\plugins\NVIDIA Overlay\GraphicsSetting.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\plugins\NVIDIA Overlay\MessageBusRouter.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\plugins\NVIDIA Overlay\NvCamera.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\plugins\NVIDIA Overlay\Rise.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\plugins\NVIDIA Overlay\ShareServer.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\McpServer\NvAppCore.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\MessageBus\MessageBus.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\MessageBus\NvMessageBus.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\NvBackend\NvBackendAPI64.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\NvCpl\NvCpl.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\NvCpl\nvxdbat.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\NvCpl\nvxdplcy.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\ShadowPlay\IpcCommon64.dll
+C:\Program Files\NVIDIA Corporation\NVIDIA App\ShadowPlay\nvspapi64.dll
+C:\Program Files\NVIDIA Corporation\NvTelemetry\NvTelemetryAPI64.dll
+C:\Program Files\NVIDIA Corporation\NvTelemetry\NvTelemetryBridge64.dll
+C:\Program Files\WindowsApps\DolbyLaboratories.DolbyDigitalPlusDecoderOEM_1.2.591.0_x64__rz1tebttyb220\MFT\x64\DolbyDDPDecMft.dll
+C:\Program Files\WindowsApps\Microsoft.HEVCVideoExtension_2.5.48.0_x64__8wekyb3d8bbwe\x64\hevcdecoder_store.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\Devices.Broker.Client.Rpc.Native.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\Microsoft.Internal.FrameworkUdk.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\clrjit.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\coreclr.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\CoreMessagingXP.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\dcompi.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.Flighting.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.Flighting.Ecs.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.Flighting.Iris.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.Hardware.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.Logging.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.Logging.EventTrace.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.Microsoft.DependencyInjection.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.Microsoft.DependencyInjection.WinSdk.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.Reactive.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.Telemetry.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.Telemetry.Utc.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Core.WinSdk.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Platform.Boxer.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Platform.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Platform.Performance.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Apps.Platform.WinSdk.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Broker.Client.Rpc.Native.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.Common.Schema.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.SDMA.Microservice.Client.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Devices.SDMA.Microservice.Client.Net.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\dwmcorei.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\DynamicData.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\EcsClient.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Google.Protobuf.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\hostfxr.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\hostpolicy.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\marshal.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.CorrelationVector.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.DirectManipulation.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.Configuration.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.DependencyInjection.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.Diagnostics.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.Hosting.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.Http.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.Logging.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.Options.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Extensions.Primitives.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Identity.Client.Broker.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Identity.Client.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Identity.Client.NativeInterop.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.IdentityModel.Abstractions.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.InputStateManager.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.InteractiveExperiences.Projection.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Surface.MUS.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.UI.Composition.OSSupport.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.UI.Input.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.UI.Windowing.Core.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.UI.Windowing.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.UI.Xaml.Controls.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.UI.Xaml.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Web.WebView2.Core.Projection.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Win32.Primitives.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Win32.Registry.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Windows.AI.AICapabilities.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Windows.AI.Projection.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Windows.ApplicationModel.Background.Projection.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Windows.ApplicationModel.Resources.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Windows.ApplicationModel.Resources.Projection.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Windows.AppLifecycle.Projection.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.Windows.SDK.NET.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.WindowsAppRuntime.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Microsoft.WinUI.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\MRM.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\msalruntime.DLL
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\netstandard.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Newtonsoft.Json.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\ReactiveUI.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\ReactiveUI.WinUI.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Splat.Builder.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Splat.Core.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Splat.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Splat.Logging.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\Splat.Microsoft.Extensions.DependencyInjection.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.BackgroundTasks.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Core.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Core.Ui.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Desktop.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Features.Power.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Features.Privacy.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Features.PrivacyScreen.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Features.Recommendations.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Features.RegulatoryContent.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Features.StudioEffects.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Features.Support.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Features.UserFeedback.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Features.Warranty.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Hardware.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Hardware.Docks.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Hardware.FirmwareUpdate.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Hardware.InputDevices.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Hardware.PenDevices.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceApp.Shared.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\SurfaceCommonHeadersDotNet.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Collections.Concurrent.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Collections.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Collections.Immutable.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Collections.NonGeneric.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Collections.Specialized.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.ComponentModel.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.ComponentModel.Primitives.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.ComponentModel.TypeConverter.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Data.Common.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Diagnostics.DiagnosticSource.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Diagnostics.Process.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Diagnostics.StackTrace.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Diagnostics.TraceSource.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Diagnostics.Tracing.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.IO.Pipelines.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Linq.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Linq.Expressions.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Memory.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Net.Http.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Net.NameResolution.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Net.NetworkInformation.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Net.Primitives.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Net.Requests.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Net.Security.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Net.Sockets.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Net.WebHeaderCollection.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Numerics.Vectors.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.ObjectModel.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Private.CoreLib.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Private.Uri.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Private.Xml.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Reactive.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Reflection.Emit.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Reflection.Emit.ILGeneration.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Reflection.Emit.Lightweight.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Reflection.Metadata.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Reflection.Primitives.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Runtime.CompilerServices.Unsafe.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Runtime.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Runtime.Extensions.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Runtime.InteropServices.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Runtime.Intrinsics.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Runtime.Numerics.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Runtime.Serialization.Formatters.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Runtime.Serialization.Primitives.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Security.Claims.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Security.Cryptography.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Security.Principal.Windows.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Text.Encoding.Extensions.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Text.Encodings.Web.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Text.Json.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Text.RegularExpressions.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Threading.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Threading.Overlapped.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Threading.Thread.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Threading.ThreadPool.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Web.HttpUtility.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\System.Xml.ReaderWriter.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\WinRT.Runtime.dll
+C:\Program Files\WindowsApps\Microsoft.SurfaceHub_76.11112.133.0_x64__8wekyb3d8bbwe\SurfaceApp\wuceffectsi.dll
+C:\Program Files\WindowsApps\Microsoft.VCLibs.140.00.UWPDesktop_14.0.33728.0_x64__8wekyb3d8bbwe\MSVCP140.dll
+C:\Program Files\WindowsApps\Microsoft.VCLibs.140.00.UWPDesktop_14.0.33728.0_x64__8wekyb3d8bbwe\MSVCP140_ATOMIC_WAIT.dll
+C:\Program Files\WindowsApps\Microsoft.VCLibs.140.00.UWPDesktop_14.0.33728.0_x64__8wekyb3d8bbwe\VCRUNTIME140.dll
+C:\Program Files\WindowsApps\Microsoft.VCLibs.140.00.UWPDesktop_14.0.33728.0_x64__8wekyb3d8bbwe\VCRUNTIME140_1.dll
+C:\Program Files\WindowsApps\Microsoft.WidgetsPlatformRuntime_1.6.23.0_x64__8wekyb3d8bbwe\WidgetService\Microsoft.Windows.Widgets.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\CoreMessagingXP.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\dcompi.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\dwmcorei.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\marshal.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.DirectManipulation.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.InputStateManager.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.Internal.FrameworkUdk.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.UI.Composition.OSSupport.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.UI.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.UI.Input.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.UI.Windowing.Core.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.UI.Windowing.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.UI.Xaml.Controls.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.UI.Xaml.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.UI.Xaml.Internal.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.Windows.ApplicationModel.Resources.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.Windows.Widgets.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\Microsoft.WindowsAppRuntime.Insights.Resource.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\MRM.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\WinUIEdit.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\wuceffectsi.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\Notepad\msptls.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\Notepad\NotepadXamlUI.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\Notepad\riched20.dll
+C:\Program Files\WindowsApps\Microsoft.WindowsStore_22611.1401.8.0_x64__8wekyb3d8bbwe\e_sqlite3.DLL
+C:\Program Files\WindowsApps\Microsoft.WindowsStore_22611.1401.8.0_x64__8wekyb3d8bbwe\WinStore.App.dll
+C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\chrome.dll
+C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\chrome_elf.dll
+C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\D3DCompiler_47.dll
+C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\dxcompiler.dll
+C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_modules\@oai\sky\bin\windows\swift\x64\MSVCP140.dll
+C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_modules\@oai\sky\bin\windows\swift\x64\VCRUNTIME140.dll
+C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_modules\@oai\sky\bin\windows\swift\x64\VCRUNTIME140_1.dll
+C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26110.10-0\MPCLIENT.DLL
+C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26110.10-0\MpOav.dll
+C:\ProgramData\NVIDIA Corporation\NVIDIA App\UpdateFramework\plugins\UpdateFrameworkPlugin.dll
+C:\Users\eaodx\AppData\Local\Microsoft\OneDrive\26.213.1101.0009\FileCoAuthLib64.dll
+C:\Users\eaodx\AppData\Local\Microsoft\OneDrive\26.213.1101.0009\FileSyncShell64.dll
+C:\Users\eaodx\AppData\Local\NVIDIA Corporation\NVIDIA App\NvBackend\ApplicationOntology\Ontology64.dll
+C:\Users\eaodx\AppData\Local\Programs\DeepSeek Harness\D3DCompiler_47.dll
+C:\Users\eaodx\AppData\Local\Programs\DeepSeek Harness\dxcompiler.dll
+C:\Users\eaodx\AppData\Local\Programs\DeepSeek Harness\dxil.dll
+C:\Users\eaodx\AppData\Local\Programs\DeepSeek Harness\ffmpeg.dll
+C:\Users\eaodx\AppData\Local\Programs\DeepSeek Harness\vk_swiftshader.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\mscorlib\489622e1d79936245b94f033349fea4f\mscorlib.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Confe64a9051#\b4a1df7bf4ed4178955afa23b083f081\System.Configuration.Install.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Configuration\de6d375262ce94597e48ec426464dea0\System.Configuration.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Core\afaaed68267a163290455d148a5fdf28\System.Core.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Data\aa219d8c2f822b3ec47f5aef579bb8cb\System.Data.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Dired13b18a9#\b3033d9e2810577cee4620146bcbbc63\System.DirectoryServices.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Drawing\cae831e47fdce7f754bbfb9abe305115\System.Drawing.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Management\c78ab6d2db3b465a3bc38ffc45247eb4\System.Management.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Serv759bfb78#\1b86ec0272a68c236b0531bf70c6e616\System.ServiceProcess.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Transactions\5dd7c969da257de9be23b84d348e0bcf\System.Transactions.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Windows.Forms\0423e99fb378b04859318e4f0e0f2932\System.Windows.Forms.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System.Xml\6e72ce0c54e49e4de9f5d31a5e86833d\System.Xml.ni.dll
+C:\Windows\assembly\NativeImages_v4.0.30319_64\System\d973369fb896a5260fd1c55d1660e08d\System.ni.dll
+C:\Windows\ImmersiveControlPanel\SystemSettingsViewModel.Desktop.dll
+C:\Windows\Microsoft.Net\assembly\GAC_64\System.Data\v4.0_4.0.0.0__b77a5c561934e089\System.Data.dll
+C:\Windows\Microsoft.Net\assembly\GAC_64\System.Transactions\v4.0_4.0.0.0__b77a5c561934e089\System.Transactions.dll
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\clr.dll
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\clrjit.dll
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscoreei.dll
+C:\Windows\ShellComponents\WindowsInternal.ComposableShell.DesktopHosting.dll
+C:\Windows\ShellComponents\WindowsInternal.ComposableShell.Experiences.Switcher.dll
+C:\Windows\ShellComponents\WindowsInternal.ShellUI.dll
+C:\Windows\ShellExperiences\JumpViewUI.dll
+C:\Windows\ShellExperiences\NetworkUX.dll
+C:\Windows\ShellExperiences\TileControl.dll
+C:\Windows\System32\aadWamExtension.dll
+C:\Windows\System32\AboveLockAppHost.dll
+C:\Windows\system32\acppage.dll
+C:\Windows\System32\Actioncenter.dll
+C:\Windows\system32\activationclient.dll
+C:\Windows\system32\activationmanager.dll
+C:\Windows\System32\ActXPrxy.dll
+C:\Windows\System32\advapi32.dll
+C:\Windows\System32\ADVAPI32.dll
+C:\Windows\SYSTEM32\AEPIC.dll
+C:\Windows\SYSTEM32\amsi.dll
+C:\Windows\SYSTEM32\apisethost.appexecutionalias.dll
+C:\Windows\System32\AppContracts.dll
+C:\Windows\System32\AppExtension.dll
+C:\Windows\SYSTEM32\apphelp.dll
+C:\Windows\system32\apphelp.dll
+C:\Windows\system32\appidapi.dll
+C:\Windows\System32\ApplicationFrame.dll
+C:\Windows\system32\ApplicationTargetedFeatureDatabase.dll
+C:\Windows\System32\AppointmentActivation.dll
+C:\Windows\System32\appresolver.dll
+C:\Windows\System32\AppXAllUserStore.dll
+C:\Windows\SYSTEM32\AppXAllUserStore.dll
+C:\Windows\System32\AppXDeploymentClient.dll
+C:\Windows\SYSTEM32\AppXDeploymentClient.dll
+c:\windows\system32\AppXDeploymentClient.dll
+C:\Windows\System32\AppxPackaging.dll
+C:\Windows\system32\archiveint.dll
+C:\Windows\SYSTEM32\ATL.DLL
+C:\Windows\SYSTEM32\atlthunk.dll
+C:\Windows\SYSTEM32\AUDIOSES.DLL
+C:\Windows\System32\AudioSes.DLL
+C:\Windows\System32\AudioSes.dll
+C:\Windows\SYSTEM32\avrt.dll
+C:\Windows\System32\AVRT.dll
+C:\Windows\system32\avrt.dll
+C:\Windows\system32\BatMeter.dll
+C:\Windows\SYSTEM32\bcp47langs.dll
+C:\Windows\system32\Bcp47Langs.dll
+C:\Windows\SYSTEM32\Bcp47Langs.dll
+C:\Windows\System32\Bcp47Langs.dll
+C:\Windows\SYSTEM32\bcp47mrm.dll
+C:\Windows\System32\bcp47mrm.dll
+C:\Windows\system32\bcp47mrm.dll
+C:\Windows\System32\bcrypt.dll
+c:\windows\system32\bcrypt.dll
+C:\Windows\SYSTEM32\BCrypt.dll
+C:\Windows\SYSTEM32\bcrypt.dll
+C:\Windows\SYSTEM32\Bcrypt.dll
+C:\Windows\system32\bcrypt.dll
+C:\Windows\System32\bcryptPrimitives.dll
+C:\Windows\System32\bcryptprimitives.dll
+C:\Windows\System32\BitsProxy.dll
+C:\Windows\System32\biwinrt.dll
+C:\Windows\System32\BiWinrt.dll
+C:\Windows\SYSTEM32\bluetoothapis.dll
+C:\Windows\System32\BthAvctpSvc.dll
+C:\Windows\system32\BthRadioMedia.dll
+C:\Windows\SYSTEM32\Cabinet.dll
+C:\Windows\System32\Cabinet.dll
+C:\Windows\SYSTEM32\camext.dll
+C:\Windows\System32\CapabilityAccessManagerClient.dll
+C:\Windows\SYSTEM32\capauthz.dll
+c:\windows\system32\cbdhsvc.dll
+c:\windows\system32\cdp.dll
+C:\Windows\System32\cdp.dll
+C:\Windows\SYSTEM32\cdp.dll
+c:\windows\system32\cdpusersvc.dll
+c:\windows\system32\CEMAPI.dll
+C:\Windows\system32\CFGMGR32.dll
+C:\Windows\SYSTEM32\CFGMGR32.dll
+C:\Windows\System32\CFGMGR32.dll
+C:\Windows\SYSTEM32\cfgmgr32.dll
+C:\Windows\SYSTEM32\cflapi.dll
+C:\Windows\System32\clbcatq.dll
+C:\Windows\SYSTEM32\cldapi.dll
+C:\Windows\System32\cldapi.dll
+C:\Windows\System32\ClipboardServer.dll
+C:\Windows\System32\CloudExperienceHost.dll
+C:\Windows\System32\CloudExperienceHostBroker.dll
+C:\Windows\System32\CloudExperienceHostCommon.dll
+C:\Windows\system32\CloudRestoreLauncher.dll
+C:\Windows\SYSTEM32\cmdext.dll
+C:\Windows\System32\combase.dll
+C:\Windows\System32\COMDLG32.dll
+C:\Windows\System32\coml2.dll
+C:\Windows\SYSTEM32\CompPkgSup.DLL
+C:\Windows\System32\CompPkgSup.DLL
+C:\Windows\SYSTEM32\container.dll
+C:\Windows\System32\container.dll
+C:\Windows\system32\ControlCenter.dll
+C:\Windows\SYSTEM32\ControlLib.dll
+C:\Windows\SYSTEM32\CoreMessaging.dll
+C:\Windows\System32\CoreMessaging.dll
+C:\Windows\system32\CoreMessaging.dll
+c:\windows\system32\CoreMessaging.dll
+C:\Windows\SYSTEM32\coreprivacysettingsstore.dll
+C:\Windows\system32\CoreShellExtFramework.dll
+c:\windows\system32\CoreUIComponents.dll
+C:\Windows\SYSTEM32\CoreUIComponents.dll
+C:\Windows\system32\CoreUIComponents.dll
+C:\Windows\SYSTEM32\credui.dll
+C:\Windows\System32\CRYPT32.dll
+C:\Windows\System32\crypt32.dll
+C:\Windows\System32\CRYPTBASE.DLL
+C:\Windows\SYSTEM32\cryptbase.dll
+C:\Windows\system32\cryptbase.dll
+C:\Windows\SYSTEM32\CRYPTBASE.DLL
+C:\Windows\SYSTEM32\CRYPTBASE.dll
+C:\Windows\System32\CRYPTBASE.dll
+C:\Windows\system32\CRYPTBASE.DLL
+C:\Windows\system32\CRYPTBASE.dll
+C:\Windows\SYSTEM32\cryptnet.dll
+C:\Windows\System32\cryptnet.dll
+C:\Windows\System32\cryptngc.dll
+C:\Windows\System32\CryptoWinRT.dll
+C:\Windows\System32\CRYPTSP.dll
+C:\Windows\SYSTEM32\CRYPTSP.dll
+C:\Windows\SYSTEM32\cryptsp.dll
+C:\Windows\System32\CRYPTXML.dll
+C:\Windows\system32\cscapi.dll
+C:\Windows\System32\cscapi.dll
+C:\Windows\SYSTEM32\cscapi.dll
+C:\Windows\system32\d2d1.dll
+C:\Windows\SYSTEM32\d2d1.dll
+C:\Windows\SYSTEM32\D3D10Warp.dll
+C:\Windows\SYSTEM32\d3d10warp.dll
+C:\Windows\SYSTEM32\d3d11.dll
+C:\Windows\System32\d3d11.dll
+C:\Windows\SYSTEM32\d3d12.dll
+C:\Windows\SYSTEM32\D3D12Core.dll
+C:\Windows\SYSTEM32\d3d9.dll
+C:\Windows\SYSTEM32\D3DCOMPILER_47.dll
+C:\Windows\SYSTEM32\D3DSCache.dll
+C:\Windows\system32\dataexchange.dll
+C:\Windows\system32\DataExchange.dll
+C:\Windows\System32\davclnt.dll
+C:\Windows\SYSTEM32\daxexec.dll
+C:\Windows\System32\daxexec.dll
+C:\Windows\SYSTEM32\dbgcore.DLL
+C:\Windows\SYSTEM32\dbghelp.dll
+C:\Windows\System32\dcomp.dll
+C:\Windows\system32\dcomp.dll
+C:\Windows\SYSTEM32\dcomp.dll
+C:\Windows\System32\DDORes.dll
+C:\Windows\System32\DefaultDeviceManager.dll
+C:\Windows\system32\desktopshellext.dll
+C:\Windows\System32\DesktopSwitcherDataModel.dll
+C:\Windows\System32\DevDispItemProvider.dll
+C:\Windows\System32\devenum.dll
+C:\Windows\System32\deviceassociation.dll
+c:\windows\system32\devicesflowbroker.dll
+c:\windows\system32\DEVOBJ.dll
+C:\Windows\SYSTEM32\devobj.dll
+C:\Windows\System32\DEVOBJ.dll
+C:\Windows\system32\DEVOBJ.dll
+C:\Windows\SYSTEM32\DEVOBJ.dll
+C:\Windows\SYSTEM32\DEVRTL.dll
+C:\Windows\System32\dhcpcsvc.DLL
+C:\Windows\SYSTEM32\dhcpcsvc.DLL
+C:\Windows\System32\dhcpcsvc6.DLL
+C:\Windows\SYSTEM32\dhcpcsvc6.DLL
+C:\Windows\SYSTEM32\DiagnosticDataSettings.dll
+C:\Windows\SYSTEM32\DINPUT8.dll
+C:\Windows\system32\directmanipulation.dll
+C:\Windows\SYSTEM32\directxdatabasehelper.dll
+C:\Windows\SYSTEM32\DismApi.DLL
+C:\Windows\System32\dlnashext.dll
+C:\Windows\System32\DMCmnUtils.dll
+C:\Windows\SYSTEM32\DMCmnUtils.dll
+C:\Windows\SYSTEM32\dmEnrollEngine.DLL
+C:\Windows\SYSTEM32\DNSAPI.dll
+C:\Windows\System32\dot3api.dll
+C:\Windows\System32\DPAPI.dll
+C:\Windows\SYSTEM32\DPAPI.DLL
+C:\Windows\System32\DPAPI.DLL
+C:\Windows\SYSTEM32\DPAPI.dll
+C:\Windows\system32\DragDropExperienceDataExchangeDelegated.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\igc64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\igd10iumd64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\igd10um64xe.DLL
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\igd11dxva64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\igd12dxva64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\igd12um64xel.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\igd12umd64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\igddxvacommon64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\igdext64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\igdgmm2_64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\igdgmm64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\igdinfo64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\IntelControlLib.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\media_bin_64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\mfx_media_merit_64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\mfx_mft_h264ve_64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\mfx_mft_h265ve_64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\mfx_mft_vp9ve_64.dll
+C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_01747d5b5ef96be5\ze_intel_gpu64.dll
+C:\Windows\System32\DriverStore\FileRepository\npu.inf_amd64_431dc8b15c4fa59f\npu_level_zero_umd.dll
+C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_amd64_19aeb19bdc70d9a3\Amd64\mxdwdrv.dll
+C:\Windows\System32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\Display.NvContainer\NvMessageBus.dll
+C:\Windows\system32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\nvapi64_impl.dll
+C:\Windows\system32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\nvcuda64.dll
+C:\Windows\System32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\nvdiagclt64.dll
+C:\Windows\System32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\nvdxgdmal64.dll
+C:\Windows\System32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\nvEncMFTav1x.dll
+C:\Windows\System32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\nvEncMFTH264x.dll
+C:\Windows\System32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\nvgpucomp64.dll
+C:\Windows\System32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\nvldumdx.dll
+C:\Windows\System32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\NvMemMapStoragex.dll
+C:\Windows\System32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\nvobjectloader64.dll
+C:\Windows\System32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\nvppex.dll
+C:\Windows\System32\DriverStore\FileRepository\nvmsosi.inf_amd64_71d4091013070ad2\nvwgf2umx.dll
+C:\Windows\System32\DriverStore\FileRepository\prnms003.inf_amd64_cf4938e3a29fd7da\Amd64\PrintConfig.dll
+C:\Windows\System32\drprov.dll
+C:\Windows\SYSTEM32\drvstore.dll
+C:\Windows\SYSTEM32\dsound.dll
+C:\Windows\SYSTEM32\DSPARSE.dll
+C:\Windows\System32\DSREG.DLL
+C:\Windows\system32\DSREG.DLL
+C:\Windows\System32\DSROLE.dll
+C:\Windows\SYSTEM32\DUI70.dll
+C:\Windows\SYSTEM32\DUser.dll
+C:\Windows\System32\dusmapi.dll
+C:\Windows\SYSTEM32\dwmapi.dll
+C:\Windows\system32\dwmapi.dll
+C:\Windows\SYSTEM32\dwrite.dll
+C:\Windows\SYSTEM32\DWrite.dll
+C:\Windows\SYSTEM32\dxcore.dll
+C:\Windows\SYSTEM32\dxgi.dll
+C:\Windows\system32\dxgi.dll
+C:\Windows\system32\dxp.dll
+C:\Windows\system32\edputil.dll
+C:\Windows\System32\edputil.dll
+C:\Windows\SYSTEM32\edputil.dll
+C:\Windows\System32\efswrt.dll
+C:\Windows\System32\EhStorShell.dll
+C:\Windows\SYSTEM32\elscore.dll
+C:\Windows\system32\es.dll
+c:\windows\system32\ESENT.dll
+C:\Windows\SYSTEM32\ESENT.dll
+C:\Windows\System32\EthernetMediaManager.dll
+C:\Windows\System32\execmodelclient.dll
+C:\Windows\system32\ExecModelClient.dll
+C:\Windows\system32\execmodelproxy.dll
+C:\Windows\system32\explorerframe.dll
+C:\Windows\SYSTEM32\familysafetyext.dll
+C:\Windows\System32\fcon.dll
+C:\Windows\System32\FirewallAPI.dll
+C:\Windows\SYSTEM32\firewallapi.dll
+C:\Windows\SYSTEM32\FLTLIB.DLL
+C:\Windows\System32\FLTLIB.DLL
+C:\Windows\SYSTEM32\fontgroupsoverride.dll
+C:\Windows\System32\framedynos.dll
+C:\Windows\SYSTEM32\FvSDK_x64.dll
+C:\Windows\System32\fwbase.dll
+C:\Windows\SYSTEM32\fwbase.dll
+C:\Windows\System32\FWPolicyIOMgr.dll
+C:\Windows\SYSTEM32\fwpuclnt.dll
+C:\Windows\System32\fwpuclnt.dll
+C:\Windows\SYSTEM32\gamemode.dll
+C:\Windows\SYSTEM32\gamestreamingext.dll
+C:\Windows\System32\gdi32.dll
+C:\Windows\System32\GDI32.dll
+C:\Windows\System32\gdi32full.dll
+C:\Windows\System32\Geolocation.dll
+C:\Windows\SYSTEM32\globinputhost.dll
+C:\Windows\SYSTEM32\gpapi.dll
+C:\Windows\System32\hcproviders.dll
+C:\Windows\SYSTEM32\HID.DLL
+C:\Windows\SYSTEM32\HTTPAPI.dll
+C:\Windows\SYSTEM32\icm32.dll
+C:\Windows\system32\IconCodecService.dll
+C:\Windows\SYSTEM32\icu.dll
+C:\Windows\system32\icu.dll
+C:\Windows\System32\icu.dll
+C:\Windows\SYSTEM32\icu.DLL
+C:\Windows\SYSTEM32\icuin.dll
+C:\Windows\SYSTEM32\icuuc.dll
+C:\Windows\System32\IDStore.dll
+C:\Windows\System32\ieframe.dll
+C:\Windows\System32\IEProxy.dll
+c:\windows\system32\iertutil.dll
+C:\Windows\System32\iertutil.dll
+C:\Windows\SYSTEM32\iertutil.dll
+C:\Windows\System32\imagehlp.dll
+C:\Windows\System32\imapi2.dll
+C:\Windows\System32\imm32.dll
+C:\Windows\System32\IMM32.DLL
+C:\Windows\System32\InputHost.dll
+C:\Windows\SYSTEM32\inputhost.dll
+C:\Windows\System32\InputSwitch.dll
+C:\Windows\System32\IPHLPAPI.DLL
+C:\Windows\system32\IPHLPAPI.DLL
+C:\Windows\SYSTEM32\IPHLPAPI.DLL
+C:\Windows\SYSTEM32\iphlpapi.dll
+C:\Windows\SYSTEM32\JoinUtil.dll
+C:\Windows\System32\jscript.dll
+C:\Windows\System32\jscript9Legacy.dll
+C:\Windows\SYSTEM32\kernel.appcore.dll
+C:\Windows\System32\KERNEL32.DLL
+C:\Windows\System32\KERNELBASE.dll
+C:\Windows\SYSTEM32\languageoverlayutil.dll
+C:\Windows\System32\LegacySystemSettings.dll
+C:\Windows\SYSTEM32\licensemanagerapi.dll
+C:\Windows\System32\LINKINFO.dll
+C:\Windows\SYSTEM32\LINKINFO.dll
+C:\Windows\System32\MDMRegistration.DLL
+C:\Windows\system32\MDMRegistration.DLL
+C:\Windows\SYSTEM32\MDMRegistration.DLL
+c:\windows\system32\MessagingDataModel2.DLL
+C:\Windows\SYSTEM32\mf.dll
+C:\Windows\system32\mf.dll
+C:\Windows\system32\MFCaptureEngine.dll
+C:\Windows\SYSTEM32\MFCORE.DLL
+C:\Windows\System32\MFCORE.dll
+C:\Windows\SYSTEM32\MFPlat.DLL
+C:\Windows\SYSTEM32\mfplat.dll
+C:\Windows\system32\mfplat.dll
+C:\Windows\SYSTEM32\MFReadWrite.dll
+C:\Windows\system32\mfsensorgroup.dll
+C:\Windows\SYSTEM32\MFSENSORGROUP.dll
+C:\Windows\System32\Microsoft.Bluetooth.Proxy.dll
+c:\windows\system32\microsoft.bluetooth.userservice.dll
+C:\Windows\SYSTEM32\Microsoft.Internal.FrameworkUdk.System.dll
+C:\Windows\System32\Microsoft.Internal.WarpPal.dll
+C:\Windows\SYSTEM32\Microsoft.Internal.WarpPal.dll
+C:\Windows\System32\MicrosoftAccountWAMExtension.dll
+C:\Windows\SYSTEM32\MLANG.dll
+C:\Windows\System32\MMDevAPI.DLL
+C:\Windows\SYSTEM32\MMDevAPI.DLL
+C:\Windows\System32\MMDevApi.dll
+C:\Windows\System32\MobileNetworking.dll
+C:\Windows\SYSTEM32\MobileNetworking.dll
+C:\Windows\System32\modernexecserver.dll
+C:\Windows\System32\MPR.dll
+C:\Windows\SYSTEM32\MPR.dll
+C:\Windows\system32\MPR.dll
+C:\Windows\System32\MrmCoreR.dll
+C:\Windows\SYSTEM32\mrmcorer.dll
+C:\Windows\SYSTEM32\mrmdeploy.dll
+C:\Windows\System32\MSASN1.dll
+C:\Windows\SYSTEM32\msasn1.dll
+C:\Windows\SYSTEM32\MSASN1.dll
+C:\Windows\system32\mscms.dll
+C:\Windows\SYSTEM32\mscms.dll
+C:\Windows\SYSTEM32\mscoree.dll
+C:\Windows\System32\MSCTF.dll
+C:\Windows\System32\msctf.dll
+C:\Windows\system32\MsCtfMonitor.dll
+C:\Windows\SYSTEM32\MSDART.DLL
+C:\Windows\SYSTEM32\msdmo.dll
+C:\Windows\SYSTEM32\msftedit.dll
+C:\Windows\SYSTEM32\msi.dll
+C:\Windows\SYSTEM32\MSIMG32.dll
+C:\Windows\SYSTEM32\msIso.dll
+C:\Windows\system32\mskeyprotect.dll
+C:\Windows\System32\MsSpellCheckingFacility.dll
+C:\Windows\system32\mssprxy.dll
+C:\Windows\system32\mssrch.dll
+C:\Windows\system32\MSUTB.dll
+C:\Windows\system32\msv1_0.DLL
+C:\Windows\System32\msvcp_win.dll
+C:\Windows\SYSTEM32\msvcp110_win.dll
+C:\Windows\system32\msvcp110_win.dll
+C:\Windows\SYSTEM32\MSVCP140.dll
+C:\Windows\System32\msvcrt.dll
+C:\Windows\System32\msvproc.dll
+C:\Windows\System32\MSWB7.dll
+C:\Windows\system32\mswsock.dll
+C:\Windows\System32\msxml6.dll
+C:\Windows\system32\napinsp.dll
+C:\Windows\system32\ncrypt.dll
+C:\Windows\SYSTEM32\ncrypt.dll
+c:\windows\system32\ncrypt.dll
+C:\Windows\System32\ncrypt.dll
+C:\Windows\system32\ncryptprov.dll
+C:\Windows\system32\ncryptsslp.dll
+C:\Windows\system32\NETAPI32.dll
+C:\Windows\SYSTEM32\netapi32.dll
+C:\Windows\System32\NETAPI32.dll
+C:\Windows\SYSTEM32\netjoin.dll
+C:\Windows\System32\netprofm.dll
+C:\Windows\SYSTEM32\netutils.dll
+C:\Windows\system32\netutils.dll
+C:\Windows\System32\netutils.dll
+C:\Windows\SYSTEM32\NETUTILS.DLL
+c:\windows\system32\netutils.dll
+C:\Windows\system32\NetworkExplorer.dll
+C:\Windows\System32\NetworkIcon.dll
+C:\Windows\System32\NetworkUXBroker.dll
+C:\Windows\system32\ngcksp.dll
+C:\Windows\system32\NInput.dll
+C:\Windows\SYSTEM32\NInput.dll
+C:\Windows\system32\nlansp_c.dll
+C:\Windows\System32\NotificationController.dll
+C:\Windows\System32\NotificationControllerPS.dll
+C:\Windows\System32\NotificationPlatformComponent.dll
+C:\Windows\System32\npmproxy.dll
+c:\windows\system32\npsm.dll
+C:\Windows\System32\NPSMDesktopProvider.dll
+C:\Windows\System32\NSI.dll
+C:\Windows\System32\NTASN1.dll
+C:\Windows\SYSTEM32\NTASN1.dll
+C:\Windows\system32\NTASN1.dll
+c:\windows\system32\NTASN1.dll
+C:\Windows\SYSTEM32\ntdll.dll
+C:\Windows\System32\ntlanman.dll
+C:\Windows\SYSTEM32\NtlmShared.dll
+C:\Windows\System32\NtlmShared.dll
+C:\Windows\SYSTEM32\ntmarta.dll
+C:\Windows\system32\ntmarta.dll
+C:\Windows\system32\ntshrui.dll
+C:\Windows\SYSTEM32\ntshrui.dll
+C:\Windows\SYSTEM32\nvapi64.dll
+C:\Windows\system32\nvspcap64.dll
+C:\Windows\System32\ole32.dll
+C:\Windows\System32\OLE32.dll
+C:\Windows\system32\Oleacc.dll
+C:\Windows\System32\OLEACC.dll
+C:\Windows\SYSTEM32\OLEACC.dll
+C:\Windows\system32\OLEACC.dll
+C:\Windows\System32\oleacc.dll
+C:\Windows\System32\oleaut32.dll
+C:\Windows\System32\OLEAUT32.dll
+C:\Windows\SYSTEM32\omadmapi.dll
+C:\Windows\system32\omadmapi.dll
+c:\windows\system32\OnDemandBrokerClient.dll
+C:\Windows\System32\OnDemandBrokerClient.dll
+C:\Windows\SYSTEM32\ondemandconnroutehelper.dll
+C:\Windows\System32\OneCoreCommonProxyStub.dll
+C:\Windows\System32\OneCoreUAPCommonProxyStub.dll
+C:\Windows\System32\oobe\oobecoreadapters.dll
+C:\Windows\System32\oobe\UserOOBE.dll
+C:\Windows\System32\OpcServices.DLL
+C:\Windows\SYSTEM32\opcservices.dll
+C:\Windows\System32\p9np.dll
+C:\Windows\system32\PackageStateChangeHandler.dll
+C:\Windows\SYSTEM32\pcacli.dll
+C:\Windows\system32\PCPKsp.dll
+C:\Windows\System32\PCShellCommonProxyStub.dll
+C:\Windows\SYSTEM32\pdh.dll
+c:\windows\system32\penservice.dll
+C:\Windows\SYSTEM32\pfclient.dll
+c:\windows\system32\PhoneUtil.dll
+C:\Windows\SYSTEM32\PhotoMetadataHandler.dll
+c:\windows\system32\pimindexmaintenance.dll
+c:\windows\system32\PimIndexMaintenanceClient.DLL
+c:\windows\system32\PIMSTORE.dll
+C:\Windows\System32\PlaySndSrv.dll
+C:\Windows\SYSTEM32\policymanager.dll
+C:\Windows\System32\policymanager.dll
+c:\windows\system32\policymanager.dll
+C:\Windows\System32\PortableDeviceApi.dll
+C:\Windows\System32\PortableDeviceTypes.dll
+C:\Windows\System32\POSyncServices.dll
+C:\Windows\SYSTEM32\powrprof.dll
+c:\windows\system32\printworkflowservice.dll
+C:\Windows\SYSTEM32\prntvpt.dll
+C:\Windows\SYSTEM32\processmodel.dll
+C:\Windows\system32\profapi.dll
+C:\Windows\SYSTEM32\profapi.dll
+C:\Windows\System32\profapi.dll
+C:\Windows\SYSTEM32\profext.dll
+C:\Windows\SYSTEM32\PROPSYS.dll
+C:\Windows\System32\PROPSYS.dll
+c:\windows\system32\PROPSYS.dll
+C:\Windows\system32\PROPSYS.dll
+C:\Windows\system32\propsys.dll
+C:\Windows\System32\psapi.dll
+C:\Windows\System32\PSAPI.DLL
+C:\Windows\SYSTEM32\QuickActionsDataModel.dll
+C:\Windows\System32\QuietHours.dll
+C:\Windows\System32\rasadhlp.dll
+C:\Windows\System32\RASAPI32.dll
+C:\Windows\System32\rasman.dll
+C:\Windows\System32\RasMediaManager.dll
+C:\Windows\System32\RdpShellExecuteRedirector.dll
+C:\Windows\SYSTEM32\ResampleDmo.DLL
+C:\Windows\SYSTEM32\resourcepolicyclient.dll
+C:\Windows\SYSTEM32\RMCLIENT.dll
+C:\Windows\System32\RMCLIENT.dll
+C:\Windows\SYSTEM32\rmclient.dll
+C:\Windows\SYSTEM32\RoMetadata.dll
+C:\Windows\SYSTEM32\rometadata.dll
+C:\Windows\System32\RPCRT4.dll
+C:\Windows\system32\rsaenh.dll
+C:\Windows\SYSTEM32\RstrtMgr.DLL
+C:\Windows\System32\RTMediaFrame.dll
+C:\Windows\System32\rtutils.dll
+C:\Windows\SYSTEM32\RTWorkQ.DLL
+C:\Windows\SYSTEM32\SAMCLI.DLL
+C:\Windows\SYSTEM32\samcli.dll
+C:\Windows\SYSTEM32\SAMLIB.dll
+C:\Windows\System32\SAMLIB.dll
+C:\Windows\system32\schannel.DLL
+C:\Windows\SYSTEM32\searchfolder.dll
+C:\Windows\system32\SearchIndexerCore.dll
+C:\Windows\System32\sechost.dll
+C:\Windows\SYSTEM32\Secur32.dll
+C:\Windows\SYSTEM32\secur32.dll
+C:\Windows\SYSTEM32\sensorsutilsv2.dll
+C:\Windows\SYSTEM32\ServicingCommon.dll
+C:\Windows\system32\ServicingCommon.dll
+C:\Windows\SYSTEM32\SettingsEnvironment.Desktop.dll
+C:\Windows\System32\SettingsHandlers_Backup.dll
+C:\Windows\System32\SettingsHandlers_DesktopTaskbar.dll
+C:\Windows\System32\SETUPAPI.dll
+C:\Windows\System32\Setupapi.dll
+C:\Windows\System32\setupapi.dll
+C:\Windows\system32\sfc.dll
+C:\Windows\system32\sfc_os.DLL
+C:\Windows\System32\sfc_os.dll
+C:\Windows\system32\ShareHost.dll
+C:\Windows\system32\ShareTargets.dll
+C:\Windows\System32\SHCORE.dll
+C:\Windows\System32\shcore.dll
+C:\Windows\SYSTEM32\shdocvw.dll
+C:\Windows\System32\SHELL32.dll
+C:\Windows\System32\shell32.dll
+C:\Windows\System32\ShellCommonCommonProxyStub.dll
+C:\Windows\System32\ShellExperiences\Windows.UI.Shell.SharedUtilities.dll
+C:\Windows\System32\shlwapi.dll
+C:\Windows\System32\SHLWAPI.dll
+C:\Windows\system32\ShutdownUX.dll
+C:\Windows\SYSTEM32\slc.dll
+C:\Windows\SYSTEM32\SLC.dll
+C:\Windows\System32\smartscreenps.dll
+C:\Windows\SYSTEM32\SndVolSSO.DLL
+C:\Windows\System32\Speech\Common\sapi.dll
+C:\Windows\SYSTEM32\SPINF.dll
+C:\Windows\SYSTEM32\SPPC.DLL
+C:\Windows\SYSTEM32\sppc.dll
+C:\Windows\System32\srchadmin.dll
+C:\Windows\system32\srpapi.dll
+C:\Windows\SYSTEM32\srpapi.dll
+C:\Windows\System32\srvcli.dll
+C:\Windows\SYSTEM32\srvcli.dll
+c:\windows\system32\srvcli.dll
+C:\Windows\system32\srvcli.dll
+C:\Windows\SYSTEM32\sspicli.dll
+C:\Windows\System32\SspiCli.dll
+C:\Windows\System32\sspicli.dll
+C:\Windows\system32\SspiCli.dll
+C:\Windows\SYSTEM32\SSPICLI.DLL
+C:\Windows\SYSTEM32\SspiCli.dll
+C:\Windows\SYSTEM32\StartTileData.dll
+C:\Windows\System32\StartTileData.dll
+C:\Windows\System32\StateRepository.Core.dll
+C:\Windows\SYSTEM32\StateRepository.Core.dll
+C:\Windows\system32\StateRepository.Core.dll
+C:\Windows\system32\stobject.dll
+C:\Windows\SYSTEM32\storageusage.dll
+C:\Windows\System32\StructuredQuery.dll
+C:\Windows\System32\SwitcherDataModel.dll
+C:\Windows\SYSTEM32\sxs.dll
+C:\Windows\System32\SyncCenter.dll
+C:\Windows\system32\Syncreg.dll
+c:\windows\system32\SystemEventsBrokerClient.dll
+C:\Windows\System32\SystemSettings.DataModel.dll
+C:\Windows\System32\SystemSupportInfo.dll
+C:\Windows\SYSTEM32\tabbtn.dll
+C:\Windows\System32\TabBtnEx.dll
+C:\Windows\System32\Taskbar.dll
+C:\Windows\SYSTEM32\tbs.dll
+C:\Windows\SYSTEM32\tdh.dll
+C:\Windows\System32\TetheringStation.dll
+C:\Windows\SYSTEM32\TextInputFramework.dll
+C:\Windows\SYSTEM32\textinputframework.dll
+C:\Windows\SYSTEM32\TextShaping.dll
+C:\Windows\System32\threadpoolwinrt.dll
+C:\Windows\System32\thumbcache.dll
+C:\Windows\System32\TileDataRepository.dll
+C:\Windows\system32\TQUERY.DLL
+C:\Windows\system32\twext.dll
+c:\windows\system32\twinapi.appcore.dll
+C:\Windows\System32\twinapi.appcore.dll
+C:\Windows\system32\twinapi.appcore.dll
+C:\Windows\SYSTEM32\twinapi.appcore.dll
+C:\Windows\system32\TWINAPI.dll
+C:\Windows\System32\TWINAPI.dll
+C:\Windows\System32\twinapi.dll
+C:\Windows\System32\twinui.appcore.dll
+C:\Windows\system32\twinui.appcore.dll
+C:\Windows\system32\twinui.dll
+C:\Windows\system32\twinui.pcshell.dll
+C:\Windows\System32\twinui.pcshell.dll
+C:\Windows\System32\ucrtbase.dll
+C:\Windows\SYSTEM32\ucrtbase_clr0400.dll
+C:\Windows\System32\UiaManager.dll
+C:\Windows\System32\UIAnimation.dll
+C:\Windows\SYSTEM32\uiautomationcore.dll
+C:\Windows\SYSTEM32\UIAutomationCore.DLL
+C:\Windows\system32\UIAutomationCore.DLL
+C:\Windows\System32\UIAutomationCore.DLL
+C:\Windows\System32\uiautomationcore.dll
+C:\Windows\System32\UMPDC.dll
+C:\Windows\SYSTEM32\UMPDC.dll
+C:\Windows\system32\UMPDC.dll
+C:\Windows\System32\UnifiedConsent.dll
+c:\windows\system32\unistore.dll
+C:\Windows\SYSTEM32\urlmon.dll
+C:\Windows\System32\urlmon.dll
+C:\Windows\System32\USER32.dll
+C:\Windows\System32\user32.dll
+c:\windows\system32\UserDataPlatformHelperUtil.dll
+c:\windows\system32\userdataservice.dll
+c:\windows\system32\UserDataTypeHelperUtil.dll
+C:\Windows\SYSTEM32\USERENV.dll
+C:\Windows\system32\USERENV.dll
+C:\Windows\SYSTEM32\userenv.dll
+C:\Windows\System32\USERENV.dll
+C:\Windows\SYSTEM32\usermgrcli.dll
+C:\Windows\System32\usermgrproxy.dll
+C:\Windows\SYSTEM32\USP10.dll
+C:\Windows\system32\uxtheme.dll
+C:\Windows\SYSTEM32\UxTheme.dll
+C:\Windows\system32\UxTheme.dll
+C:\Windows\System32\vaultcli.dll
+C:\Windows\SYSTEM32\VCRUNTIME140.dll
+C:\Windows\SYSTEM32\VCRUNTIME140_1.dll
+C:\Windows\SYSTEM32\VCRUNTIME140_1_CLR0400.dll
+C:\Windows\SYSTEM32\VCRUNTIME140_CLR0400.dll
+C:\Windows\SYSTEM32\VERSION.dll
+C:\Windows\SYSTEM32\version.dll
+C:\Windows\SYSTEM32\virtdisk.dll
+C:\Windows\system32\wbem\fastprox.dll
+C:\Windows\system32\wbem\wbemprox.dll
+C:\Windows\system32\wbem\wbemsvc.dll
+C:\Windows\SYSTEM32\wbemcomn.dll
+C:\Windows\SYSTEM32\wdscore.dll
+C:\Windows\System32\wdscore.dll
+C:\Windows\SYSTEM32\webauthn.dll
+C:\Windows\SYSTEM32\webio.dll
+C:\Windows\system32\webplatstorageserver.dll
+C:\Windows\System32\webservices.dll
+c:\windows\system32\webthreatdefusersvc.dll
+C:\Windows\System32\wer.dll
+C:\Windows\SYSTEM32\wer.dll
+C:\Windows\System32\werconcpl.dll
+C:\Windows\SYSTEM32\wevtapi.dll
+C:\Windows\system32\wevtapi.dll
+C:\Windows\System32\win32u.dll
+C:\Windows\SYSTEM32\winbio.dll
+C:\Windows\SYSTEM32\WINBRAND.dll
+C:\Windows\SYSTEM32\wincorlib.DLL
+C:\Windows\system32\wincorlib.DLL
+C:\Windows\System32\wincorlib.DLL
+C:\Windows\System32\windowmanagement.dll
+C:\Windows\SYSTEM32\WindowManagementAPI.dll
+C:\Windows\System32\WindowManagementAPI.dll
+C:\Windows\System32\windowmanagementapi.dll
+C:\Windows\System32\Windows.ApplicationModel.Background.SystemEventsBroker.dll
+C:\Windows\System32\Windows.ApplicationModel.Background.TimeBroker.dll
+C:\Windows\System32\windows.applicationmodel.datatransfer.dll
+C:\Windows\System32\Windows.ApplicationModel.dll
+C:\Windows\System32\Windows.CloudStore.dll
+C:\Windows\System32\Windows.CloudStore.Schema.Shell.dll
+C:\Windows\System32\Windows.Devices.Enumeration.dll
+C:\Windows\System32\Windows.Devices.Radios.dll
+C:\Windows\System32\Windows.Devices.Sensors.dll
+C:\Windows\System32\Windows.Energy.dll
+C:\Windows\System32\Windows.FileExplorer.Common.dll
+C:\Windows\System32\Windows.Gaming.Input.dll
+C:\Windows\System32\Windows.Globalization.dll
+C:\Windows\System32\Windows.Globalization.Fontgroups.dll
+C:\Windows\System32\Windows.Graphics.dll
+C:\Windows\System32\windows.immersiveshell.serviceprovider.dll
+C:\Windows\System32\Windows.Internal.AI.PlatformCapability.dll
+C:\Windows\System32\windows.internal.shell.broker.dll
+C:\Windows\system32\Windows.Internal.ShellCommon.dll
+C:\Windows\System32\Windows.Internal.System.UserProfile.dll
+C:\Windows\System32\Windows.Internal.UI.Shell.WindowTabManager.dll
+C:\Windows\System32\Windows.Management.Workplace.dll
+C:\Windows\System32\Windows.Media.Devices.dll
+C:\Windows\System32\Windows.Media.dll
+C:\Windows\System32\Windows.Media.MediaControl.dll
+C:\Windows\System32\Windows.Networking.Connectivity.dll
+C:\Windows\System32\Windows.Networking.HostName.dll
+C:\Windows\System32\Windows.Security.Authentication.OnlineId.dll
+C:\Windows\System32\Windows.Security.Authentication.Web.Core.dll
+C:\Windows\System32\Windows.Security.Credentials.UI.UserConsentVerifier.dll
+C:\Windows\System32\Windows.Security.Integrity.dll
+C:\Windows\System32\Windows.Shell.BlueLightReduction.dll
+C:\Windows\System32\Windows.Shell.ServiceHostBuilder.dll
+C:\Windows\System32\Windows.StateRepository.dll
+C:\Windows\SYSTEM32\Windows.StateRepository.dll
+C:\Windows\system32\Windows.StateRepository.dll
+C:\Windows\System32\Windows.StateRepositoryBroker.dll
+C:\Windows\System32\Windows.StateRepositoryClient.dll
+C:\Windows\SYSTEM32\windows.staterepositoryclient.dll
+C:\Windows\SYSTEM32\windows.staterepositorycore.dll
+C:\Windows\System32\Windows.StateRepositoryPS.dll
+C:\Windows\System32\Windows.Storage.ApplicationData.dll
+C:\Windows\System32\Windows.Storage.Compression.dll
+C:\Windows\system32\windows.storage.dll
+C:\Windows\System32\Windows.Storage.dll
+C:\Windows\SYSTEM32\windows.storage.dll
+c:\windows\system32\Windows.Storage.dll
+C:\Windows\system32\Windows.Storage.Search.dll
+C:\Windows\System32\Windows.System.Diagnostics.dll
+C:\Windows\System32\Windows.System.Diagnostics.Telemetry.PlatformTelemetryClient.dll
+C:\Windows\System32\windows.system.launcher.dll
+C:\Windows\System32\Windows.System.Launcher.dll
+C:\Windows\System32\Windows.System.Profile.PlatformDiagnosticsAndUsageDataSettings.dll
+C:\Windows\System32\Windows.System.Profile.SystemManufacturers.dll
+C:\Windows\System32\Windows.System.UserProfile.DiagnosticsSettings.dll
+C:\Windows\System32\Windows.UI.Accessibility.dll
+C:\Windows\System32\Windows.UI.Core.TextInput.dll
+C:\Windows\SYSTEM32\windows.ui.core.textinput.dll
+C:\Windows\System32\Windows.UI.dll
+C:\Windows\system32\Windows.UI.FileExplorer.dll
+C:\Windows\System32\Windows.UI.Immersive.dll
+C:\Windows\System32\Windows.UI.Input.Inking.dll
+C:\Windows\SYSTEM32\Windows.UI.Xaml.Controls.dll
+C:\Windows\system32\Windows.UI.Xaml.Controls.dll
+C:\Windows\System32\Windows.UI.Xaml.dll
+C:\Windows\System32\Windows.Web.dll
+C:\Windows\System32\Windows.Web.Http.dll
+C:\Windows\SYSTEM32\WindowsCodecs.dll
+C:\Windows\System32\windowscodecs.dll
+C:\Windows\system32\windowsudk.shellcommon.dll
+c:\windows\system32\windowsudkservices.shellcommon.dll
+C:\Windows\system32\WINHTTP.dll
+c:\windows\system32\WINHTTP.dll
+C:\Windows\SYSTEM32\winhttp.dll
+C:\Windows\SYSTEM32\WINHTTP.dll
+C:\Windows\SYSTEM32\WININET.dll
+C:\Windows\System32\WININET.dll
+C:\Windows\system32\wininet.dll
+C:\Windows\SYSTEM32\WinLangdb.dll
+C:\Windows\SYSTEM32\WINMM.dll
+C:\Windows\system32\WINMM.dll
+C:\Windows\SYSTEM32\winmmbase.dll
+C:\Windows\SYSTEM32\WINNSI.DLL
+C:\Windows\System32\winrnr.dll
+C:\Windows\System32\WinRtTracing.dll
+C:\Windows\System32\winsqlite3.dll
+c:\windows\system32\winsqlite3.dll
+C:\Windows\SYSTEM32\winsta.dll
+C:\Windows\SYSTEM32\WINSTA.dll
+c:\windows\system32\WinSync.dll
+C:\Windows\System32\WINTRUST.dll
+C:\Windows\System32\wintrust.dll
+C:\Windows\System32\WinTypes.dll
+C:\Windows\SYSTEM32\wintypes.dll
+C:\Windows\System32\wintypes.dll
+C:\Windows\system32\WinUICohabitation.dll
+C:\Windows\system32\wkscli.dll
+C:\Windows\SYSTEM32\wkscli.dll
+C:\Windows\System32\wkscli.dll
+C:\Windows\SYSTEM32\wlanapi.dll
+C:\Windows\System32\WlanMediaManager.dll
+C:\Windows\system32\WlanRadioManager.dll
+C:\Windows\System32\WLDAP32.dll
+C:\Windows\SYSTEM32\wldp.dll
+C:\Windows\system32\Wldp.dll
+C:\Windows\SYSTEM32\Wldp.dll
+C:\Windows\System32\wlidprov.dll
+C:\Windows\system32\WMICLNT.dll
+C:\Windows\System32\WorkfoldersShell.dll
+C:\Windows\System32\wosc.dll
+C:\Windows\system32\wpdshserviceobj.dll
+C:\Windows\System32\wpnapps.dll
+C:\Windows\System32\wpnclient.dll
+C:\Windows\System32\wpncore.dll
+c:\windows\system32\wpnuserservice.dll
+C:\Windows\System32\WppRecorderUM.dll
+c:\windows\system32\WppRecorderUM.dll
+C:\Windows\System32\ws2_32.dll
+C:\Windows\System32\WS2_32.dll
+C:\Windows\System32\WSCAPI.dll
+C:\Windows\System32\wscinterop.dll
+C:\Windows\system32\wshbth.dll
+C:\Windows\system32\wshunix.dll
+C:\Windows\SYSTEM32\wtdccm.dll
+C:\Windows\system32\wtdccm.dll
+C:\Windows\SYSTEM32\WTSAPI32.dll
+C:\Windows\system32\WTSAPI32.dll
+C:\Windows\SYSTEM32\wtsapi32.dll
+C:\Windows\SYSTEM32\wuceffects.dll
+C:\Windows\System32\wuceffects.dll
+C:\Windows\SYSTEM32\wusys.dll
+C:\Windows\System32\XmlLite.dll
+c:\windows\system32\XmlLite.dll
+C:\Windows\SYSTEM32\XmlLite.dll
+C:\Windows\SYSTEM32\XpsPushLayer.dll
+C:\Windows\SYSTEM32\xpsservices.dll
+C:\Windows\SYSTEM32\ze_loader.dll
+C:\Windows\SYSTEM32\ze_tracing_layer.dll
+C:\Windows\system32\zipfldr.dll
+C:\Windows\SystemApps\Microsoft.UI.Xaml.CBS_8wekyb3d8bbwe\Microsoft.UI.Xaml.dll
+C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartDocked.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\CoreMessagingXP.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\dcompi.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\dwmcorei.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\marshal.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.DirectManipulation.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.InputStateManager.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.Internal.FrameworkUdk.CBS.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.Internal.FrameworkUdk.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.UI.Composition.OSSupport.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.UI.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.UI.Input.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.UI.Windowing.Core.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.UI.Windowing.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.UI.Xaml.Controls.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.UI.Xaml.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.UI.Xaml.Internal.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.UI.Xaml.Phone.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.Windows.ApplicationModel.Resources.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\Microsoft.WindowsAppRuntime.Insights.Resource.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\MRM.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\WinUIEdit.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe\wuceffectsi.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS_8wekyb3d8bbwe\Microsoft.Internal.FrameworkUdk.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS_8wekyb3d8bbwe\Microsoft.Windows.ApplicationModel.Resources.dll
+C:\Windows\SystemApps\Microsoft.WindowsAppRuntime.CBS_8wekyb3d8bbwe\MRM.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\AccountsService.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\ActionFXRuntime\e_sqlite3.DLL
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\CrossDeviceResumeView.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\DesktopSpotlight.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\InputApp.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\IrisService.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\Microsoft.Web.WebView2.Core.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\MSVCP140_APP.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\OSClient.NET.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\RulesEngine.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchUx.Core.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchUx.InternalWebApi.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchUx.Model.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchUx.UI.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInput.DictationUI.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInput.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputCommon.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputLayoutData.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\vccorlib140_app.DLL
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\VCRUNTIME140_1_APP.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\VCRUNTIME140_APP.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.SuggestionUIUndocked.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\wv2winrt.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Core_cw5n1h2txyewy\AppListBackup.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Core_cw5n1h2txyewy\MicrosoftGraphRecentItemsManager.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Core_cw5n1h2txyewy\OSClient.UWP.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Core_cw5n1h2txyewy\SnapLayout.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Core_cw5n1h2txyewy\StartMenu.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Core_cw5n1h2txyewy\StartMenu.NET.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Core_cw5n1h2txyewy\SystemTray.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Core_cw5n1h2txyewy\Taskbar.View.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CoreAI_cw5n1h2txyewy\CONCRT140_APP.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CoreAI_cw5n1h2txyewy\MSVCP140_APP.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CoreAI_cw5n1h2txyewy\vccorlib140_app.DLL
+C:\Windows\SystemApps\MicrosoftWindows.Client.CoreAI_cw5n1h2txyewy\VCRUNTIME140_1_APP.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.CoreAI_cw5n1h2txyewy\VCRUNTIME140_APP.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.FileExp_cw5n1h2txyewy\FileExplorerExtensions.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Photon_cw5n1h2txyewy\Clipboard.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Photon_cw5n1h2txyewy\ExperienceExtensions.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Photon_cw5n1h2txyewy\hermes.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Photon_cw5n1h2txyewy\Microsoft.ReactNative.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Photon_cw5n1h2txyewy\Payments.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Photon_cw5n1h2txyewy\ReactNativeXaml.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Photon_cw5n1h2txyewy\ux-phui.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Photon_cw5n1h2txyewy\WinRTComponents.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Photon_cw5n1h2txyewy\WinRTTurboModule.dll
+C:\Windows\SystemApps\MicrosoftWindows.Client.Photon_cw5n1h2txyewy\WsxPackManager.dll
+C:\Windows\SystemApps\Shared\WebView2SDK\WebView2Standalone.dll
+C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\DevicesFlowUI.dll
+C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\Windows.UI.ActionCenter.dll
+C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\Windows.UI.QuickActions.dll
+C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_5.82.26100.8328_none_87eede957a2ccddd\COMCTL32.dll
+C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.10248_none_ea67dd6de0a52d58\COMCTL32.dll
+C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.10248_none_ea67dd6de0a52d58\comctl32.dll
+C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.10248_none_ea67dd6de0a52d58\comctl32.DLL
+C:\Windows\WinSxS\amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.26100.10248_none_7ff1ae5d24495d98\gdiplus.dll
+
+  Top 25 most-loaded (shared by the most processes)
+Loads	DLL	What it is
+120	KERNELBASE.dll, ntdll.dll, KERNEL32.DLL, ucrtbase.dll	Windows kernel base — every process
+119	msvcrt.dll, RPCRT4.dll, sechost.dll	C runtime + RPC
+117	msvcp_win.dll	C++ runtime
+115	advapi32.dll	Registry/security
+113	combase.dll	COM
+108	bcryptPrimitives.dll	Crypto
+94	gdi32full, USER32, IMM32, GDI32, win32u, gdi32full	GUI/window core
+91	CRYPT32.dll	Crypto
+74	WS2_32.dll, uxtheme.dll	Sockets + themes
+68	WINMM.dll	Multimedia
+Notable app-specific repeat counts
+Loads	DLL	Belongs to
+44	chrome_elf.dll	ChatGPT/Codex (Electron)
+36	chrome.dll	ChatGPT/Codex
+19	igdgmm64.dll, igc64.dll, igd10um64xe.DLL	Intel Iris Xe GPU
+13	VCRUNTIME140.dll	VC++ runtime (across apps)
+18	Microsoft.Internal.WarpPal.dll	Windows UI framework
+The complete list (all 878, with counts)
+Saved to:
+
+dll-frequency.txt
+
+It's formatted as <count> <dllname> for every one of the 878 distinct DLLs, sorted most-loaded first.
+
+These two files are your complete answer:
+
+dll-list.txt — 1,187 unique DLL full paths (one per exact file location)
+dll-frequency.txt — 878 filenames with process counts
+Let me show you the full frequency table in the next message if you want to see all 878 at once, or I can present the two files. Which would you like?
+
+
+
+
+
+
+Usage 1.1M tok
+17:32
+commas seperated txt please
+17:32
+
+Completed
+Completed in 16s
+Done. Two comma-separated CSV files are created:
+
+Files
+dll-frequency.csv — two columns: "dllname",count
+
+csv
+
+
+"KERNELBASE.dll",119
+"ucrtbase.dll",119
+"ntdll.dll",119
+"KERNEL32.DLL",119
+"msvcrt.dll",118
+"RPCRT4.dll",118
+...
+877 rows, sorted most-loaded first. This is the definitive "how many times each repeats" answer.
+
+dll-names.csv — a single line of all 877 DLL names comma-separated (no counts).
+
+Both are UTF-8 plain text, Excel/Sheets-ready.
+
+Note the small variance from before (119 vs 120, 877 vs 878, 6611 → slightly different) is because the process list is a live snapshot — a process or two started/stopped between samples. The ordering is effectively identical.
+
+Want me to also add the full path as a third column (e.g. "KERNELBASE.dll",119,"C:\Windows\System32"), or present these files to you?
