@@ -1,0 +1,1415 @@
+Linux File Tree - ISO Live usb (Debian) 
+
+E:\
+├── .disk\
+│   ├── base_components
+│   ├── base_installable
+│   ├── cd_type
+│   ├── generator
+│   ├── info
+│   ├── mkisofs
+│   └── udeb_include
+├── [boot]\
+│   ├── 0-boot-noemul.img
+│   └── 1-boot-noemul.img
+├── boot\
+│   └── grub\
+│       ├── live-theme\
+│       │   └── theme.txt
+│       ├── x86_64-efi\
+│       │   ├── acpi.mod
+│       │   ├── adler32.mod
+│       │   ├── afsplitter.mod
+│       │   ├── ahci.mod
+│       │   ├── all_video.mod
+│       │   ├── aout.mod
+│       │   ├── appleldr.mod
+│       │   ├── archelp.mod
+│       │   ├── at_keyboard.mod
+│       │   ├── ata.mod
+│       │   ├── backtrace.mod
+│       │   ├── bfs.mod
+│       │   ├── bitmap_scale.mod
+│       │   ├── bitmap.mod
+│       │   ├── bli.mod
+│       │   ├── blocklist.mod
+│       │   ├── boot.mod
+│       │   ├── bsd.mod
+│       │   ├── bswap_test.mod
+│       │   ├── btrfs.mod
+│       │   ├── bufio.mod
+│       │   ├── cat.mod
+│       │   ├── cbfs.mod
+│       │   ├── cbls.mod
+│       │   ├── cbmemc.mod
+│       │   ├── cbtable.mod
+│       │   ├── cbtime.mod
+│       │   ├── chain.mod
+│       │   ├── cmdline_cat_test.mod
+│       │   ├── cmp_test.mod
+│       │   ├── cmp.mod
+│       │   ├── command.lst
+│       │   ├── cpio_be.mod
+│       │   ├── cpio.mod
+│       │   ├── cpuid.mod
+│       │   ├── crc64.mod
+│       │   ├── crypto.lst
+│       │   ├── crypto.mod
+│       │   ├── cryptodisk.mod
+│       │   ├── cs5536.mod
+│       │   ├── ctz_test.mod
+│       │   ├── date.mod
+│       │   ├── datehook.mod
+│       │   ├── datetime.mod
+│       │   ├── disk.mod
+│       │   ├── diskfilter.mod
+│       │   ├── div_test.mod
+│       │   ├── div.mod
+│       │   ├── dm_nv.mod
+│       │   ├── echo.mod
+│       │   ├── efi_gop.mod
+│       │   ├── efi_uga.mod
+│       │   ├── efifwsetup.mod
+│       │   ├── efinet.mod
+│       │   ├── efitextmode.mod
+│       │   ├── ehci.mod
+│       │   ├── elf.mod
+│       │   ├── eval.mod
+│       │   ├── exfat.mod
+│       │   ├── exfctest.mod
+│       │   ├── ext2.mod
+│       │   ├── extcmd.mod
+│       │   ├── f2fs.mod
+│       │   ├── fat.mod
+│       │   ├── fdt.lst
+│       │   ├── file.mod
+│       │   ├── fixvideo.mod
+│       │   ├── font.mod
+│       │   ├── fs.lst
+│       │   ├── gcry_arcfour.mod
+│       │   ├── gcry_blowfish.mod
+│       │   ├── gcry_camellia.mod
+│       │   ├── gcry_cast5.mod
+│       │   ├── gcry_crc.mod
+│       │   ├── gcry_des.mod
+│       │   ├── gcry_dsa.mod
+│       │   ├── gcry_idea.mod
+│       │   ├── gcry_md4.mod
+│       │   ├── gcry_md5.mod
+│       │   ├── gcry_rfc2268.mod
+│       │   ├── gcry_rijndael.mod
+│       │   ├── gcry_rmd160.mod
+│       │   ├── gcry_rsa.mod
+│       │   ├── gcry_seed.mod
+│       │   ├── gcry_serpent.mod
+│       │   ├── gcry_sha1.mod
+│       │   ├── gcry_sha256.mod
+│       │   ├── gcry_sha512.mod
+│       │   ├── gcry_tiger.mod
+│       │   ├── gcry_twofish.mod
+│       │   ├── gcry_whirlpool.mod
+│       │   ├── geli.mod
+│       │   ├── gettext.mod
+│       │   ├── gfxmenu.mod
+│       │   ├── gfxterm_background.mod
+│       │   ├── gfxterm_menu.mod
+│       │   ├── gfxterm.mod
+│       │   ├── gptsync.mod
+│       │   ├── grub.cfg
+│       │   ├── gzio.mod
+│       │   ├── halt.mod
+│       │   ├── hashsum.mod
+│       │   ├── hdparm.mod
+│       │   ├── help.mod
+│       │   ├── hexdump.mod
+│       │   ├── hfs.mod
+│       │   ├── hfsplus.mod
+│       │   ├── hfspluscomp.mod
+│       │   ├── http.mod
+│       │   ├── iorw.mod
+│       │   ├── jfs.mod
+│       │   ├── jpeg.mod
+│       │   ├── json.mod
+│       │   ├── keylayouts.mod
+│       │   ├── keystatus.mod
+│       │   ├── ldm.mod
+│       │   ├── legacy_password_test.mod
+│       │   ├── legacycfg.mod
+│       │   ├── linux.mod
+│       │   ├── linux16.mod
+│       │   ├── loadbios.mod
+│       │   ├── loadenv.mod
+│       │   ├── loopback.mod
+│       │   ├── ls.mod
+│       │   ├── lsacpi.mod
+│       │   ├── lsefi.mod
+│       │   ├── lsefimmap.mod
+│       │   ├── lsefisystab.mod
+│       │   ├── lsmmap.mod
+│       │   ├── lspci.mod
+│       │   ├── lssal.mod
+│       │   ├── luks.mod
+│       │   ├── luks2.mod
+│       │   ├── lvm.mod
+│       │   ├── lzopio.mod
+│       │   ├── macbless.mod
+│       │   ├── macho.mod
+│       │   ├── mdraid09_be.mod
+│       │   ├── mdraid09.mod
+│       │   ├── mdraid1x.mod
+│       │   ├── memrw.mod
+│       │   ├── minicmd.mod
+│       │   ├── minix_be.mod
+│       │   ├── minix2_be.mod
+│       │   ├── minix2.mod
+│       │   ├── minix3_be.mod
+│       │   ├── minix3.mod
+│       │   ├── mmap.mod
+│       │   ├── moddep.lst
+│       │   ├── morse.mod
+│       │   ├── mpi.mod
+│       │   ├── msdospart.mod
+│       │   ├── mul_test.mod
+│       │   ├── multiboot.mod
+│       │   ├── multiboot2.mod
+│       │   ├── nativedisk.mod
+│       │   ├── net.mod
+│       │   ├── newc.mod
+│       │   ├── normal.mod
+│       │   ├── ntfs.mod
+│       │   ├── ntfscomp.mod
+│       │   ├── odc.mod
+│       │   ├── offsetio.mod
+│       │   ├── ohci.mod
+│       │   ├── part_acorn.mod
+│       │   ├── part_amiga.mod
+│       │   ├── part_apple.mod
+│       │   ├── part_bsd.mod
+│       │   ├── part_dfly.mod
+│       │   ├── part_dvh.mod
+│       │   ├── part_gpt.mod
+│       │   ├── part_msdos.mod
+│       │   ├── part_plan.mod
+│       │   ├── part_sun.mod
+│       │   ├── part_sunpc.mod
+│       │   ├── partmap.lst
+│       │   ├── parttool.lst
+│       │   ├── parttool.mod
+│       │   ├── password_pbkdf2.mod
+│       │   ├── password.mod
+│       │   ├── pata.mod
+│       │   ├── pbkdf2_test.mod
+│       │   ├── pbkdf2.mod
+│       │   ├── pcidump.mod
+│       │   ├── peimage.mod
+│       │   ├── pgp.mod
+│       │   ├── plainmount.mod
+│       │   ├── play.mod
+│       │   ├── png.mod
+│       │   ├── priority_queue.mod
+│       │   ├── probe.mod
+│       │   ├── procfs.mod
+│       │   ├── progress.mod
+│       │   ├── raid5rec.mod
+│       │   ├── raid6rec.mod
+│       │   ├── random.mod
+│       │   ├── rdmsr.mod
+│       │   ├── read.mod
+│       │   ├── reboot.mod
+│       │   ├── regexp.mod
+│       │   ├── reiserfs.mod
+│       │   ├── relocator.mod
+│       │   ├── romfs.mod
+│       │   ├── scsi.mod
+│       │   ├── serial.mod
+│       │   ├── setjmp_test.mod
+│       │   ├── setjmp.mod
+│       │   ├── setpci.mod
+│       │   ├── shift_test.mod
+│       │   ├── signature_test.mod
+│       │   ├── sleep_test.mod
+│       │   ├── sleep.mod
+│       │   ├── smbios.mod
+│       │   ├── spkmodem.mod
+│       │   ├── squash4.mod
+│       │   ├── strtoull_test.mod
+│       │   ├── syslinuxcfg.mod
+│       │   ├── terminal.lst
+│       │   ├── terminal.mod
+│       │   ├── terminfo.mod
+│       │   ├── test_blockarg.mod
+│       │   ├── test.mod
+│       │   ├── testload.mod
+│       │   ├── testspeed.mod
+│       │   ├── tftp.mod
+│       │   ├── tga.mod
+│       │   ├── time.mod
+│       │   ├── tpm.mod
+│       │   ├── tr.mod
+│       │   ├── trig.mod
+│       │   ├── true.mod
+│       │   ├── udf.mod
+│       │   ├── ufs1_be.mod
+│       │   ├── ufs1.mod
+│       │   ├── ufs2.mod
+│       │   ├── uhci.mod
+│       │   ├── usb_keyboard.mod
+│       │   ├── usb.mod
+│       │   ├── usbms.mod
+│       │   ├── usbserial_common.mod
+│       │   ├── usbserial_ftdi.mod
+│       │   ├── usbserial_pl2303.mod
+│       │   ├── usbserial_usbdebug.mod
+│       │   ├── usbtest.mod
+│       │   ├── video_bochs.mod
+│       │   ├── video_cirrus.mod
+│       │   ├── video_colors.mod
+│       │   ├── video_fb.mod
+│       │   ├── video.lst
+│       │   ├── video.mod
+│       │   ├── videoinfo.mod
+│       │   ├── videotest_checksum.mod
+│       │   ├── videotest.mod
+│       │   ├── wrmsr.mod
+│       │   ├── xfs.mod
+│       │   ├── xnu_uuid_test.mod
+│       │   ├── xnu_uuid.mod
+│       │   ├── xnu.mod
+│       │   ├── xzio.mod
+│       │   ├── zfscrypt.mod
+│       │   └── zstd.mod
+│       ├── config.cfg
+│       ├── efi.img
+│       ├── grub.cfg
+│       ├── install_start.cfg
+│       ├── install.cfg
+│       ├── loopback.cfg
+│       ├── splash.png
+│       ├── theme.cfg
+│       └── unicode.pf2
+├── dists\
+│   ├── trixie\
+│   │   ├── main\
+│   │   │   ├── binary-amd64\
+│   │   │   │   ├── Packages
+│   │   │   │   ├── Packages.gz
+│   │   │   │   └── Release
+│   │   │   └── debian-installer\
+│   │   │       └── binary-amd64\
+│   │   │           ├── Packages
+│   │   │           └── Packages.gz
+│   │   ├── non-free-firmware\
+│   │   │   └── binary-amd64\
+│   │   │       ├── Packages
+│   │   │       ├── Packages.gz
+│   │   │       └── Release
+│   │   └── Release
+│   ├── stable
+│   ├── testing
+│   └── unstable
+├── EFI\
+│   └── boot\
+│       ├── bootx64.efi
+│       └── grubx64.efi
+├── firmware\
+│   ├── dep11\
+│   │   ├── bluez-firmware.component
+│   │   ├── bluez-firmware.patterns
+│   │   ├── dahdi-firmware-nonfree.component
+│   │   ├── dahdi-firmware-nonfree.patterns
+│   │   ├── firmware-amd-graphics.component
+│   │   ├── firmware-amd-graphics.patterns
+│   │   ├── firmware-ath9k-htc.component
+│   │   ├── firmware-ath9k-htc.patterns
+│   │   ├── firmware-atheros.component
+│   │   ├── firmware-atheros.patterns
+│   │   ├── firmware-bnx2.component
+│   │   ├── firmware-bnx2.patterns
+│   │   ├── firmware-bnx2x.component
+│   │   ├── firmware-bnx2x.patterns
+│   │   ├── firmware-brcm80211.component
+│   │   ├── firmware-brcm80211.patterns
+│   │   ├── firmware-carl9170.component
+│   │   ├── firmware-carl9170.patterns
+│   │   ├── firmware-cavium.component
+│   │   ├── firmware-cavium.patterns
+│   │   ├── firmware-intel-graphics.component
+│   │   ├── firmware-intel-graphics.patterns
+│   │   ├── firmware-intel-misc.component
+│   │   ├── firmware-intel-misc.patterns
+│   │   ├── firmware-intel-sound.component
+│   │   ├── firmware-intel-sound.patterns
+│   │   ├── firmware-ipw2x00.component
+│   │   ├── firmware-ipw2x00.patterns
+│   │   ├── firmware-ivtv.component
+│   │   ├── firmware-ivtv.patterns
+│   │   ├── firmware-iwlwifi.component
+│   │   ├── firmware-iwlwifi.patterns
+│   │   ├── firmware-libertas.component
+│   │   ├── firmware-libertas.patterns
+│   │   ├── firmware-linux-free.component
+│   │   ├── firmware-linux-free.patterns
+│   │   ├── firmware-mediatek.component
+│   │   ├── firmware-mediatek.patterns
+│   │   ├── firmware-misc-nonfree.component
+│   │   ├── firmware-misc-nonfree.patterns
+│   │   ├── firmware-myricom.component
+│   │   ├── firmware-myricom.patterns
+│   │   ├── firmware-netronome.component
+│   │   ├── firmware-netronome.patterns
+│   │   ├── firmware-netxen.component
+│   │   ├── firmware-netxen.patterns
+│   │   ├── firmware-nvidia-graphics.component
+│   │   ├── firmware-nvidia-graphics.patterns
+│   │   ├── firmware-qlogic.component
+│   │   ├── firmware-qlogic.patterns
+│   │   ├── firmware-realtek.component
+│   │   ├── firmware-realtek.patterns
+│   │   ├── firmware-sof-signed.component
+│   │   ├── firmware-sof-signed.patterns
+│   │   ├── firmware-zd1211.component
+│   │   ├── firmware-zd1211.patterns
+│   │   └── README.txt
+│   ├── alsa-topology-conf_1.2.5.1-3_all.deb
+│   ├── amd64-microcode_3.20250311.1_amd64.deb
+│   ├── atmel-firmware_1.3-7.1_all.deb
+│   ├── bluez-firmware_1.2-13_all.deb
+│   ├── Contents-firmware
+│   ├── dahdi-firmware-nonfree_2.11.1.0.20170917-3_all.deb
+│   ├── firmware-amd-graphics_20250410-2_all.deb
+│   ├── firmware-ast_20140808-10_all.deb
+│   ├── firmware-ath9k-htc_1.4.0-110-ge888634+dfsg1-0.1_all.deb
+│   ├── firmware-atheros_20250410-2_all.deb
+│   ├── firmware-bnx2_20250410-2_all.deb
+│   ├── firmware-bnx2x_20250410-2_all.deb
+│   ├── firmware-brcm80211_20250410-2_all.deb
+│   ├── firmware-carl9170_1.9.9-450-gad1c721+dfsg-0.1_all.deb
+│   ├── firmware-cavium_20250410-2_all.deb
+│   ├── firmware-cirrus_20250410-2_all.deb
+│   ├── firmware-intel-graphics_20250410-2_all.deb
+│   ├── firmware-intel-misc_20250410-2_all.deb
+│   ├── firmware-intel-sound_20250410-2_all.deb
+│   ├── firmware-ipw2x00_20250410-2_all.deb
+│   ├── firmware-ivtv_20250410-2_all.deb
+│   ├── firmware-iwlwifi_20250410-2_all.deb
+│   ├── firmware-libertas_20250410-2_all.deb
+│   ├── firmware-linux_20250410-2_all.deb
+│   ├── firmware-linux-free_20241210-2_all.deb
+│   ├── firmware-mediatek_20250410-2_all.deb
+│   ├── firmware-misc-nonfree_20250410-2_all.deb
+│   ├── firmware-myricom_20250410-2_all.deb
+│   ├── firmware-netronome_20250410-2_all.deb
+│   ├── firmware-netxen_20250410-2_all.deb
+│   ├── firmware-nvidia-graphics_20250410-2_all.deb
+│   ├── firmware-qlogic_20250410-2_all.deb
+│   ├── firmware-realtek_20250410-2_all.deb
+│   ├── firmware-siano_20250410-2_all.deb
+│   ├── firmware-sof-signed_2025.01-1_all.deb
+│   ├── firmware-zd1211_1%3a1.5-13_all.deb
+│   ├── indi-dsi_0.4+20221223123028-2_amd64.deb
+│   ├── intel-microcode_3.20260925.1~deb13u1_amd64.deb
+│   └── wireless-regdb_2026.09.03-1~deb13u1_all.deb
+├── install\
+│   ├── gtk\
+│   │   ├── initrd.gz
+│   │   └── vmlinuz
+│   ├── initrd.gz
+│   └── vmlinuz
+├── isolinux\
+│   ├── boot.cat
+│   ├── hdt.c32
+│   ├── install.cfg
+│   ├── isolinux.bin
+│   ├── isolinux.cfg
+│   ├── ldlinux.c32
+│   ├── libcom32.c32
+│   ├── libgpl.c32
+│   ├── libmenu.c32
+│   ├── libutil.c32
+│   ├── live.cfg
+│   ├── menu.cfg
+│   ├── splash.png
+│   ├── stdmenu.cfg
+│   ├── utilities.cfg
+│   └── vesamenu.c32
+├── live\
+│   ├── filesystem.packages
+│   ├── filesystem.squashfs
+│   ├── initrd.img
+│   ├── initrd.img-6.12.117+deb13-amd64
+│   ├── vmlinuz
+│   └── vmlinuz-6.12.117+deb13-amd64
+├── pool\
+│   ├── main\
+│   │   ├── a\
+│   │   │   ├── acl\
+│   │   │   │   └── libacl1_2.3.2-2+b1_amd64.deb
+│   │   │   ├── adduser\
+│   │   │   │   └── adduser_3.152_all.deb
+│   │   │   ├── alsa-lib\
+│   │   │   │   ├── libasound2-data_1.2.14-1+deb13u1_all.deb
+│   │   │   │   └── libasound2t64_1.2.14-1+deb13u1_amd64.deb
+│   │   │   ├── alsa-topology-conf\
+│   │   │   │   └── alsa-topology-conf_1.2.5.1-3_all.deb
+│   │   │   ├── alsa-ucm-conf\
+│   │   │   │   └── alsa-ucm-conf_1.2.14-1_all.deb
+│   │   │   ├── apparmor\
+│   │   │   │   └── libapparmor1_4.1.0-1_amd64.deb
+│   │   │   ├── apt\
+│   │   │   │   ├── apt_3.0.4_amd64.deb
+│   │   │   │   └── libapt-pkg7.0_3.0.4_amd64.deb
+│   │   │   ├── attr\
+│   │   │   │   └── libattr1_1%3a2.5.2-3_amd64.deb
+│   │   │   └── audit\
+│   │   │       ├── libaudit-common_1%3a4.0.2-2+deb13u1_all.deb
+│   │   │       └── libaudit1_1%3a4.0.2-2+deb13u1_amd64.deb
+│   │   ├── b\
+│   │   │   ├── base-files\
+│   │   │   │   └── base-files_13.8+deb13u8_amd64.deb
+│   │   │   ├── base-passwd\
+│   │   │   │   └── base-passwd_3.6.7_amd64.deb
+│   │   │   ├── bluez\
+│   │   │   │   └── libbluetooth3_5.82-1.1_amd64.deb
+│   │   │   ├── brltty\
+│   │   │   │   ├── brltty_6.7-3.1+deb13u5_amd64.deb
+│   │   │   │   └── libbrlapi0.8_6.7-3.1+deb13u5_amd64.deb
+│   │   │   ├── busybox\
+│   │   │   │   └── busybox_1%3a1.37.0-6+b9_amd64.deb
+│   │   │   └── bzip2\
+│   │   │       └── libbz2-1.0_1.0.8-6_amd64.deb
+│   │   ├── c\
+│   │   │   ├── ca-certificates\
+│   │   │   │   └── ca-certificates_20250419+deb13u1_all.deb
+│   │   │   ├── cairo\
+│   │   │   │   └── libcairo2_1.18.4-1+b1_amd64.deb
+│   │   │   ├── carl9170fw\
+│   │   │   │   └── firmware-carl9170_1.9.9-450-gad1c721+dfsg-0.1_all.deb
+│   │   │   ├── cdebconf\
+│   │   │   │   └── libdebconfclient0_0.280_amd64.deb
+│   │   │   ├── cfitsio\
+│   │   │   │   └── libcfitsio10t64_4.6.2-2_amd64.deb
+│   │   │   ├── console-setup\
+│   │   │   │   ├── console-setup_1.242~deb13u1_all.deb
+│   │   │   │   ├── console-setup-linux_1.242~deb13u1_all.deb
+│   │   │   │   └── keyboard-configuration_1.242~deb13u1_all.deb
+│   │   │   └── cryptsetup\
+│   │   │       ├── cryptsetup_2%3a2.7.5-2_amd64.deb
+│   │   │       ├── cryptsetup-bin_2%3a2.7.5-2_amd64.deb
+│   │   │       ├── cryptsetup-initramfs_2%3a2.7.5-2_all.deb
+│   │   │       └── libcryptsetup12_2%3a2.7.5-2_amd64.deb
+│   │   ├── d\
+│   │   │   ├── db5.3\
+│   │   │   │   └── libdb5.3t64_5.3.28+dfsg2-9_amd64.deb
+│   │   │   ├── dbus\
+│   │   │   │   ├── dbus_1.16.2-2_amd64.deb
+│   │   │   │   ├── dbus-bin_1.16.2-2_amd64.deb
+│   │   │   │   ├── dbus-daemon_1.16.2-2_amd64.deb
+│   │   │   │   ├── dbus-session-bus-common_1.16.2-2_all.deb
+│   │   │   │   ├── dbus-system-bus-common_1.16.2-2_all.deb
+│   │   │   │   ├── dbus-user-session_1.16.2-2_amd64.deb
+│   │   │   │   └── libdbus-1-3_1.16.2-2_amd64.deb
+│   │   │   ├── dbus-python\
+│   │   │   │   └── python3-dbus_1.4.0-1_amd64.deb
+│   │   │   ├── debconf\
+│   │   │   │   ├── debconf_1.5.91_all.deb
+│   │   │   │   └── debconf-i18n_1.5.91_all.deb
+│   │   │   ├── debian-archive-keyring\
+│   │   │   │   └── debian-archive-keyring_2025.1_all.deb
+│   │   │   ├── dpkg\
+│   │   │   │   └── dpkg_1.22.22_amd64.deb
+│   │   │   ├── dracut\
+│   │   │   │   └── dracut-install_106-6_amd64.deb
+│   │   │   └── duktape\
+│   │   │       └── libduktape207_2.7.0-2+b2_amd64.deb
+│   │   ├── e\
+│   │   │   ├── efibootmgr\
+│   │   │   │   └── efibootmgr_18-2_amd64.deb
+│   │   │   ├── efivar\
+│   │   │   │   ├── libefiboot1t64_38-3.1+deb13u1_amd64.deb
+│   │   │   │   └── libefivar1t64_38-3.1+deb13u1_amd64.deb
+│   │   │   ├── espeak-ng\
+│   │   │   │   ├── espeak-ng-data_1.52.0+dfsg-5_amd64.deb
+│   │   │   │   └── libespeak-ng1_1.52.0+dfsg-5_amd64.deb
+│   │   │   ├── espeakup\
+│   │   │   │   └── espeakup_1%3a0.90-17_amd64.deb
+│   │   │   └── expat\
+│   │   │       └── libexpat1_2.9.0-1~deb13u1_amd64.deb
+│   │   ├── f\
+│   │   │   ├── fftw3\
+│   │   │   │   └── libfftw3-double3_3.3.10-2+b1_amd64.deb
+│   │   │   ├── firmware-free\
+│   │   │   │   └── firmware-linux-free_20241210-2_all.deb
+│   │   │   ├── flac\
+│   │   │   │   └── libflac14_1.5.0+ds-2_amd64.deb
+│   │   │   ├── fontconfig\
+│   │   │   │   ├── fontconfig-config_2.15.0-2.3_amd64.deb
+│   │   │   │   └── libfontconfig1_2.15.0-2.3_amd64.deb
+│   │   │   ├── fonts-dejavu\
+│   │   │   │   ├── fonts-dejavu-core_2.37-8_all.deb
+│   │   │   │   └── fonts-dejavu-mono_2.37-8_all.deb
+│   │   │   ├── freetype\
+│   │   │   │   └── libfreetype6_2.13.3+dfsg-1+deb13u2_amd64.deb
+│   │   │   ├── fuse\
+│   │   │   │   └── libfuse2t64_2.9.9-9_amd64.deb
+│   │   │   └── fuse3\
+│   │   │       └── libfuse3-4_3.17.2-3_amd64.deb
+│   │   ├── g\
+│   │   │   ├── gcc-14\
+│   │   │   │   ├── gcc-14-base_14.2.0-19_amd64.deb
+│   │   │   │   ├── libatomic1_14.2.0-19_amd64.deb
+│   │   │   │   ├── libgcc-s1_14.2.0-19_amd64.deb
+│   │   │   │   ├── libgomp1_14.2.0-19_amd64.deb
+│   │   │   │   └── libstdc++6_14.2.0-19_amd64.deb
+│   │   │   ├── gettext\
+│   │   │   │   └── gettext-base_0.23.1-2_amd64.deb
+│   │   │   ├── glib2.0\
+│   │   │   │   ├── libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb
+│   │   │   │   └── libglib2.0-data_2.84.4-3~deb13u5_all.deb
+│   │   │   ├── glibc\
+│   │   │   │   └── libc6_2.41-12+deb13u5_amd64.deb
+│   │   │   ├── gmp\
+│   │   │   │   └── libgmp10_2%3a6.3.0+dfsg-3_amd64.deb
+│   │   │   ├── gpm\
+│   │   │   │   └── libgpm2_1.20.7-11+b2_amd64.deb
+│   │   │   ├── grub-efi-amd64-signed\
+│   │   │   │   └── grub-efi-amd64-signed_1+2.12+9+deb13u4_amd64.deb
+│   │   │   └── grub2\
+│   │   │       ├── grub-common_2.12-9+deb13u4_amd64.deb
+│   │   │       ├── grub-efi_2.12-9+deb13u4_amd64.deb
+│   │   │       ├── grub-efi-amd64_2.12-9+deb13u4_amd64.deb
+│   │   │       ├── grub-efi-amd64-bin_2.12-9+deb13u4_amd64.deb
+│   │   │       ├── grub-efi-amd64-unsigned_2.12-9+deb13u4_amd64.deb
+│   │   │       ├── grub-pc_2.12-9+deb13u4_amd64.deb
+│   │   │       ├── grub-pc-bin_2.12-9+deb13u4_amd64.deb
+│   │   │       └── grub2-common_2.12-9+deb13u4_amd64.deb
+│   │   ├── i\
+│   │   │   ├── icu\
+│   │   │   │   └── libicu76_76.1-4_amd64.deb
+│   │   │   ├── indi\
+│   │   │   │   ├── libindi-data_1.9.9+dfsg-3_all.deb
+│   │   │   │   └── libindidriver1_1.9.9+dfsg-3+b5_amd64.deb
+│   │   │   ├── indi-dsi\
+│   │   │   │   └── indi-dsi_0.4+20221223123028-2_amd64.deb
+│   │   │   ├── init-system-helpers\
+│   │   │   │   └── init-system-helpers_1.69~deb13u1_all.deb
+│   │   │   ├── initramfs-tools\
+│   │   │   │   ├── initramfs-tools_0.148.4_all.deb
+│   │   │   │   ├── initramfs-tools-bin_0.148.4_amd64.deb
+│   │   │   │   └── initramfs-tools-core_0.148.4_all.deb
+│   │   │   └── iucode-tool\
+│   │   │       └── iucode-tool_2.3.1-3_amd64.deb
+│   │   ├── j\
+│   │   │   ├── jfsutils\
+│   │   │   │   └── jfsutils_1.1.15-6_amd64.deb
+│   │   │   └── json-c\
+│   │   │       └── libjson-c5_0.18+ds-1_amd64.deb
+│   │   ├── k\
+│   │   │   ├── kbd\
+│   │   │   │   └── kbd_2.7.1-2_amd64.deb
+│   │   │   ├── keyutils\
+│   │   │   │   └── keyutils_1.6.3-6_amd64.deb
+│   │   │   ├── klibc\
+│   │   │   │   ├── klibc-utils_2.0.14-1_amd64.deb
+│   │   │   │   └── libklibc_2.0.14-1_amd64.deb
+│   │   │   └── kmod\
+│   │   │       └── libkmod2_34.2-2_amd64.deb
+│   │   ├── l\
+│   │   │   ├── lame\
+│   │   │   │   └── libmp3lame0_3.100-6+b3_amd64.deb
+│   │   │   ├── linux-base\
+│   │   │   │   ├── linux-base_4.12.1_all.deb
+│   │   │   │   └── linux-sysctl-defaults_4.12.1_all.deb
+│   │   │   ├── linux-signed-amd64\
+│   │   │   │   ├── linux-image-6.12.117+deb13-amd64_6.12.117-1_amd64.deb
+│   │   │   │   └── linux-image-amd64_6.12.117-1_amd64.deb
+│   │   │   ├── lvm2\
+│   │   │   │   ├── dmeventd_2%3a1.02.205-2_amd64.deb
+│   │   │   │   ├── dmsetup_2%3a1.02.205-2_amd64.deb
+│   │   │   │   ├── libdevmapper-event1.02.1_2%3a1.02.205-2_amd64.deb
+│   │   │   │   ├── libdevmapper1.02.1_2%3a1.02.205-2_amd64.deb
+│   │   │   │   ├── liblvm2cmd2.03_2.03.31-2_amd64.deb
+│   │   │   │   └── lvm2_2.03.31-2_amd64.deb
+│   │   │   └── lz4\
+│   │   │       └── liblz4-1_1.10.0-4_amd64.deb
+│   │   ├── liba\
+│   │   │   ├── libaio\
+│   │   │   │   └── libaio1t64_0.3.113-8+b1_amd64.deb
+│   │   │   └── libasyncns\
+│   │   │       └── libasyncns0_0.8-6+b5_amd64.deb
+│   │   ├── libb\
+│   │   │   └── libbsd\
+│   │   │       └── libbsd0_0.12.2-2_amd64.deb
+│   │   ├── libc\
+│   │   │   ├── libcap-ng\
+│   │   │   │   └── libcap-ng0_0.8.5-4+b1_amd64.deb
+│   │   │   └── libcap2\
+│   │   │       └── libcap2_1%3a2.75-10+deb13u1+b3_amd64.deb
+│   │   ├── libf\
+│   │   │   └── libffi\
+│   │   │       └── libffi8_3.4.8-2_amd64.deb
+│   │   ├── libi\
+│   │   │   ├── libidn2\
+│   │   │   │   └── libidn2-0_2.3.8-2_amd64.deb
+│   │   │   └── libinih\
+│   │   │       └── libinih1_59-1_amd64.deb
+│   │   ├── libj\
+│   │   │   └── libjpeg-turbo\
+│   │   │       └── libjpeg62-turbo_1%3a2.1.5-4_amd64.deb
+│   │   ├── libl\
+│   │   │   ├── liblocale-gettext-perl\
+│   │   │   │   └── liblocale-gettext-perl_1.07-7+b1_amd64.deb
+│   │   │   └── liblouis\
+│   │   │       ├── liblouis-data_3.33.0-1_all.deb
+│   │   │       └── liblouis20_3.33.0-1_amd64.deb
+│   │   ├── libm\
+│   │   │   └── libmd\
+│   │   │       └── libmd0_1.1.0-2+b1_amd64.deb
+│   │   ├── libn\
+│   │   │   └── libnova\
+│   │   │       └── libnova-0.16-0t64_0.16-5.1+b1_amd64.deb
+│   │   ├── libo\
+│   │   │   └── libogg\
+│   │   │       └── libogg0_1.3.5-3+b2_amd64.deb
+│   │   ├── libp\
+│   │   │   └── libpng1.6\
+│   │   │       └── libpng16-16t64_1.6.48-1+deb13u6_amd64.deb
+│   │   ├── libs\
+│   │   │   ├── libseccomp\
+│   │   │   │   └── libseccomp2_2.6.0-2_amd64.deb
+│   │   │   ├── libselinux\
+│   │   │   │   └── libselinux1_3.8.1-1_amd64.deb
+│   │   │   ├── libsemanage\
+│   │   │   │   ├── libsemanage-common_3.8.1-1_all.deb
+│   │   │   │   └── libsemanage2_3.8.1-1_amd64.deb
+│   │   │   ├── libsepol\
+│   │   │   │   └── libsepol2_3.8.1-1_amd64.deb
+│   │   │   └── libsndfile\
+│   │   │       └── libsndfile1_1.2.2-2+deb13u1_amd64.deb
+│   │   ├── libt\
+│   │   │   ├── libtext-charwidth-perl\
+│   │   │   │   └── libtext-charwidth-perl_0.04-11+b4_amd64.deb
+│   │   │   ├── libtext-iconv-perl\
+│   │   │   │   └── libtext-iconv-perl_1.7-8+b4_amd64.deb
+│   │   │   ├── libtext-wrapi18n-perl\
+│   │   │   │   └── libtext-wrapi18n-perl_0.06-10_all.deb
+│   │   │   └── libtheora\
+│   │   │       ├── libtheoradec1_1.2.0~alpha1+dfsg-6_amd64.deb
+│   │   │       └── libtheoraenc1_1.2.0~alpha1+dfsg-6_amd64.deb
+│   │   ├── libu\
+│   │   │   ├── libunistring\
+│   │   │   │   └── libunistring5_1.3-2_amd64.deb
+│   │   │   ├── liburcu\
+│   │   │   │   └── liburcu8t64_0.15.2-2_amd64.deb
+│   │   │   └── libusb-1.0\
+│   │   │       └── libusb-1.0-0_2%3a1.0.28-1_amd64.deb
+│   │   ├── libv\
+│   │   │   └── libvorbis\
+│   │   │       ├── libvorbis0a_1.3.7-3_amd64.deb
+│   │   │       └── libvorbisenc2_1.3.7-3_amd64.deb
+│   │   ├── libx\
+│   │   │   ├── libx11\
+│   │   │   │   ├── libx11-6_2%3a1.8.12-1_amd64.deb
+│   │   │   │   ├── libx11-data_2%3a1.8.12-1_all.deb
+│   │   │   │   └── libx11-xcb1_2%3a1.8.12-1_amd64.deb
+│   │   │   ├── libxau\
+│   │   │   │   └── libxau6_1%3a1.0.11-1_amd64.deb
+│   │   │   ├── libxcb\
+│   │   │   │   ├── libxcb-render0_1.17.0-2+b1_amd64.deb
+│   │   │   │   ├── libxcb-shm0_1.17.0-2+b1_amd64.deb
+│   │   │   │   └── libxcb1_1.17.0-2+b1_amd64.deb
+│   │   │   ├── libxcrypt\
+│   │   │   │   └── libcrypt1_1%3a4.4.38-1_amd64.deb
+│   │   │   ├── libxdmcp\
+│   │   │   │   └── libxdmcp6_1%3a1.1.5-1_amd64.deb
+│   │   │   ├── libxext\
+│   │   │   │   └── libxext6_2%3a1.3.4-1+b3_amd64.deb
+│   │   │   ├── libxml2\
+│   │   │   │   └── libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb
+│   │   │   └── libxrender\
+│   │   │       └── libxrender1_1%3a0.9.12-1_amd64.deb
+│   │   ├── libz\
+│   │   │   └── libzstd\
+│   │   │       └── libzstd1_1.5.7+dfsg-1_amd64.deb
+│   │   ├── m\
+│   │   │   ├── mawk\
+│   │   │   │   └── mawk_1.3.4.20250131-1_amd64.deb
+│   │   │   ├── mdadm\
+│   │   │   │   └── mdadm_4.4-11+deb13u1_amd64.deb
+│   │   │   ├── media-types\
+│   │   │   │   └── media-types_13.0.0_all.deb
+│   │   │   ├── mokutil\
+│   │   │   │   └── mokutil_0.7.2-1_amd64.deb
+│   │   │   └── mpg123\
+│   │   │       └── libmpg123-0t64_1.32.10-1+deb13u1_amd64.deb
+│   │   ├── n\
+│   │   │   ├── ncurses\
+│   │   │   │   ├── libncursesw6_6.5+20250216-2_amd64.deb
+│   │   │   │   └── libtinfo6_6.5+20250216-2_amd64.deb
+│   │   │   ├── netbase\
+│   │   │   │   └── netbase_6.5_all.deb
+│   │   │   └── nettle\
+│   │   │       ├── libhogweed6t64_3.10.1-1_amd64.deb
+│   │   │       └── libnettle8t64_3.10.1-1_amd64.deb
+│   │   ├── o\
+│   │   │   ├── open-ath9k-htc-firmware\
+│   │   │   │   └── firmware-ath9k-htc_1.4.0-110-ge888634+dfsg1-0.1_all.deb
+│   │   │   ├── openssl\
+│   │   │   │   ├── libssl3t64_3.5.9-1~deb13u1_amd64.deb
+│   │   │   │   ├── openssl_3.5.9-1~deb13u1_amd64.deb
+│   │   │   │   └── openssl-provider-legacy_3.5.9-1~deb13u1_amd64.deb
+│   │   │   └── opus\
+│   │   │       └── libopus0_1.5.2-2_amd64.deb
+│   │   ├── p\
+│   │   │   ├── pam\
+│   │   │   │   ├── libpam-modules_1.7.0-5_amd64.deb
+│   │   │   │   ├── libpam-modules-bin_1.7.0-5_amd64.deb
+│   │   │   │   ├── libpam-runtime_1.7.0-5_all.deb
+│   │   │   │   └── libpam0g_1.7.0-5_amd64.deb
+│   │   │   ├── pcaudiolib\
+│   │   │   │   └── libpcaudio0_1.3-1_amd64.deb
+│   │   │   ├── pcre2\
+│   │   │   │   ├── libpcre2-32-0_10.46-1~deb13u3_amd64.deb
+│   │   │   │   └── libpcre2-8-0_10.46-1~deb13u3_amd64.deb
+│   │   │   ├── perl\
+│   │   │   │   └── perl-base_5.40.1-6+deb13u1_amd64.deb
+│   │   │   ├── pixman\
+│   │   │   │   └── libpixman-1-0_0.44.0-3_amd64.deb
+│   │   │   ├── policykit-1\
+│   │   │   │   ├── libpolkit-agent-1-0_126-2_amd64.deb
+│   │   │   │   ├── libpolkit-gobject-1-0_126-2_amd64.deb
+│   │   │   │   └── polkitd_126-2_amd64.deb
+│   │   │   ├── pulseaudio\
+│   │   │   │   └── libpulse0_17.0+dfsg1-2+b1_amd64.deb
+│   │   │   ├── python3-defaults\
+│   │   │   │   ├── libpython3-stdlib_3.13.5-1_amd64.deb
+│   │   │   │   ├── python3_3.13.5-1_amd64.deb
+│   │   │   │   └── python3-minimal_3.13.5-1_amd64.deb
+│   │   │   └── python3.13\
+│   │   │       ├── libpython3.13-minimal_3.13.5-2+deb13u5_amd64.deb
+│   │   │       ├── libpython3.13-stdlib_3.13.5-2+deb13u5_amd64.deb
+│   │   │       ├── python3.13_3.13.5-2+deb13u5_amd64.deb
+│   │   │       └── python3.13-minimal_3.13.5-2+deb13u5_amd64.deb
+│   │   ├── r\
+│   │   │   ├── readline\
+│   │   │   │   ├── libreadline8t64_8.2-6_amd64.deb
+│   │   │   │   └── readline-common_8.2-6_all.deb
+│   │   │   └── rust-sequoia-sqv\
+│   │   │       └── sqv_1.3.0-3+b2_amd64.deb
+│   │   ├── s\
+│   │   │   ├── sed\
+│   │   │   │   └── sed_4.9-2+deb13u1_amd64.deb
+│   │   │   ├── sensible-utils\
+│   │   │   │   └── sensible-utils_0.0.25_all.deb
+│   │   │   ├── sgml-base\
+│   │   │   │   └── sgml-base_1.31+nmu1_all.deb
+│   │   │   ├── shadow\
+│   │   │   │   ├── login.defs_1%3a4.17.4-2_all.deb
+│   │   │   │   └── passwd_1%3a4.17.4-2_amd64.deb
+│   │   │   ├── shared-mime-info\
+│   │   │   │   └── shared-mime-info_2.4-5+b2_amd64.deb
+│   │   │   ├── shim\
+│   │   │   │   └── shim-unsigned_16.1-2~deb13u1_amd64.deb
+│   │   │   ├── shim-helpers-amd64-signed\
+│   │   │   │   └── shim-helpers-amd64-signed_1+16.1+2~deb13u1_amd64.deb
+│   │   │   ├── shim-signed\
+│   │   │   │   ├── shim-signed_1.51~1+deb13u1+16.1-2~deb13u1_amd64.deb
+│   │   │   │   └── shim-signed-common_1.51~1+deb13u1+16.1-2~deb13u1_all.deb
+│   │   │   ├── sonic\
+│   │   │   │   └── libsonic0_0.2.0-13+b1_amd64.deb
+│   │   │   ├── sqlite3\
+│   │   │   │   └── libsqlite3-0_3.46.1-7+deb13u2_amd64.deb
+│   │   │   └── systemd\
+│   │   │       ├── libnss-systemd_257.13-1~deb13u1_amd64.deb
+│   │   │       ├── libpam-systemd_257.13-1~deb13u1_amd64.deb
+│   │   │       ├── libsystemd-shared_257.13-1~deb13u1_amd64.deb
+│   │   │       ├── libsystemd0_257.13-1~deb13u1_amd64.deb
+│   │   │       ├── libudev1_257.13-1~deb13u1_amd64.deb
+│   │   │       ├── systemd_257.13-1~deb13u1_amd64.deb
+│   │   │       ├── systemd-cryptsetup_257.13-1~deb13u1_amd64.deb
+│   │   │       ├── systemd-sysv_257.13-1~deb13u1_amd64.deb
+│   │   │       └── systemd-timesyncd_257.13-1~deb13u1_amd64.deb
+│   │   ├── t\
+│   │   │   ├── tar\
+│   │   │   │   └── tar_1.35+dfsg-3.1_amd64.deb
+│   │   │   └── tzdata\
+│   │   │       └── tzdata_2026f-0+deb13u1_all.deb
+│   │   ├── u\
+│   │   │   ├── ucf\
+│   │   │   │   └── ucf_3.0052_all.deb
+│   │   │   └── util-linux\
+│   │   │       ├── libblkid1_2.41.5-0+deb13u1_amd64.deb
+│   │   │       ├── libmount1_2.41.5-0+deb13u1_amd64.deb
+│   │   │       ├── libsmartcols1_2.41.5-0+deb13u1_amd64.deb
+│   │   │       ├── libuuid1_2.41.5-0+deb13u1_amd64.deb
+│   │   │       └── mount_2.41.5-0+deb13u1_amd64.deb
+│   │   ├── w\
+│   │   │   └── wireless-regdb\
+│   │   │       └── wireless-regdb_2026.09.03-1~deb13u1_all.deb
+│   │   ├── x\
+│   │   │   ├── xdg-user-dirs\
+│   │   │   │   └── xdg-user-dirs_0.18-2_amd64.deb
+│   │   │   ├── xfsprogs\
+│   │   │   │   └── xfsprogs_6.13.0-2+deb13u1_amd64.deb
+│   │   │   ├── xkeyboard-config\
+│   │   │   │   └── xkb-data_2.42-1_all.deb
+│   │   │   ├── xml-core\
+│   │   │   │   └── xml-core_0.19_all.deb
+│   │   │   ├── xxhash\
+│   │   │   │   └── libxxhash0_0.8.3-2_amd64.deb
+│   │   │   └── xz-utils\
+│   │   │       └── liblzma5_5.8.1-1+deb13u2_amd64.deb
+│   │   └── z\
+│   │       └── zlib\
+│   │           └── zlib1g_1%3a1.3.dfsg+really1.3.1-1+deb13u1_amd64.deb
+│   └── non-free-firmware\
+│       ├── a\
+│       │   ├── amd64-microcode\
+│       │   │   └── amd64-microcode_3.20250311.1_amd64.deb
+│       │   └── atmel-firmware\
+│       │       └── atmel-firmware_1.3-7.1_all.deb
+│       ├── b\
+│       │   └── bluez-firmware\
+│       │       └── bluez-firmware_1.2-13_all.deb
+│       ├── d\
+│       │   └── dahdi-firmware\
+│       │       └── dahdi-firmware-nonfree_2.11.1.0.20170917-3_all.deb
+│       ├── f\
+│       │   ├── firmware-ast\
+│       │   │   └── firmware-ast_20140808-10_all.deb
+│       │   ├── firmware-nonfree\
+│       │   │   ├── firmware-amd-graphics_20250410-2_all.deb
+│       │   │   ├── firmware-atheros_20250410-2_all.deb
+│       │   │   ├── firmware-bnx2_20250410-2_all.deb
+│       │   │   ├── firmware-bnx2x_20250410-2_all.deb
+│       │   │   ├── firmware-brcm80211_20250410-2_all.deb
+│       │   │   ├── firmware-cavium_20250410-2_all.deb
+│       │   │   ├── firmware-cirrus_20250410-2_all.deb
+│       │   │   ├── firmware-intel-graphics_20250410-2_all.deb
+│       │   │   ├── firmware-intel-misc_20250410-2_all.deb
+│       │   │   ├── firmware-intel-sound_20250410-2_all.deb
+│       │   │   ├── firmware-ipw2x00_20250410-2_all.deb
+│       │   │   ├── firmware-ivtv_20250410-2_all.deb
+│       │   │   ├── firmware-iwlwifi_20250410-2_all.deb
+│       │   │   ├── firmware-libertas_20250410-2_all.deb
+│       │   │   ├── firmware-linux_20250410-2_all.deb
+│       │   │   ├── firmware-linux-nonfree_20250410-2_all.deb
+│       │   │   ├── firmware-mediatek_20250410-2_all.deb
+│       │   │   ├── firmware-misc-nonfree_20250410-2_all.deb
+│       │   │   ├── firmware-myricom_20250410-2_all.deb
+│       │   │   ├── firmware-netronome_20250410-2_all.deb
+│       │   │   ├── firmware-netxen_20250410-2_all.deb
+│       │   │   ├── firmware-nvidia-graphics_20250410-2_all.deb
+│       │   │   ├── firmware-qlogic_20250410-2_all.deb
+│       │   │   ├── firmware-realtek_20250410-2_all.deb
+│       │   │   └── firmware-siano_20250410-2_all.deb
+│       │   └── firmware-sof\
+│       │       └── firmware-sof-signed_2025.01-1_all.deb
+│       ├── i\
+│       │   └── intel-microcode\
+│       │       └── intel-microcode_3.20260925.1~deb13u1_amd64.deb
+│       └── z\
+│           └── zd1211-firmware\
+│               └── firmware-zd1211_1%3a1.5-13_all.deb
+├── pool-udeb\
+│   └── main\
+│       ├── a\
+│       │   ├── acl\
+│       │   │   ├── acl-udeb_2.3.2-2+b1_amd64.udeb
+│       │   │   └── libacl1-udeb_2.3.2-2+b1_amd64.udeb
+│       │   ├── alsa-lib\
+│       │   │   └── libasound2-udeb_1.2.14-1+deb13u1_amd64.udeb
+│       │   ├── alsa-utils\
+│       │   │   └── alsa-utils-udeb_1.2.14-1_amd64.udeb
+│       │   ├── apt-setup\
+│       │   │   ├── apt-cdrom-setup_1%3a0.198_all.udeb
+│       │   │   ├── apt-mirror-setup_1%3a0.198_all.udeb
+│       │   │   └── apt-setup-udeb_1%3a0.198_amd64.udeb
+│       │   ├── argon2\
+│       │   │   └── libargon2-1-udeb_0~20190702+dfsg-4+b2_amd64.udeb
+│       │   ├── at-spi2-core\
+│       │   │   ├── at-spi2-core-udeb_2.56.2-1+deb13u2_amd64.udeb
+│       │   │   ├── libatk-adaptor-udeb_2.56.2-1+deb13u2_amd64.udeb
+│       │   │   ├── libatk-bridge-2.0-0-udeb_2.56.2-1+deb13u2_amd64.udeb
+│       │   │   └── libatspi0-udeb_2.56.2-1+deb13u2_amd64.udeb
+│       │   └── attr\
+│       │       ├── attr-udeb_1%3a2.5.2-3_amd64.udeb
+│       │       └── libattr1-udeb_1%3a2.5.2-3_amd64.udeb
+│       ├── b\
+│       │   ├── base-installer\
+│       │   │   ├── base-installer_1.226_all.udeb
+│       │   │   └── bootstrap-base_1.226_amd64.udeb
+│       │   ├── beep\
+│       │   │   └── beep-udeb_1.4.9-1.1_amd64.udeb
+│       │   ├── bterm-unifont\
+│       │   │   └── bterm-unifont_1.8_amd64.udeb
+│       │   └── btrfs-progs\
+│       │       └── btrfs-progs-udeb_6.14-1_amd64.udeb
+│       ├── c\
+│       │   ├── ca-certificates\
+│       │   │   └── ca-certificates-udeb_20250419+deb13u1_all.udeb
+│       │   ├── cdebconf-entropy\
+│       │   │   ├── cdebconf-gtk-entropy_0.59_amd64.udeb
+│       │   │   ├── cdebconf-newt-entropy_0.59_amd64.udeb
+│       │   │   └── cdebconf-text-entropy_0.59_amd64.udeb
+│       │   ├── cdebconf-terminal\
+│       │   │   └── cdebconf-newt-terminal_0.48_amd64.udeb
+│       │   ├── choose-mirror\
+│       │   │   ├── choose-mirror_2.133_all.udeb
+│       │   │   └── choose-mirror-bin_2.133_amd64.udeb
+│       │   ├── clock-setup\
+│       │   │   └── clock-setup_0.166_amd64.udeb
+│       │   ├── console-data\
+│       │   │   └── console-keymaps-mac_2%3a1.12-9_all.udeb
+│       │   ├── cracklib2\
+│       │   │   └── libcrack2-udeb_2.9.6-5.2+b1_amd64.udeb
+│       │   └── cryptsetup\
+│       │       ├── cryptsetup-udeb_2%3a2.7.5-2_amd64.udeb
+│       │       └── libcryptsetup12-udeb_2%3a2.7.5-2_amd64.udeb
+│       ├── d\
+│       │   ├── dbus\
+│       │   │   ├── dbus-udeb_1.16.2-2_amd64.udeb
+│       │   │   └── libdbus-1-3-udeb_1.16.2-2_amd64.udeb
+│       │   ├── debian-archive-keyring\
+│       │   │   └── debian-archive-keyring-udeb_2025.1_all.udeb
+│       │   ├── debian-installer-utils\
+│       │   │   ├── di-utils-exit-installer_1.155_all.udeb
+│       │   │   └── di-utils-mapdevfs_1.155_amd64.udeb
+│       │   ├── debootstrap\
+│       │   │   └── debootstrap-udeb_1.0.141_all.udeb
+│       │   ├── depthcharge-tools-installer\
+│       │   │   └── depthcharge-tools-installer_12_all.udeb
+│       │   ├── devio\
+│       │   │   └── devio-udeb_1.2-3_amd64.udeb
+│       │   ├── dmidecode\
+│       │   │   └── dmidecode-udeb_3.6-2_amd64.udeb
+│       │   └── dosfstools\
+│       │       └── dosfstools-udeb_4.2-1.2_amd64.udeb
+│       ├── e\
+│       │   ├── e2fsprogs\
+│       │   │   └── e2fsprogs-udeb_1.47.2-3+b12_amd64.udeb
+│       │   ├── efi-reader\
+│       │   │   └── efi-reader_0.16_amd64.udeb
+│       │   ├── espeak\
+│       │   │   └── espeak-data-udeb_1.48.15+dfsg-3+b2_amd64.udeb
+│       │   ├── espeak-ng\
+│       │   │   └── espeak-ng-data-udeb_1.52.0+dfsg-5_amd64.udeb
+│       │   └── espeakup\
+│       │       └── espeakup-udeb_1%3a0.90-17_amd64.udeb
+│       ├── f\
+│       │   ├── f2fs-tools\
+│       │   │   └── f2fs-tools-udeb_1.16.0-1.1+b1_amd64.udeb
+│       │   ├── finish-install\
+│       │   │   └── finish-install_2.124_all.udeb
+│       │   ├── fonts-android\
+│       │   │   └── fonts-android-udeb_1%3a8.1.0r7-1~1.gbp36536b_all.udeb
+│       │   ├── fonts-dejavu\
+│       │   │   ├── fonts-dejavu-mono-udeb_2.37-8_all.udeb
+│       │   │   └── fonts-dejavu-udeb_2.37-8_all.udeb
+│       │   ├── fonts-farsiweb\
+│       │   │   └── fonts-farsiweb-udeb_0.4.dfsg-13_all.udeb
+│       │   ├── fonts-freefont\
+│       │   │   └── fonts-freefont-udeb_20211204+svn4273-2_all.udeb
+│       │   ├── fonts-gubbi\
+│       │   │   └── fonts-knda-udeb_1.3-7_all.udeb
+│       │   ├── fonts-khmeros\
+│       │   │   └── fonts-khmeros-udeb_5.0-9_all.udeb
+│       │   ├── fonts-lao\
+│       │   │   └── fonts-lao-udeb_0.0.20060226-10_all.udeb
+│       │   ├── fonts-lohit-guru\
+│       │   │   └── fonts-lohit-guru-udeb_2.91.2-3_all.udeb
+│       │   ├── fonts-lohit-telu\
+│       │   │   └── fonts-telu-udeb_2.5.5-2_all.udeb
+│       │   ├── fonts-motoya-l-cedar\
+│       │   │   └── fonts-motoya-l-cedar-udeb_1.01-7_all.udeb
+│       │   ├── fonts-noto\
+│       │   │   ├── fonts-noto-hinted-udeb_20201225-2_all.udeb
+│       │   │   └── fonts-noto-unhinted-udeb_20201225-2_all.udeb
+│       │   ├── fonts-samyak\
+│       │   │   └── fonts-taml-udeb_1.2.2-6_all.udeb
+│       │   ├── fonts-sil-abyssinica\
+│       │   │   └── fonts-sil-abyssinica-udeb_2.201-1_all.udeb
+│       │   ├── fonts-sil-padauk\
+│       │   │   └── fonts-sil-padauk-udeb_5.001-1_all.udeb
+│       │   ├── fonts-sil-scheherazade\
+│       │   │   └── fonts-sil-scheherazade-udeb_2.100-2.1_all.udeb
+│       │   ├── fonts-smc-rachana\
+│       │   │   └── fonts-mlym-udeb_7.0.2-1_all.udeb
+│       │   ├── fonts-tibetan-machine\
+│       │   │   └── fonts-tibetan-machine-udeb_1.901b-6_all.udeb
+│       │   ├── fonts-tlwg\
+│       │   │   └── fonts-thai-tlwg-udeb_1%3a0.7.3-1_all.udeb
+│       │   ├── fonts-ukij-uyghur\
+│       │   │   └── fonts-ukij-uyghur-udeb_20110217-4_all.udeb
+│       │   └── fuse3\
+│       │       ├── fuse3-udeb_3.17.2-3_amd64.udeb
+│       │       └── libfuse3-4-udeb_3.17.2-3_amd64.udeb
+│       ├── g\
+│       │   ├── gdk-pixbuf\
+│       │   │   ├── libgdk-pixbuf-2.0-0-udeb_2.42.12+dfsg-4+deb13u1_amd64.udeb
+│       │   │   └── libgdk-pixbuf2.0-0-udeb_2.42.12+dfsg-4+deb13u1_amd64.udeb
+│       │   ├── glibc\
+│       │   │   └── libc6-udeb_2.41-12+deb13u5_amd64.udeb
+│       │   ├── gnupg2\
+│       │   │   └── gpgv-udeb_2.4.7-21+deb13u1+b5_amd64.udeb
+│       │   ├── grub-installer\
+│       │   │   └── grub-installer_1.212_amd64.udeb
+│       │   ├── grub2\
+│       │   │   └── grub-mount-udeb_2.12-9+deb13u4_amd64.udeb
+│       │   ├── gtk+2.0\
+│       │   │   ├── libgail18-udeb_2.24.33-7_amd64.udeb
+│       │   │   └── libgtk2.0-0-udeb_2.24.33-7_amd64.udeb
+│       │   ├── gtk+3.0\
+│       │   │   └── libgtk-3-0-udeb_3.24.49-3_amd64.udeb
+│       │   └── gtk4\
+│       │       └── libgtk-4-1-udeb_4.18.6+ds-2_amd64.udeb
+│       ├── h\
+│       │   ├── harfbuzz\
+│       │   │   └── libharfbuzz0-udeb_10.2.0-1+deb13u1_amd64.udeb
+│       │   ├── haveged\
+│       │   │   └── haveged-udeb_1.9.19-12+deb13u1_amd64.udeb
+│       │   └── hw-detect\
+│       │       ├── disk-detect_1.171_amd64.udeb
+│       │       ├── driver-injection-disk-detect_1.171_all.udeb
+│       │       └── ethdetect_1.171_all.udeb
+│       ├── i\
+│       │   ├── installation-report\
+│       │   │   └── save-logs_2.97_all.udeb
+│       │   └── isc-dhcp\
+│       │       └── isc-dhcp-client-udeb_4.4.3-P1-8_amd64.udeb
+│       ├── j\
+│       │   ├── jfsutils\
+│       │   │   └── jfsutils-udeb_1.1.15-6_amd64.udeb
+│       │   └── json-c\
+│       │       └── libjson-c5-udeb_0.18+ds-1_amd64.udeb
+│       ├── k\
+│       │   ├── kexec-tools\
+│       │   │   └── kexec-tools-udeb_1%3a2.0.29-2+b2_amd64.udeb
+│       │   ├── kickseed\
+│       │   │   ├── initrd-kickseed_0.63_all.udeb
+│       │   │   └── kickseed-common_0.63_all.udeb
+│       │   └── kmod\
+│       │       ├── kmod-udeb_34.2-2_amd64.udeb
+│       │       └── libkmod2-udeb_34.2-2_amd64.udeb
+│       ├── l\
+│       │   ├── linux-signed-amd64\
+│       │   │   ├── btrfs-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── crypto-dm-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── crypto-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── drm-core-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── ext4-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── f2fs-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── firewire-core-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── jfs-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── loop-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── md-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── mmc-core-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── mtd-core-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── multipath-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── nbd-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── nic-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── nic-pcmcia-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── nic-shared-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── nic-usb-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── nic-wireless-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── pata-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── pcmcia-storage-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── ppp-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── rfkill-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── scsi-nic-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── sound-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── squashfs-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── udf-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   ├── uinput-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   │   └── xfs-modules-6.12.117+deb13-amd64-di_6.12.117-1_amd64.udeb
+│       │   ├── live-installer\
+│       │   │   └── live-installer_58_amd64.udeb
+│       │   ├── lowmem\
+│       │   │   └── lowmem_1.52_all.udeb
+│       │   ├── lvm2\
+│       │   │   ├── dmsetup-udeb_2%3a1.02.205-2_amd64.udeb
+│       │   │   ├── libdevmapper1.02.1-udeb_2%3a1.02.205-2_amd64.udeb
+│       │   │   └── lvm2-udeb_2.03.31-2_amd64.udeb
+│       │   ├── lvmcfg\
+│       │   │   └── lvmcfg-utils_1.71_all.udeb
+│       │   └── lzo2\
+│       │       └── liblzo2-2-udeb_2.10-3+b1_amd64.udeb
+│       ├── liba\
+│       │   └── libaio\
+│       │       └── libaio1-udeb_0.3.113-8+b1_amd64.udeb
+│       ├── libb\
+│       │   └── libbsd\
+│       │       └── libbsd0-udeb_0.12.2-2_amd64.udeb
+│       ├── libc\
+│       │   └── libcap2\
+│       │       └── libcap2-udeb_1%3a2.75-10+deb13u1+b3_amd64.udeb
+│       ├── libd\
+│       │   └── libdatrie\
+│       │       └── libdatrie1-udeb_0.2.13-3+b1_amd64.udeb
+│       ├── libe\
+│       │   ├── libeatmydata\
+│       │   │   └── eatmydata-udeb_131-2_all.udeb
+│       │   ├── libepoxy\
+│       │   │   └── libepoxy0-udeb_1.5.10-2_amd64.udeb
+│       │   └── libevdev\
+│       │       └── libevdev2-udeb_1.13.4+dfsg-1_amd64.udeb
+│       ├── libf\
+│       │   ├── libfakekey\
+│       │   │   └── libfakekey0-udeb_0.3+git20170516-3_amd64.udeb
+│       │   └── libffi\
+│       │       └── libffi8-udeb_3.4.8-2_amd64.udeb
+│       ├── libg\
+│       │   ├── libgcrypt20\
+│       │   │   └── libgcrypt20-udeb_1.11.0-7+deb13u1_amd64.udeb
+│       │   └── libgpg-error\
+│       │       └── libgpg-error0-udeb_1.51-4_amd64.udeb
+│       ├── libi\
+│       │   ├── libinih\
+│       │   │   └── libinih1-udeb_59-1_amd64.udeb
+│       │   └── libinput\
+│       │       └── libinput10-udeb_1.28.1-1+deb13u1_amd64.udeb
+│       ├── libm\
+│       │   └── libmd\
+│       │       └── libmd0-udeb_1.1.0-2+b1_amd64.udeb
+│       ├── libn\
+│       │   └── libnl3\
+│       │       ├── libnl-3-200-udeb_3.7.0-2_amd64.udeb
+│       │       └── libnl-genl-3-200-udeb_3.7.0-2_amd64.udeb
+│       ├── libp\
+│       │   └── libpng1.6\
+│       │       └── libpng16-16-udeb_1.6.48-1+deb13u6_amd64.udeb
+│       ├── libs\
+│       │   └── libselinux\
+│       │       └── libselinux1-udeb_3.8.1-1_amd64.udeb
+│       ├── libt\
+│       │   ├── libtextwrap\
+│       │   │   └── libtextwrap1-udeb_0.1-17+b1_amd64.udeb
+│       │   ├── libthai\
+│       │   │   ├── libthai-data-udeb_0.1.29-2_all.udeb
+│       │   │   └── libthai0-udeb_0.1.29-2+b1_amd64.udeb
+│       │   └── libtirpc\
+│       │       └── libtirpc3-udeb_1.3.6+ds-1_amd64.udeb
+│       ├── libu\
+│       │   ├── liburcu\
+│       │   │   └── liburcu8-udeb_0.15.2-2_amd64.udeb
+│       │   └── libusb-1.0\
+│       │       └── libusb-1.0-0-udeb_2%3a1.0.28-1_amd64.udeb
+│       ├── libx\
+│       │   ├── libxcrypt\
+│       │   │   └── libcrypt1-udeb_1%3a4.4.38-1_amd64.udeb
+│       │   ├── libxcvt\
+│       │   │   └── libxcvt0-udeb_0.1.3-1_amd64.udeb
+│       │   ├── libxfont\
+│       │   │   └── libxfont2-udeb_1%3a2.0.6-1+deb13u1_amd64.udeb
+│       │   ├── libxkbcommon\
+│       │   │   └── libxkbcommon0-udeb_1.7.0-2_amd64.udeb
+│       │   ├── libxrandr\
+│       │   │   └── libxrandr2-udeb_2%3a1.5.4-1+b3_amd64.udeb
+│       │   ├── libxshmfence\
+│       │   │   └── libxshmfence1-udeb_1.3.3-1_amd64.udeb
+│       │   └── libxtst\
+│       │       └── libxtst6-udeb_2%3a1.2.5-1_amd64.udeb
+│       ├── libz\
+│       │   └── libzstd\
+│       │       └── libzstd1-udeb_1.5.7+dfsg-1_amd64.udeb
+│       ├── m\
+│       │   ├── matchbox-keyboard\
+│       │   │   └── matchbox-keyboard-udeb_0.2+git20160713-1.1+b1_amd64.udeb
+│       │   ├── matchbox-window-manager\
+│       │   │   └── matchbox-window-manager-udeb_1.2.2+git20200512-2_amd64.udeb
+│       │   ├── mbr\
+│       │   │   └── mbr-udeb_1.2.2_amd64.udeb
+│       │   ├── mdadm\
+│       │   │   └── mdadm-udeb_4.4-11+deb13u1_amd64.udeb
+│       │   ├── mdcfg\
+│       │   │   └── mdcfg-utils_1.84_all.udeb
+│       │   ├── media-retriever\
+│       │   │   ├── load-media_1.62_all.udeb
+│       │   │   └── media-retriever_1.62_all.udeb
+│       │   ├── mountmedia\
+│       │   │   └── mountmedia_0.27_all.udeb
+│       │   ├── mtdev\
+│       │   │   └── libmtdev1-udeb_1.1.7-1_amd64.udeb
+│       │   └── multipath-tools\
+│       │       ├── kpartx-udeb_0.11.1-2_amd64.udeb
+│       │       └── multipath-udeb_0.11.1-2_amd64.udeb
+│       ├── n\
+│       │   ├── ncurses\
+│       │   │   ├── libncursesw6-udeb_6.5+20250216-2_amd64.udeb
+│       │   │   └── libtinfo6-udeb_6.5+20250216-2_amd64.udeb
+│       │   ├── ndisc6\
+│       │   │   ├── ndisc6-udeb_1.0.7-1_amd64.udeb
+│       │   │   └── rdnssd-udeb_1.0.7-1_amd64.udeb
+│       │   ├── net-retriever\
+│       │   │   └── net-retriever_1.61_all.udeb
+│       │   ├── netcfg\
+│       │   │   └── netcfg_1.197_amd64.udeb
+│       │   ├── network-console\
+│       │   │   └── network-console_1.100_amd64.udeb
+│       │   ├── newt\
+│       │   │   └── libnewt0.52-udeb_0.52.25-1_amd64.udeb
+│       │   ├── nobootloader\
+│       │   │   └── nobootloader_1.73_all.udeb
+│       │   └── ntfs-3g\
+│       │       └── ntfs-3g-udeb_1%3a2022.10.3-5+deb13u3_amd64.udeb
+│       ├── o\
+│       │   ├── oldsys-preseed\
+│       │   │   └── oldsys-preseed_3.23_amd64.udeb
+│       │   ├── open-iscsi\
+│       │   │   └── open-iscsi-udeb_2.1.11-1+deb13u2_amd64.udeb
+│       │   ├── open-isns\
+│       │   │   └── libisns-udeb_0.101-1+deb13u1_amd64.udeb
+│       │   ├── openssh\
+│       │   │   ├── openssh-client-udeb_1%3a10.0p1-7+deb13u4_amd64.udeb
+│       │   │   └── openssh-server-udeb_1%3a10.0p1-7+deb13u4_amd64.udeb
+│       │   ├── openssl\
+│       │   │   ├── libcrypto3-udeb_3.5.9-1~deb13u1_amd64.udeb
+│       │   │   └── libssl3-udeb_3.5.9-1~deb13u1_amd64.udeb
+│       │   └── os-prober\
+│       │       └── os-prober-udeb_1.83_amd64.udeb
+│       ├── p\
+│       │   ├── partconf\
+│       │   │   └── partconf-find-partitions_1.52_amd64.udeb
+│       │   ├── parted\
+│       │   │   ├── libparted-fs-resize0-udeb_3.6-5+deb13u1_amd64.udeb
+│       │   │   ├── libparted2-udeb_3.6-5+deb13u1_amd64.udeb
+│       │   │   └── parted-udeb_3.6-5+deb13u1_amd64.udeb
+│       │   ├── partman-auto\
+│       │   │   └── partman-auto_177_amd64.udeb
+│       │   ├── partman-auto-crypto\
+│       │   │   └── partman-auto-crypto_38_all.udeb
+│       │   ├── partman-auto-lvm\
+│       │   │   └── partman-auto-lvm_103_all.udeb
+│       │   ├── partman-auto-raid\
+│       │   │   └── partman-auto-raid_55_all.udeb
+│       │   ├── partman-base\
+│       │   │   ├── partman-base_237_amd64.udeb
+│       │   │   └── partman-utils_237_amd64.udeb
+│       │   ├── partman-basicfilesystems\
+│       │   │   └── partman-basicfilesystems_174_amd64.udeb
+│       │   ├── partman-basicmethods\
+│       │   │   └── partman-basicmethods_80_all.udeb
+│       │   ├── partman-btrfs\
+│       │   │   └── partman-btrfs_64_all.udeb
+│       │   ├── partman-cros\
+│       │   │   └── partman-cros_13_all.udeb
+│       │   ├── partman-crypto\
+│       │   │   ├── partman-crypto_134_amd64.udeb
+│       │   │   └── partman-crypto-dm_134_all.udeb
+│       │   ├── partman-efi\
+│       │   │   └── partman-efi_110_amd64.udeb
+│       │   ├── partman-ext3\
+│       │   │   └── partman-ext3_119_all.udeb
+│       │   ├── partman-iscsi\
+│       │   │   └── partman-iscsi_83_all.udeb
+│       │   ├── partman-jfs\
+│       │   │   └── partman-jfs_65_all.udeb
+│       │   ├── partman-lvm\
+│       │   │   └── partman-lvm_156_all.udeb
+│       │   ├── partman-md\
+│       │   │   └── partman-md_114_all.udeb
+│       │   ├── partman-multipath\
+│       │   │   └── partman-multipath_8_all.udeb
+│       │   ├── partman-nbd\
+│       │   │   └── partman-nbd_0.77_all.udeb
+│       │   ├── partman-partitioning\
+│       │   │   └── partman-partitioning_159_amd64.udeb
+│       │   ├── partman-target\
+│       │   │   └── partman-target_133_all.udeb
+│       │   ├── partman-xfs\
+│       │   │   └── partman-xfs_72_all.udeb
+│       │   ├── pciutils\
+│       │   │   ├── libpci3-udeb_1%3a3.13.0-2_amd64.udeb
+│       │   │   └── pciutils-udeb_1%3a3.13.0-2_amd64.udeb
+│       │   ├── pcmciautils\
+│       │   │   └── pcmciautils-udeb_018-18_amd64.udeb
+│       │   ├── pcre2\
+│       │   │   └── libpcre2-8-0-udeb_10.46-1~deb13u3_amd64.udeb
+│       │   ├── pkgsel\
+│       │   │   └── pkgsel_0.85_all.udeb
+│       │   ├── popt\
+│       │   │   └── libpopt0-udeb_1.19+dfsg-2_amd64.udeb
+│       │   ├── ppp\
+│       │   │   └── ppp-udeb_2.5.2-1+1_amd64.udeb
+│       │   ├── preseed\
+│       │   │   └── network-preseed_1.125_all.udeb
+│       │   └── protection-domain-mapper\
+│       │       └── protection-domain-mapper-udeb_1.0-7_amd64.udeb
+│       ├── q\
+│       │   └── qrtr\
+│       │       ├── libqrtr1-udeb_1.1-2+b1_amd64.udeb
+│       │       └── qrtr-tools-udeb_1.1-2+b1_amd64.udeb
+│       ├── r\
+│       │   ├── rdate\
+│       │   │   └── rdate-udeb_1%3a1.11-3_amd64.udeb
+│       │   ├── readline\
+│       │   │   ├── libreadline8-udeb_8.2-6_amd64.udeb
+│       │   │   └── readline-common-udeb_8.2-6_all.udeb
+│       │   ├── rescue\
+│       │   │   └── rescue-mode_1.105_all.udeb
+│       │   └── rmtfs\
+│       │       └── rmtfs-udeb_1.1-4_amd64.udeb
+│       ├── s\
+│       │   ├── screen\
+│       │   │   └── screen-udeb_4.9.1-3_amd64.udeb
+│       │   ├── strace\
+│       │   │   └── strace-udeb_6.13+ds-1_amd64.udeb
+│       │   ├── sysfsutils\
+│       │   │   └── libsysfs2-udeb_2.1.1-7_amd64.udeb
+│       │   ├── systemd-boot-installer\
+│       │   │   └── systemd-boot-installer_0.11_all.udeb
+│       │   └── systemd-udeb\
+│       │       └── libudev1-udeb_257.4-1_amd64.udeb
+│       ├── t\
+│       │   ├── tqftpserv\
+│       │   │   └── tqftpserv-udeb_1.1-4_amd64.udeb
+│       │   └── tzsetup\
+│       │       └── tzsetup-udeb_1%3a0.132+deb13u1_all.udeb
+│       ├── u\
+│       │   ├── user-setup\
+│       │   │   └── user-setup-udeb_1.107_all.udeb
+│       │   └── util-linux\
+│       │       ├── eject-udeb_2.41.5-0+deb13u1_amd64.udeb
+│       │       ├── fdisk-udeb_2.41.5-0+deb13u1_amd64.udeb
+│       │       ├── libblkid1-udeb_2.41.5-0+deb13u1_amd64.udeb
+│       │       ├── libfdisk1-udeb_2.41.5-0+deb13u1_amd64.udeb
+│       │       ├── libmount1-udeb_2.41.5-0+deb13u1_amd64.udeb
+│       │       ├── libsmartcols1-udeb_2.41.5-0+deb13u1_amd64.udeb
+│       │       ├── libuuid1-udeb_2.41.5-0+deb13u1_amd64.udeb
+│       │       └── util-linux-udeb_2.41.5-0+deb13u1_amd64.udeb
+│       ├── v\
+│       │   └── vte2.91\
+│       │       └── libvte-2.91-0-udeb_0.80.1-1_amd64.udeb
+│       ├── w\
+│       │   ├── wget\
+│       │   │   └── wget-udeb_1.25.0-2_amd64.udeb
+│       │   ├── wide-dhcpv6\
+│       │   │   └── wide-dhcpv6-client-udeb_20080615-24_amd64.udeb
+│       │   ├── wireless-regdb\
+│       │   │   └── wireless-regdb-udeb_2026.09.03-1~deb13u1_all.udeb
+│       │   ├── wireless-tools\
+│       │   │   ├── libiw30-udeb_30~pre9-18+b1_amd64.udeb
+│       │   │   └── wireless-tools-udeb_30~pre9-18+b1_amd64.udeb
+│       │   └── wpa\
+│       │       └── wpasupplicant-udeb_2%3a2.10-24_amd64.udeb
+│       ├── x\
+│       │   ├── xfsprogs\
+│       │   │   └── xfsprogs-udeb_6.13.0-2+deb13u1_amd64.udeb
+│       │   ├── xserver-xorg-input-libinput\
+│       │   │   └── xserver-xorg-input-libinput-udeb_1.5.0-1_amd64.udeb
+│       │   └── xz-utils\
+│       │       └── liblzma5-udeb_5.8.1-1+deb13u2_amd64.udeb
+│       └── z\
+│           └── zlib\
+│               └── zlib1g-udeb_1%3a1.3.dfsg+really1.3.1-1+deb13u1_amd64.udeb
+├── System Volume Information\
+│   └── WPSettings.dat
+├── autorun.ico
+├── autorun.inf
+├── debian
+├── efi.img
+├── ldlinux.sys
+├── md5sum.README
+├── md5sum.txt
+├── sha256sum.README
+├── sha256sum.txt
+└── syslinux.cfg
